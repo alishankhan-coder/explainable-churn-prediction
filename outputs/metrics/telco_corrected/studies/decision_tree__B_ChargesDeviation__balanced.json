@@ -1,0 +1,348 @@
+{
+  "model": "decision_tree",
+  "variant": "B_ChargesDeviation",
+  "strategy": "balanced",
+  "n_trials": 30,
+  "cv": "StratifiedKFold(5, shuffle, seed 42) on training split",
+  "objective": "mean CV PR-AUC (average precision)",
+  "best_value": 0.6176650096565798,
+  "best_params": {
+    "max_depth": 7,
+    "min_samples_leaf": 58,
+    "criterion": "entropy",
+    "ccp_alpha": 5.199551711252447e-05
+  },
+  "seconds": 32.3,
+  "trials": [
+    {
+      "number": 0,
+      "value": 0.6108465057926287,
+      "params": {
+        "max_depth": 6,
+        "min_samples_leaf": 77,
+        "criterion": "gini",
+        "ccp_alpha": 4.2079886696066345e-06
+      },
+      "seconds": 1.156462
+    },
+    {
+      "number": 1,
+      "value": 0.5491420736482053,
+      "params": {
+        "max_depth": 3,
+        "min_samples_leaf": 1,
+        "criterion": "gini",
+        "ccp_alpha": 0.0006796578090758161
+      },
+      "seconds": 0.918901
+    },
+    {
+      "number": 2,
+      "value": 0.4881411960664961,
+      "params": {
+        "max_depth": 2,
+        "min_samples_leaf": 86,
+        "criterion": "gini",
+        "ccp_alpha": 5.337032762603957e-06
+      },
+      "seconds": 1.057801
+    },
+    {
+      "number": 3,
+      "value": 0.5727570333024314,
+      "params": {
+        "max_depth": 4,
+        "min_samples_leaf": 3,
+        "criterion": "gini",
+        "ccp_alpha": 1.461896279370496e-05
+      },
+      "seconds": 0.99314
+    },
+    {
+      "number": 4,
+      "value": 0.5309284953414529,
+      "params": {
+        "max_depth": 8,
+        "min_samples_leaf": 1,
+        "criterion": "entropy",
+        "ccp_alpha": 6.672367170464208e-05
+      },
+      "seconds": 1.054906
+    },
+    {
+      "number": 5,
+      "value": 0.4622781603612678,
+      "params": {
+        "max_depth": 10,
+        "min_samples_leaf": 1,
+        "criterion": "entropy",
+        "ccp_alpha": 1.5339162591163623e-06
+      },
+      "seconds": 1.087979
+    },
+    {
+      "number": 6,
+      "value": 0.5553346812133827,
+      "params": {
+        "max_depth": 8,
+        "min_samples_leaf": 1,
+        "criterion": "entropy",
+        "ccp_alpha": 0.007286653737491046
+      },
+      "seconds": 1.097314
+    },
+    {
+      "number": 7,
+      "value": 0.5050483125353232,
+      "params": {
+        "max_depth": 10,
+        "min_samples_leaf": 3,
+        "criterion": "entropy",
+        "ccp_alpha": 5.762487216478604e-05
+      },
+      "seconds": 1.060478
+    },
+    {
+      "number": 8,
+      "value": 0.5562741913776311,
+      "params": {
+        "max_depth": 3,
+        "min_samples_leaf": 7,
+        "criterion": "entropy",
+        "ccp_alpha": 1.0842262717330169e-05
+      },
+      "seconds": 1.00111
+    },
+    {
+      "number": 9,
+      "value": 0.5230168279615579,
+      "params": {
+        "max_depth": 9,
+        "min_samples_leaf": 3,
+        "criterion": "entropy",
+        "ccp_alpha": 5.4880470007660465e-06
+      },
+      "seconds": 0.742115
+    },
+    {
+      "number": 10,
+      "value": 0.6105741684418022,
+      "params": {
+        "max_depth": 11,
+        "min_samples_leaf": 60,
+        "criterion": "gini",
+        "ccp_alpha": 2.379954103141968e-06
+      },
+      "seconds": 1.003348
+    },
+    {
+      "number": 11,
+      "value": 0.6081688688085392,
+      "params": {
+        "max_depth": 8,
+        "min_samples_leaf": 81,
+        "criterion": "gini",
+        "ccp_alpha": 4.626095770594356e-06
+      },
+      "seconds": 0.806576
+    },
+    {
+      "number": 12,
+      "value": 0.6027518680429688,
+      "params": {
+        "max_depth": 6,
+        "min_samples_leaf": 36,
+        "criterion": "gini",
+        "ccp_alpha": 5.601215964205681e-05
+      },
+      "seconds": 0.889042
+    },
+    {
+      "number": 13,
+      "value": 0.6068436272354655,
+      "params": {
+        "max_depth": 12,
+        "min_samples_leaf": 27,
+        "criterion": "gini",
+        "ccp_alpha": 4.3894168113984536e-06
+      },
+      "seconds": 1.377333
+    },
+    {
+      "number": 14,
+      "value": 0.4881411960664961,
+      "params": {
+        "max_depth": 2,
+        "min_samples_leaf": 10,
+        "criterion": "gini",
+        "ccp_alpha": 1.6496284635849189e-06
+      },
+      "seconds": 1.213065
+    },
+    {
+      "number": 15,
+      "value": 0.5922696013306578,
+      "params": {
+        "max_depth": 6,
+        "min_samples_leaf": 13,
+        "criterion": "gini",
+        "ccp_alpha": 1.5284416943129144e-06
+      },
+      "seconds": 1.167796
+    },
+    {
+      "number": 16,
+      "value": 0.6155396421581965,
+      "params": {
+        "max_depth": 12,
+        "min_samples_leaf": 65,
+        "criterion": "entropy",
+        "ccp_alpha": 1.6392419078197945e-06
+      },
+      "seconds": 1.258187
+    },
+    {
+      "number": 17,
+      "value": 0.6130888475986285,
+      "params": {
+        "max_depth": 6,
+        "min_samples_leaf": 58,
+        "criterion": "entropy",
+        "ccp_alpha": 2.4867708706737165e-06
+      },
+      "seconds": 1.228873
+    },
+    {
+      "number": 18,
+      "value": 0.6070576188154153,
+      "params": {
+        "max_depth": 9,
+        "min_samples_leaf": 97,
+        "criterion": "entropy",
+        "ccp_alpha": 1.1721010120598952e-06
+      },
+      "seconds": 1.273078
+    },
+    {
+      "number": 19,
+      "value": 0.6092246804433983,
+      "params": {
+        "max_depth": 11,
+        "min_samples_leaf": 44,
+        "criterion": "entropy",
+        "ccp_alpha": 1.62863278710357e-05
+      },
+      "seconds": 1.345611
+    },
+    {
+      "number": 20,
+      "value": 0.49205064741746635,
+      "params": {
+        "max_depth": 2,
+        "min_samples_leaf": 38,
+        "criterion": "entropy",
+        "ccp_alpha": 1.040884539673027e-06
+      },
+      "seconds": 1.154857
+    },
+    {
+      "number": 21,
+      "value": 0.6064453429826658,
+      "params": {
+        "max_depth": 5,
+        "min_samples_leaf": 94,
+        "criterion": "entropy",
+        "ccp_alpha": 4.448823499777892e-06
+      },
+      "seconds": 1.246556
+    },
+    {
+      "number": 22,
+      "value": 0.5999709393070722,
+      "params": {
+        "max_depth": 5,
+        "min_samples_leaf": 93,
+        "criterion": "gini",
+        "ccp_alpha": 1.1302417489554896e-06
+      },
+      "seconds": 1.245065
+    },
+    {
+      "number": 23,
+      "value": 0.6103221576420308,
+      "params": {
+        "max_depth": 7,
+        "min_samples_leaf": 33,
+        "criterion": "entropy",
+        "ccp_alpha": 3.6313938280464294e-06
+      },
+      "seconds": 1.135404
+    },
+    {
+      "number": 24,
+      "value": 0.6176650096565798,
+      "params": {
+        "max_depth": 7,
+        "min_samples_leaf": 58,
+        "criterion": "entropy",
+        "ccp_alpha": 5.199551711252447e-05
+      },
+      "seconds": 1.172022
+    },
+    {
+      "number": 25,
+      "value": 0.6132914370619653,
+      "params": {
+        "max_depth": 6,
+        "min_samples_leaf": 66,
+        "criterion": "entropy",
+        "ccp_alpha": 9.370773437006624e-05
+      },
+      "seconds": 1.051624
+    },
+    {
+      "number": 26,
+      "value": 0.602853110366157,
+      "params": {
+        "max_depth": 5,
+        "min_samples_leaf": 97,
+        "criterion": "entropy",
+        "ccp_alpha": 0.0005777372573553501
+      },
+      "seconds": 0.996091
+    },
+    {
+      "number": 27,
+      "value": 0.5826636754674964,
+      "params": {
+        "max_depth": 4,
+        "min_samples_leaf": 18,
+        "criterion": "entropy",
+        "ccp_alpha": 0.00023862835974970865
+      },
+      "seconds": 1.02676
+    },
+    {
+      "number": 28,
+      "value": 0.611235168878183,
+      "params": {
+        "max_depth": 8,
+        "min_samples_leaf": 50,
+        "criterion": "entropy",
+        "ccp_alpha": 0.0005275454454383948
+      },
+      "seconds": 0.811154
+    },
+    {
+      "number": 29,
+      "value": 0.556253589942931,
+      "params": {
+        "max_depth": 3,
+        "min_samples_leaf": 76,
+        "criterion": "entropy",
+        "ccp_alpha": 0.00026764839614969345
+      },
+      "seconds": 0.741531
+    }
+  ]
+}

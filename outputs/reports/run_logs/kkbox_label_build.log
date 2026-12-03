@@ -1,0 +1,259 @@
+ cohort                role        config   cutoff  data_end  cohort_mature  eligible  users  final  immature  ambiguous_expiry_excluded  invalid_expiry_cancels_ignored  churn  non_churn  churn_rate_final  churn_rate_naive_unobserved_as_churn
+ 201608        tuning-train       primary 20160731  20170331           True      True  77678  77678         0                          0                               0   2827      74851           0.03639                               0.03639
+ 201608        tuning-train original_only 20160731  20170228           True      True  77678  77678         0                          0                               0   2928      74750           0.03769                               0.03769
+ 201609        tuning-train       primary 20160831  20170331           True      True  82383  82383         0                          1                               0   4840      77543           0.05875                               0.05875
+ 201609        tuning-train original_only 20160831  20170228           True      True  82383  82383         0                          1                               0   5012      77371           0.06084                               0.06084
+ 201610        tuning-train       primary 20160930  20170331           True      True  81223  81223         0                          0                               0   2611      78612           0.03215                               0.03215
+ 201610        tuning-train original_only 20160930  20170228           True      True  81223  81223         0                          0                               0   2832      78391           0.03487                               0.03487
+ 201611          refit only       primary 20161031  20170331           True      True  87027  87027         0                          0                               0   7583      79444           0.08713                               0.08713
+ 201611          refit only original_only 20161031  20170228           True      True  87027  87027         0                          0                               0   7872      79155           0.09045                               0.09045
+ 201612          validation       primary 20161130  20170331           True      True  85784  85784         0                          0                               0   6523      79261           0.07604                               0.07604
+ 201612          validation original_only 20161130  20170228           True      True  85784  85784         0                          0                               0   6824      78960           0.07955                               0.07955
+ 201701        unused (gap)       primary 20161231  20170331           True      True  84498  84498         0                          0                               0   3434      81064           0.04064                               0.04064
+ 201701        unused (gap) original_only 20161231  20170228          False     False  84498  84456        42                          0                               0   3847      80609           0.04555                               0.04602
+ 201702                test       primary 20170131  20170331           True      True  85663  85663         0                         82                               0   3001      82662           0.03503                               0.03503
+ 201702                test original_only 20170131  20170228          False     False  85663  79789      5874                         82                               0      0      79789           0.00000                               0.06857
+ 201703 not used (immature)       primary 20170228  20170331          False     False  85553  82136      3417                         38                               0    130      82006           0.00158                               0.04146
+ 201703 not used (immature) original_only 20170228  20170228          False     False  85553      0     85553                         38                               0      0          0               NaN                               1.00000
+                                                                                 0             1             2           3           4             5        6                    7
+cohort                                                                      201608        201609        201610      201611      201612        201701   201702               201703
+role                                                                  tuning-train  tuning-train  tuning-train  refit only  validation  unused (gap)     test  not used (immature)
+users_primary                                                                77678         82383         81223       87027       85784         84498    85663                85553
+users_original                                                               77678         82383         81223       87027       85784         84498    85663                85553
+membership_differs                                                               0             0             0           0           0             0        0                    0
+immature_original                                                                0             0             0           0           0            42     5874                85553
+changed_final_vs_final                                                         101           172           221         289         301           446        0                    0
+changed_naive_v1_rule                                                          101           172           221         289         301           455     2873                82006
+changed_naive_pct                                                             0.13         0.209         0.272       0.332       0.351         0.538    3.354               95.854
+churn_rate_primary                                                         0.03639       0.05875       0.03215     0.08713     0.07604       0.04064  0.03503              0.00158
+churn_rate_original_final_only                                             0.03769       0.06084       0.03487     0.09045     0.07955       0.04555      0.0                  0.0
+churn_rate_original_naive                                                  0.03769       0.06084       0.03487     0.09045     0.07955       0.04602  0.06857                  1.0
+reason: renewal present only in v2 although dated within v1 coverage         101.0         172.0         221.0       289.0       301.0         455.0    460.0                  0.0
+reason: renewal dated after v1 ends (2017-02-28): only in v2                   0.0           0.0           0.0         0.0         0.0           0.0   2413.0              82006.0
+{
+  "preparation": {
+    "rows_in": 2294210,
+    "invalid_transaction_date": 0,
+    "invalid_expire_date_kept_flagged": 167,
+    "invalid_other_fields": 0,
+    "rows_dropped_invalid": 0,
+    "exact_duplicates_dropped": 0,
+    "rows_out": 2294210,
+    "rows_out_by_source": {
+      "v1": 2151012,
+      "v2": 143198
+    }
+  },
+  "checks": {
+    "201608_membership_identical": true,
+    "201608_last_expire_identical": true,
+    "201608_v2_renewals_all_after_cutoff": true,
+    "201609_membership_identical": true,
+    "201609_last_expire_identical": true,
+    "201609_v2_renewals_all_after_cutoff": true,
+    "201610_membership_identical": true,
+    "201610_last_expire_identical": true,
+    "201610_v2_renewals_all_after_cutoff": true,
+    "201611_membership_identical": true,
+    "201611_last_expire_identical": true,
+    "201611_v2_renewals_all_after_cutoff": true,
+    "201612_membership_identical": true,
+    "201612_last_expire_identical": true,
+    "201612_v2_renewals_all_after_cutoff": true,
+    "201701_membership_identical": true,
+    "201701_last_expire_identical": true,
+    "201701_v2_renewals_all_after_cutoff": true,
+    "201702_membership_identical": true,
+    "201702_last_expire_identical": true,
+    "201702_v2_renewals_all_after_cutoff": true,
+    "201703_membership_identical": true,
+    "201703_last_expire_identical": true,
+    "201703_v2_renewals_all_after_cutoff": true,
+    "rebuild_from_shuffled_input_identical": true
+  },
+  "feb_2017": {
+    "reported_numbers_reproduced": {
+      "union_history_churn_rate": 0.03472,
+      "original_only_naive_churn_rate": 0.06857,
+      "primary_churn_rate": 0.03503,
+      "users_primary": 85663,
+      "users_union_history": 85628
+    },
+    "changed_users": 2873,
+    "direction": {
+      "original_naive_churn_primary_retained": 2873,
+      "original_naive_retained_primary_churn": 0
+    },
+    "reasons": {
+      "renewal dated after v1 ends (2017-02-28): only in v2": 2413,
+      "renewal present only in v2 although dated within v1 coverage": 460
+    },
+    "primary_renewal_month": {
+      "201702": 460,
+      "201703": 2413
+    },
+    "primary_renewal_source": {
+      "v2": 2873
+    },
+    "gap_days_primary_quantiles": {
+      "0.0": -21.0,
+      "0.1": 1.0,
+      "0.5": 26.0,
+      "0.9": 28.0,
+      "1.0": 29.0
+    },
+    "last_expire_day_of_month_quantiles": {
+      "0.0": 1.0,
+      "0.1": 11.0,
+      "0.5": 13.0,
+      "0.9": 28.0,
+      "1.0": 28.0
+    },
+    "examples": [
+      {
+        "msno_prefix": "+13SZDXR",
+        "reason": "renewal present only in v2 although dated within v1 coverage",
+        "last_expire": 20170209,
+        "primary": {
+          "is_churn": 0,
+          "renew_date": 20170212,
+          "gap_days": 3
+        },
+        "original_only": {
+          "label_status": "immature",
+          "naive_is_churn": 1
+        },
+        "transactions_from_2017": [
+          {
+            "transaction_date": 20170110,
+            "membership_expire_date": 20170209,
+            "is_cancel": 0,
+            "payment_plan_days": 30,
+            "source": "v1"
+          },
+          {
+            "transaction_date": 20170212,
+            "membership_expire_date": 20170523,
+            "is_cancel": 0,
+            "payment_plan_days": 100,
+            "source": "v2"
+          }
+        ]
+      },
+      {
+        "msno_prefix": "+1ZLItT4",
+        "reason": "renewal dated after v1 ends (2017-02-28): only in v2",
+        "last_expire": 20170226,
+        "primary": {
+          "is_churn": 0,
+          "renew_date": 20170318,
+          "gap_days": 20
+        },
+        "original_only": {
+          "label_status": "immature",
+          "naive_is_churn": 1
+        },
+        "transactions_from_2017": [
+          {
+            "transaction_date": 20170127,
+            "membership_expire_date": 20170226,
+            "is_cancel": 0,
+            "payment_plan_days": 30,
+            "source": "v1"
+          },
+          {
+            "transaction_date": 20170318,
+            "membership_expire_date": 20170417,
+            "is_cancel": 0,
+            "payment_plan_days": 30,
+            "source": "v2"
+          }
+        ]
+      },
+      {
+        "msno_prefix": "+32rANWA",
+        "reason": "renewal dated after v1 ends (2017-02-28): only in v2",
+        "last_expire": 20170213,
+        "primary": {
+          "is_churn": 0,
+          "renew_date": 20170313,
+          "gap_days": 28
+        },
+        "original_only": {
+          "label_status": "immature",
+          "naive_is_churn": 1
+        },
+        "transactions_from_2017": [
+          {
+            "transaction_date": 20170113,
+            "membership_expire_date": 20170213,
+            "is_cancel": 0,
+            "payment_plan_days": 30,
+            "source": "v1"
+          },
+          {
+            "transaction_date": 20170313,
+            "membership_expire_date": 20170413,
+            "is_cancel": 0,
+            "payment_plan_days": 30,
+            "source": "v2"
+          }
+        ]
+      },
+      {
+        "msno_prefix": "+5gJ1LrG",
+        "reason": "renewal dated after v1 ends (2017-02-28): only in v2",
+        "last_expire": 20170228,
+        "primary": {
+          "is_churn": 0,
+          "renew_date": 20170301,
+          "gap_days": 1
+        },
+        "original_only": {
+          "label_status": "immature",
+          "naive_is_churn": 1
+        },
+        "transactions_from_2017": [
+          {
+            "transaction_date": 20170131,
+            "membership_expire_date": 20170228,
+            "is_cancel": 0,
+            "payment_plan_days": 30,
+            "source": "v1"
+          },
+          {
+            "transaction_date": 20170301,
+            "membership_expire_date": 20170331,
+            "is_cancel": 0,
+            "payment_plan_days": 30,
+            "source": "v2"
+          }
+        ]
+      }
+    ]
+  },
+  "outputs": {
+    "primary": {
+      "rows": 584256,
+      "cohorts": [
+        201608,
+        201609,
+        201610,
+        201611,
+        201612,
+        201701,
+        201702
+      ]
+    },
+    "original_only": {
+      "rows": 414095,
+      "cohorts": [
+        201608,
+        201609,
+        201610,
+        201611,
+        201612
+      ]
+    }
+  }
+}

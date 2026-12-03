@@ -1,0 +1,38 @@
+{
+  "stage": "full",
+  "rows": 100,
+  "configs": [
+    "C1",
+    "C2",
+    "S1"
+  ],
+  "runs": [
+    [
+      "genetic",
+      0
+    ],
+    [
+      "genetic",
+      1
+    ],
+    [
+      "genetic",
+      2
+    ],
+    [
+      "random",
+      0
+    ]
+  ],
+  "tasks": 3600,
+  "dice_queries_this_session": 3000,
+  "workers": 6,
+  "wall_seconds_this_session": 6104.9,
+  "frozen_verified_before": 17,
+  "frozen_verified_after": 17,
+  "checks": {
+    "dice_valid_in_enumeration": 1.0,
+    "minimality_agreement": 1.0
+  },
+  "python": "3.14.0"
+}

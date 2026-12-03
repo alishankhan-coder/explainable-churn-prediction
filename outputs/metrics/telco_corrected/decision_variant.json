@@ -1,0 +1,23 @@
+{
+  "rule": "Mean validation PR-AUC across the six baseline (no weighting, uncalibrated) models; paired user-level bootstrap 95% CI of the mean difference (B - A). If the CI excludes 0, choose the better variant. If it includes 0 (no performance evidence either way), choose B for its lower collinearity (explanation stability), provided mean validation Brier of B is not worse by more than 0.002; otherwise choose A.",
+  "choice": "B_ChargesDeviation",
+  "reason": "PR-AUC difference CI includes 0 (no performance evidence either way); B chosen for lower collinearity, Brier not worse by more than 0.002",
+  "mean_diff_B_minus_A": {
+    "pr_auc": [
+      -0.0030716235603104325,
+      -0.007368061072305676,
+      0.0012955666816185129
+    ],
+    "brier": [
+      0.0008107073822095495,
+      -0.00014208185897905389,
+      0.0016460121433476652
+    ],
+    "roc_auc": [
+      -0.0017425907076192109,
+      -0.004082419505867294,
+      0.0006168491716301397
+    ]
+  },
+  "note": "tuples are (point estimate, 2.5%, 97.5%) over 1000 paired bootstrap resamples of validation rows"
+}

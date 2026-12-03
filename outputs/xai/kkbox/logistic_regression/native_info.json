@@ -1,0 +1,3 @@
+{
+  "kind": "LR exact linear attributions on log-odds (coef x (t(x) - mean background t)), summed per feature"
+}

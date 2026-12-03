@@ -1,0 +1,191 @@
+{
+  "preparation": {
+    "rows_in": 2294210,
+    "invalid_transaction_date": 0,
+    "invalid_expire_date_kept_flagged": 167,
+    "invalid_other_fields": 0,
+    "rows_dropped_invalid": 0,
+    "exact_duplicates_dropped": 0,
+    "rows_out": 2294210,
+    "rows_out_by_source": {
+      "v1": 2151012,
+      "v2": 143198
+    }
+  },
+  "cohort_meta": {
+    "201608": {
+      "rows_used": 694229,
+      "sources_used": [
+        "v1"
+      ],
+      "max_date_used": 20160731,
+      "min_date_used": 20150802,
+      "users_without_history": 0,
+      "log_rows_used": 5377547,
+      "log_max_date_used": 20160731,
+      "log_min_date_used": 20160203,
+      "seconds": 26.8,
+      "users": 77678
+    },
+    "201609": {
+      "rows_used": 726457,
+      "sources_used": [
+        "v1"
+      ],
+      "max_date_used": 20160831,
+      "min_date_used": 20150902,
+      "users_without_history": 0,
+      "log_rows_used": 5615714,
+      "log_max_date_used": 20160831,
+      "log_min_date_used": 20160305,
+      "seconds": 29.2,
+      "users": 82383
+    },
+    "201610": {
+      "rows_used": 751038,
+      "sources_used": [
+        "v1"
+      ],
+      "max_date_used": 20160930,
+      "min_date_used": 20151002,
+      "users_without_history": 0,
+      "log_rows_used": 5691367,
+      "log_max_date_used": 20160930,
+      "log_min_date_used": 20160404,
+      "seconds": 29.9,
+      "users": 81223
+    },
+    "201611": {
+      "rows_used": 779928,
+      "sources_used": [
+        "v1"
+      ],
+      "max_date_used": 20161031,
+      "min_date_used": 20151102,
+      "users_without_history": 0,
+      "log_rows_used": 5787370,
+      "log_max_date_used": 20161031,
+      "log_min_date_used": 20160505,
+      "seconds": 31.8,
+      "users": 87027
+    },
+    "201612": {
+      "rows_used": 797517,
+      "sources_used": [
+        "v1"
+      ],
+      "max_date_used": 20161130,
+      "min_date_used": 20151202,
+      "users_without_history": 0,
+      "log_rows_used": 5876747,
+      "log_max_date_used": 20161130,
+      "log_min_date_used": 20160604,
+      "seconds": 33.3,
+      "users": 85784
+    },
+    "201702": {
+      "rows_used": 824839,
+      "sources_used": [
+        "v1"
+      ],
+      "max_date_used": 20170131,
+      "min_date_used": 20160202,
+      "users_without_history": 0,
+      "log_rows_used": 6044434,
+      "log_max_date_used": 20170131,
+      "log_min_date_used": 20160805,
+      "seconds": 36.0,
+      "users": 85663
+    }
+  },
+  "checks": {
+    "L1_L3_201608_identical_without_v2_and_post_cutoff_rows": true,
+    "L1_201608_txn_max_date_le_cutoff": true,
+    "L3_201608_txn_sources_used": [
+      "v1"
+    ],
+    "L2_201608_log_max_date_le_cutoff": true,
+    "L1_L3_201609_identical_without_v2_and_post_cutoff_rows": true,
+    "L1_201609_txn_max_date_le_cutoff": true,
+    "L3_201609_txn_sources_used": [
+      "v1"
+    ],
+    "L2_201609_log_max_date_le_cutoff": true,
+    "L1_L3_201610_identical_without_v2_and_post_cutoff_rows": true,
+    "L1_201610_txn_max_date_le_cutoff": true,
+    "L3_201610_txn_sources_used": [
+      "v1"
+    ],
+    "L2_201610_log_max_date_le_cutoff": true,
+    "L1_L3_201611_identical_without_v2_and_post_cutoff_rows": true,
+    "L1_201611_txn_max_date_le_cutoff": true,
+    "L3_201611_txn_sources_used": [
+      "v1"
+    ],
+    "L2_201611_log_max_date_le_cutoff": true,
+    "L1_L3_201612_identical_without_v2_and_post_cutoff_rows": true,
+    "L1_201612_txn_max_date_le_cutoff": true,
+    "L3_201612_txn_sources_used": [
+      "v1"
+    ],
+    "L2_201612_log_max_date_le_cutoff": true,
+    "L1_L3_201702_identical_without_v2_and_post_cutoff_rows": true,
+    "L1_201702_txn_max_date_le_cutoff": true,
+    "L3_201702_txn_sources_used": [
+      "v1"
+    ],
+    "L2_201702_log_max_date_le_cutoff": true,
+    "L6_feature_rows_without_label": 0,
+    "L6_label_rows_without_features": 0,
+    "L6_last_expire_matches_label_module": true,
+    "table_feature_columns_match_dictionary": true,
+    "table_no_target_or_provenance_columns": true,
+    "table_ids_excluded_from_model_inputs": true,
+    "table_duplicate_user_cohort_rows": 0,
+    "table_cutoffs_match_cohorts": true,
+    "table_missing_and_range_rules_respected": true,
+    "table_keys_match_eligible_labels": true,
+    "L8_201608_rebuild_from_shuffled_inputs_identical": true,
+    "L8_201702_rebuild_from_shuffled_inputs_identical": true,
+    "L10_builders_receive_labels": false,
+    "L10_fitted_preprocessing_in_table": false,
+    "original_only_keys_equal_primary_keys_on_common_cohorts": true
+  },
+  "n_features": 53,
+  "n_by_type": {
+    "numeric": 46,
+    "binary": 4,
+    "categorical": 3
+  },
+  "rows": {
+    "features": 499758,
+    "primary": 499758,
+    "original_only": 414095
+  },
+  "user_overlap_between_roles": {
+    "refit_only&test": 73451,
+    "refit_only&tuning_train": 77985,
+    "refit_only&validation": 77134,
+    "test&tuning_train": 72667,
+    "test&validation": 76183,
+    "tuning_train&validation": 76335
+  },
+  "users_in_more_than_one_cohort": 91108,
+  "distinct_users": 114882,
+  "near_zero_variance": [
+    "last_txn_is_cancel",
+    "last_plan_days",
+    "mean_plan_days",
+    "std_amount_paid",
+    "last_discount",
+    "mean_discount",
+    "share_free_txn",
+    "num_unq_30",
+    "num_songs_30",
+    "num_unq_90",
+    "num_songs_90",
+    "num_unq_180",
+    "num_songs_180"
+  ],
+  "seconds_total": 402.7
+}

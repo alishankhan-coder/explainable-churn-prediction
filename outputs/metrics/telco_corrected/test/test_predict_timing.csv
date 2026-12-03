@@ -1,0 +1,7 @@
+model,predict_ms_per_1000_median
+logistic_regression,48.869
+decision_tree,43.948
+xgboost,149.921
+lightgbm,53.683
+catboost,55.972
+ebm,69.908

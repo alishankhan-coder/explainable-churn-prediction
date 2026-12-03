@@ -1,0 +1,18 @@
+tuned logistic_regression__B_ChargesDeviation__balanced.json: CV PR-AUC 0.6564 in 71.4 s
+tuned logistic_regression__B_ChargesDeviation__smotenc.json: CV PR-AUC 0.6530 in 193.2 s
+tuned decision_tree__B_ChargesDeviation__balanced.json: CV PR-AUC 0.6177 in 32.3 s
+tuned decision_tree__B_ChargesDeviation__smotenc.json: CV PR-AUC 0.6194 in 257.6 s
+tuned xgboost__B_ChargesDeviation__balanced.json: CV PR-AUC 0.6712 in 343.2 s
+tuned xgboost__B_ChargesDeviation__smotenc.json: CV PR-AUC 0.6641 in 528.2 s
+<VENV>\Lib\site-packages\joblib\externals\loky\process_executor.py:787: UserWarning: A worker stopped while some jobs were given to the executor. This can be caused by a too short worker timeout or by a memory leak.
+  warnings.warn(
+<VENV>\Lib\site-packages\joblib\externals\loky\process_executor.py:787: UserWarning: A worker stopped while some jobs were given to the executor. This can be caused by a too short worker timeout or by a memory leak.
+  warnings.warn(
+tuned lightgbm__B_ChargesDeviation__balanced.json: CV PR-AUC 0.6693 in 59551.4 s
+tuned lightgbm__B_ChargesDeviation__smotenc.json: CV PR-AUC 0.6608 in 225.5 s
+tuned ebm__B_ChargesDeviation__balanced.json: CV PR-AUC 0.6718 in 2089.0 s
+tuned ebm__B_ChargesDeviation__smotenc.json: CV PR-AUC 0.6604 in 15984.4 s
+EXIT=0
+evaluated ebm__B_ChargesDeviation__smotenc: val PR-AUC (uncal) 0.6390, fit 375.4 s
+EVAL_EXIT=0
+2026-11-12T17:08:38+05:00

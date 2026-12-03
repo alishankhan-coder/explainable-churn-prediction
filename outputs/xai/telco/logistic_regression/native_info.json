@@ -1,0 +1,3 @@
+{
+  "kind": "exact linear attributions on log-odds (coef x (x - mean background)), one-hot summed"
+}

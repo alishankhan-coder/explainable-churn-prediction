@@ -1,0 +1,99 @@
+{
+  "cohorts": [
+    {
+      "expiry_month": 201608,
+      "role": "train",
+      "cohort_size_sample": 77672,
+      "churn_rate_sample": 0.03632,
+      "censored_sample": 0,
+      "churn_rate_full_audit": NaN,
+      "cohort_size_full_audit": NaN,
+      "sample_share_of_full": NaN
+    },
+    {
+      "expiry_month": 201609,
+      "role": "train",
+      "cohort_size_sample": 82371,
+      "churn_rate_sample": 0.05861,
+      "censored_sample": 0,
+      "churn_rate_full_audit": 0.058,
+      "cohort_size_full_audit": 825089.0,
+      "sample_share_of_full": 0.09983
+    },
+    {
+      "expiry_month": 201610,
+      "role": "train",
+      "cohort_size_sample": 81208,
+      "churn_rate_sample": 0.03197,
+      "censored_sample": 0,
+      "churn_rate_full_audit": 0.0324,
+      "cohort_size_full_audit": 814166.0,
+      "sample_share_of_full": 0.09974
+    },
+    {
+      "expiry_month": 201611,
+      "role": "final refit",
+      "cohort_size_sample": 87007,
+      "churn_rate_sample": 0.08695,
+      "censored_sample": 0,
+      "churn_rate_full_audit": 0.0867,
+      "cohort_size_full_audit": 871553.0,
+      "sample_share_of_full": 0.09983
+    },
+    {
+      "expiry_month": 201612,
+      "role": "validation",
+      "cohort_size_sample": 85771,
+      "churn_rate_sample": 0.0759,
+      "censored_sample": 0,
+      "churn_rate_full_audit": 0.0766,
+      "cohort_size_full_audit": 858982.0,
+      "sample_share_of_full": 0.09985
+    },
+    {
+      "expiry_month": 201701,
+      "role": "gap (unused)",
+      "cohort_size_sample": 84466,
+      "churn_rate_sample": 0.04031,
+      "censored_sample": 0,
+      "churn_rate_full_audit": 0.0393,
+      "cohort_size_full_audit": 844756.0,
+      "sample_share_of_full": 0.09999
+    },
+    {
+      "expiry_month": 201702,
+      "role": "test",
+      "cohort_size_sample": 85628,
+      "churn_rate_sample": 0.03472,
+      "censored_sample": 0,
+      "churn_rate_full_audit": 0.0333,
+      "cohort_size_full_audit": 856144.0,
+      "sample_share_of_full": 0.10002
+    },
+    {
+      "expiry_month": 201703,
+      "role": "immature",
+      "cohort_size_sample": 85238,
+      "churn_rate_sample": 0.0392,
+      "censored_sample": 3219,
+      "churn_rate_full_audit": 0.0394,
+      "cohort_size_full_audit": 853904.0,
+      "sample_share_of_full": 0.09982
+    }
+  ],
+  "log_sample_rows": 274888,
+  "members_sampled": 198671,
+  "sampled_users": 242350,
+  "train_cohort_rows_for_attribute_view": 241251,
+  "figures": [
+    "kkbox_churn_by_attribute_train.png",
+    "kkbox_cohort_temporal.png",
+    "kkbox_data_quality.png",
+    "kkbox_log_correlation.png",
+    "kkbox_log_distributions.png",
+    "kkbox_member_attributes.png",
+    "kkbox_monthly_transactions.png",
+    "kkbox_transaction_distributions.png",
+    "kkbox_user_coverage.png"
+  ]
+}

@@ -1,0 +1,260 @@
+model,source,pair,mean,size
+catboost,LIME seed,Contract~tenure,0.010526315789473684,76
+catboost,LIME seed,InternetService~MonthlyCharges,0.20759493670886073,79
+catboost,LIME seed,InternetService~OnlineBackup,0.0,46
+catboost,LIME seed,InternetService~OnlineSecurity,0.062,100
+catboost,LIME seed,InternetService~TechSupport,0.002,100
+catboost,LIME seed,MonthlyCharges~OnlineBackup,0.007407407407407408,27
+catboost,LIME seed,MonthlyCharges~OnlineSecurity,0.11279887482419128,79
+catboost,LIME seed,MonthlyCharges~TechSupport,0.05935302390998594,79
+catboost,LIME seed,OnlineBackup~OnlineSecurity,0.0,46
+catboost,LIME seed,OnlineBackup~TechSupport,0.004347826086956522,46
+catboost,LIME seed,OnlineSecurity~TechSupport,0.04177777777777778,100
+catboost,LIME seed (calibrated p),Contract~tenure,0.025730994152046785,76
+catboost,LIME seed (calibrated p),InternetService~MonthlyCharges,0.209563994374121,79
+catboost,LIME seed (calibrated p),InternetService~OnlineBackup,0.0,46
+catboost,LIME seed (calibrated p),InternetService~OnlineSecurity,0.062,100
+catboost,LIME seed (calibrated p),InternetService~TechSupport,0.002,100
+catboost,LIME seed (calibrated p),MonthlyCharges~OnlineBackup,0.007407407407407408,27
+catboost,LIME seed (calibrated p),MonthlyCharges~OnlineSecurity,0.11420534458509142,79
+catboost,LIME seed (calibrated p),MonthlyCharges~TechSupport,0.061322081575246136,79
+catboost,LIME seed (calibrated p),OnlineBackup~OnlineSecurity,0.0,46
+catboost,LIME seed (calibrated p),OnlineBackup~TechSupport,0.004347826086956522,46
+catboost,LIME seed (calibrated p),OnlineSecurity~TechSupport,0.04066666666666666,100
+catboost,SHAP background bootstrap,Contract~tenure,0.057638888888888885,96
+catboost,SHAP background bootstrap,InternetService~MonthlyCharges,0.005128205128205128,78
+catboost,SHAP background bootstrap,InternetService~OnlineBackup,0.0,42
+catboost,SHAP background bootstrap,InternetService~OnlineSecurity,0.12444444444444444,100
+catboost,SHAP background bootstrap,InternetService~TechSupport,0.009111111111111111,100
+catboost,SHAP background bootstrap,MonthlyCharges~OnlineBackup,0.02820512820512821,26
+catboost,SHAP background bootstrap,MonthlyCharges~OnlineSecurity,0.11794871794871795,78
+catboost,SHAP background bootstrap,MonthlyCharges~TechSupport,0.12535612535612536,78
+catboost,SHAP background bootstrap,OnlineBackup~OnlineSecurity,0.0,42
+catboost,SHAP background bootstrap,OnlineBackup~TechSupport,0.06031746031746031,42
+catboost,SHAP background bootstrap,OnlineSecurity~TechSupport,0.07266666666666667,100
+catboost,SHAP explainer seed,Contract~tenure,0.0,95
+catboost,SHAP explainer seed,InternetService~MonthlyCharges,0.0,86
+catboost,SHAP explainer seed,InternetService~OnlineBackup,0.0,29
+catboost,SHAP explainer seed,InternetService~OnlineSecurity,0.012888888888888889,100
+catboost,SHAP explainer seed,InternetService~TechSupport,0.00202020202020202,99
+catboost,SHAP explainer seed,MonthlyCharges~OnlineBackup,0.01616161616161616,22
+catboost,SHAP explainer seed,MonthlyCharges~OnlineSecurity,0.002325581395348837,86
+catboost,SHAP explainer seed,MonthlyCharges~TechSupport,0.026928104575163397,85
+catboost,SHAP explainer seed,OnlineBackup~OnlineSecurity,0.0,29
+catboost,SHAP explainer seed,OnlineBackup~TechSupport,0.0,29
+catboost,SHAP explainer seed,OnlineSecurity~TechSupport,0.010998877665544334,99
+decision_tree,LIME seed,Contract~tenure,0.002631578947368421,76
+decision_tree,LIME seed,InternetService~MonthlyCharges,0.0,79
+decision_tree,LIME seed,InternetService~OnlineBackup,0.0,4
+decision_tree,LIME seed,InternetService~OnlineSecurity,0.0,100
+decision_tree,LIME seed,InternetService~StreamingMovies,0.0,33
+decision_tree,LIME seed,InternetService~TechSupport,0.0,92
+decision_tree,LIME seed,MonthlyCharges~OnlineBackup,0.2962962962962963,3
+decision_tree,LIME seed,MonthlyCharges~OnlineSecurity,0.24725738396624475,79
+decision_tree,LIME seed,MonthlyCharges~StreamingMovies,0.18562091503267975,17
+decision_tree,LIME seed,MonthlyCharges~TechSupport,0.29859154929577464,71
+decision_tree,LIME seed,OnlineBackup~OnlineSecurity,0.0,4
+decision_tree,LIME seed,OnlineBackup~TechSupport,0.05,4
+decision_tree,LIME seed,OnlineSecurity~StreamingMovies,0.2202020202020202,33
+decision_tree,LIME seed,OnlineSecurity~TechSupport,0.3210144927536232,92
+decision_tree,LIME seed,StreamingMovies~TechSupport,0.38888888888888895,30
+decision_tree,SHAP background bootstrap,Contract~tenure,0.06487093153759821,99
+decision_tree,SHAP background bootstrap,InternetService~MonthlyCharges,0.057777777777777775,75
+decision_tree,SHAP background bootstrap,InternetService~OnlineBackup,0.07777777777777779,14
+decision_tree,SHAP background bootstrap,InternetService~OnlineSecurity,0.0569023569023569,66
+decision_tree,SHAP background bootstrap,InternetService~StreamingMovies,0.06805555555555556,32
+decision_tree,SHAP background bootstrap,InternetService~StreamingTV,0.0,4
+decision_tree,SHAP background bootstrap,InternetService~TechSupport,0.02712418300653595,68
+decision_tree,SHAP background bootstrap,MonthlyCharges~OnlineBackup,0.16444444444444445,10
+decision_tree,SHAP background bootstrap,MonthlyCharges~OnlineSecurity,0.22521367521367525,52
+decision_tree,SHAP background bootstrap,MonthlyCharges~StreamingMovies,0.1542483660130719,17
+decision_tree,SHAP background bootstrap,MonthlyCharges~StreamingTV,0.05,4
+decision_tree,SHAP background bootstrap,MonthlyCharges~TechSupport,0.14596949891067537,51
+decision_tree,SHAP background bootstrap,OnlineBackup~OnlineSecurity,0.0,7
+decision_tree,SHAP background bootstrap,OnlineBackup~StreamingMovies,0.35555555555555557,1
+decision_tree,SHAP background bootstrap,OnlineBackup~TechSupport,0.2767676767676768,11
+decision_tree,SHAP background bootstrap,OnlineSecurity~StreamingMovies,0.18933333333333333,25
+decision_tree,SHAP background bootstrap,OnlineSecurity~StreamingTV,0.0,1
+decision_tree,SHAP background bootstrap,OnlineSecurity~TechSupport,0.16866096866096866,39
+decision_tree,SHAP background bootstrap,StreamingMovies~TechSupport,0.3037037037037037,12
+decision_tree,SHAP background bootstrap,StreamingTV~TechSupport,0.24444444444444446,3
+decision_tree,SHAP explainer seed,Contract~tenure,0.038717067583046966,97
+decision_tree,SHAP explainer seed,InternetService~MonthlyCharges,0.03813813813813814,74
+decision_tree,SHAP explainer seed,InternetService~OnlineBackup,0.03636363636363637,11
+decision_tree,SHAP explainer seed,InternetService~OnlineSecurity,0.038003220611916265,69
+decision_tree,SHAP explainer seed,InternetService~StreamingMovies,0.049999999999999996,24
+decision_tree,SHAP explainer seed,InternetService~StreamingTV,0.0,4
+decision_tree,SHAP explainer seed,InternetService~TechSupport,0.016747181964573272,69
+decision_tree,SHAP explainer seed,MonthlyCharges~OnlineBackup,0.21851851851851853,6
+decision_tree,SHAP explainer seed,MonthlyCharges~OnlineSecurity,0.08717948717948718,52
+decision_tree,SHAP explainer seed,MonthlyCharges~StreamingMovies,0.1623931623931624,13
+decision_tree,SHAP explainer seed,MonthlyCharges~StreamingTV,0.0,4
+decision_tree,SHAP explainer seed,MonthlyCharges~TechSupport,0.15555555555555556,52
+decision_tree,SHAP explainer seed,OnlineBackup~OnlineSecurity,0.04,5
+decision_tree,SHAP explainer seed,OnlineBackup~TechSupport,0.10277777777777777,8
+decision_tree,SHAP explainer seed,OnlineSecurity~StreamingMovies,0.16444444444444445,20
+decision_tree,SHAP explainer seed,OnlineSecurity~StreamingTV,0.0,2
+decision_tree,SHAP explainer seed,OnlineSecurity~TechSupport,0.18783068783068785,42
+decision_tree,SHAP explainer seed,StreamingMovies~TechSupport,0.08571428571428573,7
+decision_tree,SHAP explainer seed,StreamingTV~TechSupport,0.11851851851851852,3
+ebm,LIME seed,Contract~tenure,0.030116959064327483,76
+ebm,LIME seed,InternetService~MonthlyCharges,0.16252723311546843,51
+ebm,LIME seed,InternetService~OnlineBackup,0.0,7
+ebm,LIME seed,InternetService~OnlineSecurity,0.0347953216374269,76
+ebm,LIME seed,InternetService~StreamingTV,0.0,1
+ebm,LIME seed,InternetService~TechSupport,0.0,76
+ebm,LIME seed,MonthlyCharges~OnlineSecurity,0.03786008230452675,27
+ebm,LIME seed,MonthlyCharges~TechSupport,0.0,27
+ebm,LIME seed,MultipleLines~PhoneService,0.4335154826958106,61
+ebm,LIME seed,OnlineBackup~OnlineSecurity,0.028571428571428574,7
+ebm,LIME seed,OnlineBackup~TechSupport,0.07936507936507937,7
+ebm,LIME seed,OnlineSecurity~StreamingTV,0.0,1
+ebm,LIME seed,OnlineSecurity~TechSupport,0.11022222222222224,75
+ebm,LIME seed,StreamingTV~TechSupport,0.0,1
+ebm,SHAP background bootstrap,Contract~tenure,0.06910866910866911,91
+ebm,SHAP background bootstrap,InternetService~MonthlyCharges,0.06666666666666667,70
+ebm,SHAP background bootstrap,InternetService~OnlineBackup,0.0,4
+ebm,SHAP background bootstrap,InternetService~OnlineSecurity,0.03201911589008363,93
+ebm,SHAP background bootstrap,InternetService~TechSupport,0.017615176151761516,82
+ebm,SHAP background bootstrap,MonthlyCharges~OnlineBackup,0.0,2
+ebm,SHAP background bootstrap,MonthlyCharges~OnlineSecurity,0.12345679012345678,63
+ebm,SHAP background bootstrap,MonthlyCharges~TechSupport,0.09551656920077974,57
+ebm,SHAP background bootstrap,OnlineBackup~OnlineSecurity,0.08888888888888889,4
+ebm,SHAP background bootstrap,OnlineBackup~TechSupport,0.0,2
+ebm,SHAP background bootstrap,OnlineSecurity~TechSupport,0.21310541310541312,78
+ebm,SHAP explainer seed,Contract~tenure,0.013186813186813187,91
+ebm,SHAP explainer seed,InternetService~MonthlyCharges,0.008960573476702509,62
+ebm,SHAP explainer seed,InternetService~OnlineBackup,0.0,13
+ebm,SHAP explainer seed,InternetService~OnlineSecurity,0.03380281690140845,71
+ebm,SHAP explainer seed,InternetService~TechSupport,0.0,79
+ebm,SHAP explainer seed,MonthlyCharges~OnlineBackup,0.0,5
+ebm,SHAP explainer seed,MonthlyCharges~OnlineSecurity,0.024932249322493223,41
+ebm,SHAP explainer seed,MonthlyCharges~TechSupport,0.01904761904761905,49
+ebm,SHAP explainer seed,OnlineBackup~OnlineSecurity,0.0,6
+ebm,SHAP explainer seed,OnlineBackup~TechSupport,0.0,7
+ebm,SHAP explainer seed,OnlineSecurity~TechSupport,0.17085610200364298,61
+lightgbm,LIME seed,Contract~tenure,0.0,76
+lightgbm,LIME seed,InternetService~MonthlyCharges,0.009563994374120956,79
+lightgbm,LIME seed,InternetService~OnlineBackup,0.0,9
+lightgbm,LIME seed,InternetService~OnlineSecurity,0.09,100
+lightgbm,LIME seed,InternetService~StreamingMovies,0.0,11
+lightgbm,LIME seed,InternetService~TechSupport,0.004,100
+lightgbm,LIME seed,MonthlyCharges~OnlineBackup,0.0,3
+lightgbm,LIME seed,MonthlyCharges~OnlineSecurity,0.18593530239099862,79
+lightgbm,LIME seed,MonthlyCharges~StreamingMovies,0.0,3
+lightgbm,LIME seed,MonthlyCharges~TechSupport,0.11111111111111112,79
+lightgbm,LIME seed,OnlineBackup~OnlineSecurity,0.0,9
+lightgbm,LIME seed,OnlineBackup~StreamingMovies,0.5555555555555556,1
+lightgbm,LIME seed,OnlineBackup~TechSupport,0.0,9
+lightgbm,LIME seed,OnlineSecurity~StreamingMovies,0.0,11
+lightgbm,LIME seed,OnlineSecurity~TechSupport,0.05266666666666667,100
+lightgbm,LIME seed,StreamingMovies~TechSupport,0.0,11
+lightgbm,SHAP background bootstrap,Contract~tenure,0.08280701754385965,95
+lightgbm,SHAP background bootstrap,InternetService~MonthlyCharges,0.022222222222222223,79
+lightgbm,SHAP background bootstrap,InternetService~OnlineBackup,0.0,8
+lightgbm,SHAP background bootstrap,InternetService~OnlineSecurity,0.14177777777777778,100
+lightgbm,SHAP background bootstrap,InternetService~StreamingMovies,0.0,18
+lightgbm,SHAP background bootstrap,InternetService~TechSupport,0.03111111111111111,100
+lightgbm,SHAP background bootstrap,MonthlyCharges~OnlineBackup,0.0,6
+lightgbm,SHAP background bootstrap,MonthlyCharges~OnlineSecurity,0.06441631504922644,79
+lightgbm,SHAP background bootstrap,MonthlyCharges~StreamingMovies,0.07474747474747474,11
+lightgbm,SHAP background bootstrap,MonthlyCharges~TechSupport,0.16933895921237693,79
+lightgbm,SHAP background bootstrap,OnlineBackup~OnlineSecurity,0.0,8
+lightgbm,SHAP background bootstrap,OnlineBackup~TechSupport,0.0,8
+lightgbm,SHAP background bootstrap,OnlineSecurity~StreamingMovies,0.0,18
+lightgbm,SHAP background bootstrap,OnlineSecurity~TechSupport,0.08266666666666668,100
+lightgbm,SHAP background bootstrap,StreamingMovies~TechSupport,0.12222222222222223,18
+lightgbm,SHAP explainer seed,Contract~tenure,0.01168384879725086,97
+lightgbm,SHAP explainer seed,InternetService~MonthlyCharges,0.007032348804500704,79
+lightgbm,SHAP explainer seed,InternetService~OnlineBackup,0.0,3
+lightgbm,SHAP explainer seed,InternetService~OnlineSecurity,0.002,100
+lightgbm,SHAP explainer seed,InternetService~StreamingMovies,0.0,16
+lightgbm,SHAP explainer seed,InternetService~TechSupport,0.029180695847362513,99
+lightgbm,SHAP explainer seed,MonthlyCharges~OnlineBackup,0.0,2
+lightgbm,SHAP explainer seed,MonthlyCharges~OnlineSecurity,0.0,79
+lightgbm,SHAP explainer seed,MonthlyCharges~StreamingMovies,0.0,8
+lightgbm,SHAP explainer seed,MonthlyCharges~TechSupport,0.005982905982905983,78
+lightgbm,SHAP explainer seed,OnlineBackup~OnlineSecurity,0.0,3
+lightgbm,SHAP explainer seed,OnlineBackup~TechSupport,0.0,3
+lightgbm,SHAP explainer seed,OnlineSecurity~StreamingMovies,0.03333333333333333,16
+lightgbm,SHAP explainer seed,OnlineSecurity~TechSupport,0.014590347923681257,99
+lightgbm,SHAP explainer seed,StreamingMovies~TechSupport,0.013333333333333334,15
+logistic_regression,LIME seed,Contract~tenure,0.009555555555555557,100
+logistic_regression,LIME seed,InternetService~MonthlyCharges,0.0,28
+logistic_regression,LIME seed,InternetService~OnlineBackup,0.0,1
+logistic_regression,LIME seed,InternetService~OnlineSecurity,0.0,76
+logistic_regression,LIME seed,InternetService~TechSupport,0.0,76
+logistic_regression,LIME seed,MonthlyCharges~OnlineSecurity,0.331899641577061,31
+logistic_regression,LIME seed,MonthlyCharges~TechSupport,0.11111111111111112,28
+logistic_regression,LIME seed,MultipleLines~PhoneService,0.31984126984126987,28
+logistic_regression,LIME seed,OnlineBackup~OnlineSecurity,0.0,1
+logistic_regression,LIME seed,OnlineBackup~TechSupport,0.0,1
+logistic_regression,LIME seed,OnlineSecurity~TechSupport,0.22046783625730995,76
+logistic_regression,SHAP background bootstrap,Contract~tenure,0.04069912609238452,89
+logistic_regression,SHAP background bootstrap,InternetService~MonthlyCharges,0.06195286195286195,66
+logistic_regression,SHAP background bootstrap,InternetService~OnlineBackup,0.0,3
+logistic_regression,SHAP background bootstrap,InternetService~OnlineSecurity,0.15712682379349047,99
+logistic_regression,SHAP background bootstrap,InternetService~TechSupport,0.14791666666666667,96
+logistic_regression,SHAP background bootstrap,MonthlyCharges~OnlineBackup,0.0,1
+logistic_regression,SHAP background bootstrap,MonthlyCharges~OnlineSecurity,0.1044776119402985,67
+logistic_regression,SHAP background bootstrap,MonthlyCharges~TechSupport,0.11284722222222222,64
+logistic_regression,SHAP background bootstrap,MultipleLines~PhoneService,0.0,3
+logistic_regression,SHAP background bootstrap,OnlineBackup~OnlineSecurity,0.0,3
+logistic_regression,SHAP background bootstrap,OnlineBackup~TechSupport,0.0,3
+logistic_regression,SHAP background bootstrap,OnlineSecurity~TechSupport,0.2827033218785796,97
+logistic_regression,SHAP explainer seed,Contract~tenure,0.0,94
+logistic_regression,SHAP explainer seed,InternetService~MonthlyCharges,0.038986354775828465,57
+logistic_regression,SHAP explainer seed,InternetService~OnlineBackup,0.0,3
+logistic_regression,SHAP explainer seed,InternetService~OnlineSecurity,0.041223832528180356,69
+logistic_regression,SHAP explainer seed,InternetService~TechSupport,0.0,87
+logistic_regression,SHAP explainer seed,MonthlyCharges~OnlineBackup,0.0,3
+logistic_regression,SHAP explainer seed,MonthlyCharges~OnlineSecurity,0.01581196581196581,52
+logistic_regression,SHAP explainer seed,MonthlyCharges~TechSupport,0.0,68
+logistic_regression,SHAP explainer seed,OnlineBackup~OnlineSecurity,0.0,5
+logistic_regression,SHAP explainer seed,OnlineBackup~TechSupport,0.0,5
+logistic_regression,SHAP explainer seed,OnlineSecurity~TechSupport,0.009166666666666667,80
+xgboost,LIME seed,Contract~tenure,0.0,76
+xgboost,LIME seed,InternetService~MonthlyCharges,0.01209563994374121,79
+xgboost,LIME seed,InternetService~OnlineBackup,0.0,27
+xgboost,LIME seed,InternetService~OnlineSecurity,0.044000000000000004,100
+xgboost,LIME seed,InternetService~StreamingMovies,0.0,3
+xgboost,LIME seed,InternetService~TechSupport,0.002,100
+xgboost,LIME seed,MonthlyCharges~OnlineBackup,0.04722222222222222,16
+xgboost,LIME seed,MonthlyCharges~OnlineSecurity,0.1518987341772152,79
+xgboost,LIME seed,MonthlyCharges~TechSupport,0.07707454289732771,79
+xgboost,LIME seed,OnlineBackup~OnlineSecurity,0.0,27
+xgboost,LIME seed,OnlineBackup~StreamingMovies,0.4666666666666667,1
+xgboost,LIME seed,OnlineBackup~TechSupport,0.007407407407407408,27
+xgboost,LIME seed,OnlineSecurity~StreamingMovies,0.0,3
+xgboost,LIME seed,OnlineSecurity~TechSupport,0.05533333333333333,100
+xgboost,LIME seed,StreamingMovies~TechSupport,0.0,3
+xgboost,SHAP background bootstrap,Contract~tenure,0.08424908424908426,91
+xgboost,SHAP background bootstrap,InternetService~MonthlyCharges,0.029437229437229435,77
+xgboost,SHAP background bootstrap,InternetService~OnlineBackup,0.0,8
+xgboost,SHAP background bootstrap,InternetService~OnlineSecurity,0.11466666666666667,100
+xgboost,SHAP background bootstrap,InternetService~StreamingMovies,0.0,13
+xgboost,SHAP background bootstrap,InternetService~TechSupport,0.012371134020618556,97
+xgboost,SHAP background bootstrap,MonthlyCharges~OnlineBackup,0.0,5
+xgboost,SHAP background bootstrap,MonthlyCharges~OnlineSecurity,0.13968253968253969,77
+xgboost,SHAP background bootstrap,MonthlyCharges~StreamingMovies,0.2,5
+xgboost,SHAP background bootstrap,MonthlyCharges~TechSupport,0.19466666666666665,75
+xgboost,SHAP background bootstrap,OnlineBackup~OnlineSecurity,0.0,8
+xgboost,SHAP background bootstrap,OnlineBackup~TechSupport,0.025,8
+xgboost,SHAP background bootstrap,OnlineSecurity~StreamingMovies,0.05811965811965812,13
+xgboost,SHAP background bootstrap,OnlineSecurity~TechSupport,0.06368843069873997,97
+xgboost,SHAP background bootstrap,StreamingMovies~TechSupport,0.21212121212121213,11
+xgboost,SHAP explainer seed,Contract~tenure,0.016784869976359338,94
+xgboost,SHAP explainer seed,InternetService~MonthlyCharges,0.026234567901234566,72
+xgboost,SHAP explainer seed,InternetService~OnlineBackup,0.0,4
+xgboost,SHAP explainer seed,InternetService~OnlineSecurity,0.022446689113355782,99
+xgboost,SHAP explainer seed,InternetService~StreamingMovies,0.0,12
+xgboost,SHAP explainer seed,InternetService~TechSupport,0.0,94
+xgboost,SHAP explainer seed,MonthlyCharges~OnlineBackup,0.0,2
+xgboost,SHAP explainer seed,MonthlyCharges~OnlineSecurity,0.019092331768388107,71
+xgboost,SHAP explainer seed,MonthlyCharges~StreamingMovies,0.0,4
+xgboost,SHAP explainer seed,MonthlyCharges~TechSupport,0.03381642512077295,69
+xgboost,SHAP explainer seed,OnlineBackup~OnlineSecurity,0.0,4
+xgboost,SHAP explainer seed,OnlineBackup~TechSupport,0.0,4
+xgboost,SHAP explainer seed,OnlineSecurity~StreamingMovies,0.0,12
+xgboost,SHAP explainer seed,OnlineSecurity~TechSupport,0.02054958183990442,93
+xgboost,SHAP explainer seed,StreamingMovies~TechSupport,0.18333333333333335,8

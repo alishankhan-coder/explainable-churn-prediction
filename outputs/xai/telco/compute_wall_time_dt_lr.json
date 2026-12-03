@@ -1,0 +1,8 @@
+{
+  "wall_seconds": 524.4,
+  "workers": 2,
+  "models": [
+    "decision_tree",
+    "logistic_regression"
+  ]
+}

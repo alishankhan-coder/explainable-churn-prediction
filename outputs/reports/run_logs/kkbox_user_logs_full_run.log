@@ -1,0 +1,107 @@
+chunk 0: read 5,000,000 kept 249,327 (5s)
+chunk 1: read 5,000,000 kept 246,375 (10s)
+chunk 2: read 5,000,000 kept 248,955 (15s)
+chunk 3: read 5,000,000 kept 249,119 (20s)
+chunk 4: read 5,000,000 kept 248,928 (25s)
+chunk 5: read 5,000,000 kept 247,625 (30s)
+chunk 6: read 5,000,000 kept 249,130 (35s)
+chunk 7: read 5,000,000 kept 248,410 (40s)
+chunk 8: read 5,000,000 kept 247,210 (45s)
+chunk 9: read 5,000,000 kept 249,830 (50s)
+chunk 10: read 5,000,000 kept 248,104 (55s)
+chunk 11: read 5,000,000 kept 249,284 (60s)
+chunk 12: read 5,000,000 kept 247,061 (64s)
+chunk 13: read 5,000,000 kept 249,406 (69s)
+chunk 14: read 5,000,000 kept 246,709 (73s)
+chunk 15: read 5,000,000 kept 250,111 (78s)
+chunk 16: read 5,000,000 kept 247,178 (82s)
+chunk 17: read 5,000,000 kept 247,999 (87s)
+chunk 18: read 5,000,000 kept 249,790 (91s)
+chunk 19: read 5,000,000 kept 248,357 (96s)
+chunk 20: read 5,000,000 kept 248,916 (101s)
+chunk 21: read 5,000,000 kept 247,985 (106s)
+chunk 22: read 5,000,000 kept 248,421 (111s)
+chunk 23: read 5,000,000 kept 248,909 (115s)
+chunk 24: read 5,000,000 kept 247,593 (120s)
+chunk 25: read 5,000,000 kept 247,961 (124s)
+chunk 26: read 5,000,000 kept 248,207 (129s)
+chunk 27: read 5,000,000 kept 248,988 (134s)
+chunk 28: read 5,000,000 kept 249,168 (138s)
+chunk 29: read 5,000,000 kept 247,349 (143s)
+chunk 30: read 5,000,000 kept 249,032 (147s)
+chunk 31: read 5,000,000 kept 247,866 (152s)
+chunk 32: read 5,000,000 kept 249,015 (156s)
+chunk 33: read 5,000,000 kept 248,821 (161s)
+chunk 34: read 5,000,000 kept 246,318 (166s)
+chunk 35: read 5,000,000 kept 249,839 (170s)
+chunk 36: read 5,000,000 kept 249,591 (175s)
+chunk 37: read 5,000,000 kept 247,478 (179s)
+chunk 38: read 5,000,000 kept 248,391 (184s)
+chunk 39: read 5,000,000 kept 248,680 (188s)
+chunk 40: read 5,000,000 kept 249,216 (193s)
+chunk 41: read 5,000,000 kept 247,201 (197s)
+chunk 42: read 5,000,000 kept 249,386 (202s)
+chunk 43: read 5,000,000 kept 248,726 (207s)
+chunk 44: read 5,000,000 kept 246,878 (211s)
+chunk 45: read 5,000,000 kept 248,976 (216s)
+chunk 46: read 5,000,000 kept 249,125 (220s)
+chunk 47: read 5,000,000 kept 248,294 (225s)
+chunk 48: read 5,000,000 kept 248,606 (229s)
+chunk 49: read 5,000,000 kept 248,741 (234s)
+chunk 50: read 5,000,000 kept 246,574 (239s)
+chunk 51: read 5,000,000 kept 250,744 (245s)
+chunk 52: read 5,000,000 kept 248,522 (250s)
+chunk 53: read 5,000,000 kept 247,967 (256s)
+chunk 54: read 5,000,000 kept 248,709 (262s)
+chunk 55: read 5,000,000 kept 248,204 (267s)
+chunk 56: read 5,000,000 kept 248,662 (272s)
+chunk 57: read 5,000,000 kept 248,256 (278s)
+chunk 58: read 5,000,000 kept 249,353 (283s)
+chunk 59: read 5,000,000 kept 248,236 (289s)
+chunk 60: read 5,000,000 kept 247,863 (294s)
+chunk 61: read 5,000,000 kept 247,715 (299s)
+chunk 62: read 5,000,000 kept 249,131 (304s)
+chunk 63: read 5,000,000 kept 247,916 (309s)
+chunk 64: read 5,000,000 kept 249,172 (313s)
+chunk 65: read 5,000,000 kept 248,640 (318s)
+chunk 66: read 5,000,000 kept 247,870 (323s)
+chunk 67: read 5,000,000 kept 249,200 (327s)
+chunk 68: read 5,000,000 kept 247,659 (332s)
+chunk 69: read 5,000,000 kept 248,247 (337s)
+chunk 70: read 5,000,000 kept 248,837 (341s)
+chunk 71: read 5,000,000 kept 248,429 (346s)
+chunk 72: read 5,000,000 kept 247,572 (351s)
+chunk 73: read 5,000,000 kept 249,165 (355s)
+chunk 74: read 5,000,000 kept 247,403 (360s)
+chunk 75: read 5,000,000 kept 250,984 (364s)
+chunk 76: read 5,000,000 kept 246,361 (369s)
+chunk 77: read 5,000,000 kept 248,630 (373s)
+chunk 78: read 2,106,543 kept 105,615 (376s)
+{
+  "mode": "full",
+  "rows_read": 392106543,
+  "rows_kept": 19484221,
+  "rows_in_window": 199593870,
+  "filter_seconds": 376.5,
+  "total_seconds": 432.2,
+  "peak_rss_gb": 4.91,
+  "parts_bytes": 549377058,
+  "final_bytes": 246415119,
+  "consolidation": {
+    "rows_in_parts": 19484221,
+    "exact_duplicates_removed": 0,
+    "conflicting_msno_date_rows": 0,
+    "rows_final": 19484221,
+    "users": 151807,
+    "date_range": [
+      20160201,
+      20170131
+    ]
+  },
+  "cleaning": {
+    "secs_negative_to_nan": 23,
+    "secs_capped": 4320
+  },
+  "file_bytes": 30514081415
+}
+EXIT=0

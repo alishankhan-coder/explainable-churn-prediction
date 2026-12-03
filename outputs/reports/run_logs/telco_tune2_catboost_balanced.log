@@ -1,0 +1,3 @@
+tuned catboost__B_ChargesDeviation__balanced.json: CV PR-AUC 0.6721 in 63563.4 s
+EXIT=0
+2026-11-12T12:37:06+05:00

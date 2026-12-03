@@ -1,0 +1,10 @@
+model,config,customers,share_valid_scenario,share_realistic_primary,share_realistic_strict,share_realistic_strict_lo,share_realistic_strict_hi,n_lose_realistic_under_strict
+catboost,C1,100,1.0,1.0,0.54,0.44,0.64,46
+catboost,C2,100,0.54,0.54,0.54,0.44,0.64,0
+catboost,S1,100,1.0,1.0,0.54,0.44,0.64,46
+ebm,C1,100,0.97,0.97,0.51,0.41,0.6002499999999997,46
+ebm,C2,100,0.45,0.45,0.45,0.36,0.55,0
+ebm,S1,100,0.98,0.98,0.61,0.52,0.7002499999999997,37
+logistic_regression,C1,100,0.99,0.99,0.59,0.49,0.6802499999999998,40
+logistic_regression,C2,100,0.58,0.58,0.58,0.48,0.67,0
+logistic_regression,S1,100,0.99,0.99,0.66,0.56,0.75,33

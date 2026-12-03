@@ -1,0 +1,7 @@
+model,shap_main_s,lime_s,permutation_s,native_s,faithfulness_local_s,faithfulness_global_s,shap_stability_s
+catboost,1593.5,254.9,254.7,1.4,12.4,684.0,3462.0
+ebm,1671.9,296.0,273.5,548.7,14.0,741.3,3459.8
+logistic_regression,1383.4,217.8,262.8,0.0,7.6,758.1,1764.0
+xgboost,3219.7,505.1,1368.7,2.1,26.9,3571.8,7222.9
+lightgbm,7964.4,527.3,3227.2,6.1,47.1,7415.5,9569.4
+decision_tree,863.0,253.7,233.2,0.2,5.5,881.2,1521.7

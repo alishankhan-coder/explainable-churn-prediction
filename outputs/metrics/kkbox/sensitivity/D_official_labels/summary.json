@@ -1,0 +1,11 @@
+{
+  "feb_rows": 85663,
+  "official_rows_total": 992931,
+  "overlap": 85656,
+  "overlap_share_of_feb": 0.99991828444019,
+  "label_agreement_on_overlap": 0.9877183151209489,
+  "reconstructed_churn_on_overlap": 0.03503549080041095,
+  "official_churn_on_overlap": 0.046990286728308586,
+  "official_1_reconstructed_0": 1038,
+  "official_0_reconstructed_1": 14
+}

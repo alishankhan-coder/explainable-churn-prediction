@@ -1,0 +1,18 @@
+[validate] logistic_regression: fitted in 10.81 s
+[validate] decision_tree: fitted in 12.04 s
+[validate] xgboost: fitted in 32.55 s
+[validate] lightgbm: fitted in 16.57 s
+[validate] catboost: fitted in 130.14 s
+<VENV>\Lib\site-packages\interpret\glassbox\_ebm\_ebm.py:871: UserWarning: Missing values detected. Our visualizations do not currently display missing values. To retain the glassbox nature of the model you need to either set the missing values to an extreme value like -1000 that will be visible on the graphs, or manually examine the missing value score in ebm.term_scores_[term_index][0]
+  warn(
+[validate] ebm: fitted in 1399.86 s
+[december] bootstrap 1000 draws in 751 s
+                 model  pr_auc  roc_auc      f1  recall_top10   brier
+0  logistic_regression  0.6121   0.7912  0.6086        0.6169  0.0415
+1        decision_tree  0.5949   0.7517  0.5995        0.6143  0.0419
+2              xgboost  0.6150   0.7482  0.6148        0.6203  0.0407
+3             lightgbm  0.6144   0.7479  0.6155        0.6215  0.0407
+4             catboost  0.6155   0.7513  0.6151        0.6203  0.0406
+5                  ebm  0.6119   0.7625  0.6124        0.6204  0.0413
+reference model: catboost
+EXIT=0 2026-11-16T19:55:04+05:00

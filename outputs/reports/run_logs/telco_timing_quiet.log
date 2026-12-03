@@ -1,0 +1,6 @@
+{'model': 'logistic_regression', 'strategy': 'none', 'fit_seconds_median': 0.149, 'predict_ms_per_1000_median': 29.324, 'repeats': 3, 'threads': 1}
+{'model': 'decision_tree', 'strategy': 'none', 'fit_seconds_median': 0.131, 'predict_ms_per_1000_median': 26.329, 'repeats': 3, 'threads': 1}
+{'model': 'xgboost', 'strategy': 'none', 'fit_seconds_median': 1.784, 'predict_ms_per_1000_median': 41.488, 'repeats': 3, 'threads': 1}
+{'model': 'lightgbm', 'strategy': 'none', 'fit_seconds_median': 0.252, 'predict_ms_per_1000_median': 39.814, 'repeats': 3, 'threads': 1}
+{'model': 'catboost', 'strategy': 'none', 'fit_seconds_median': 40.979, 'predict_ms_per_1000_median': 49.942, 'repeats': 3, 'threads': 1}
+{'model': 'ebm', 'strategy': 'none', 'fit_seconds_median': 3.824, 'predict_ms_per_1000_median': 35.997, 'repeats': 3, 'threads': 1}

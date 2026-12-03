@@ -1,0 +1,4 @@
+model,solvable_C1_only,solvable_S1_only
+catboost,0,0
+ebm,0,1
+logistic_regression,0,0

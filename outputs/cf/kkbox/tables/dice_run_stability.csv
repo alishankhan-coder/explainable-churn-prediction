@@ -1,0 +1,13 @@
+model,config,kind,pairs,both_valid,one_sided,mean_jaccard
+catboost,C1,method,74,1.0,0.0,0.3723723723723724
+catboost,C1,seed,222,1.0,0.0,0.6262798512798512
+catboost,C2,method,74,1.0,0.0,0.4145216645216645
+catboost,C2,seed,222,1.0,0.0,0.5602566852566853
+ebm,C1,method,77,1.0,0.0,0.4004329004329004
+ebm,C1,seed,231,1.0,0.0,0.6434652648938364
+ebm,C2,method,77,1.0,0.0,0.4519944341372913
+ebm,C2,seed,231,1.0,0.0,0.5959200852057995
+logistic_regression,C1,method,74,1.0,0.0,0.37424924924924924
+logistic_regression,C1,seed,222,1.0,0.0,0.63003718003718
+logistic_regression,C2,method,74,1.0,0.0,0.4101244101244101
+logistic_regression,C2,seed,222,1.0,0.0,0.5400829400829401

@@ -1,0 +1,7 @@
+<VENV>\Lib\site-packages\joblib\externals\loky\process_executor.py:787: UserWarning: A worker stopped while some jobs were given to the executor. This can be caused by a too short worker timeout or by a memory leak.
+  warnings.warn(
+<VENV>\Lib\site-packages\joblib\externals\loky\process_executor.py:787: UserWarning: A worker stopped while some jobs were given to the executor. This can be caused by a too short worker timeout or by a memory leak.
+  warnings.warn(
+tuned catboost__B_ChargesDeviation__smotenc.json: CV PR-AUC 0.6575 in 71637.9 s
+EXIT=0
+2026-11-12T14:51:37+05:00

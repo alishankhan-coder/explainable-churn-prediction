@@ -1,0 +1,29 @@
+{
+  "model": "xgboost",
+  "study": "xgboost__primary",
+  "best_trial": 15,
+  "cv_pr_auc_mean": 0.6415374218672821,
+  "fold_pr_auc": [
+    0.6500648135913247,
+    0.632181628362929,
+    0.6423658236475926
+  ],
+  "best_iterations": [
+    712,
+    682,
+    875
+  ],
+  "params": {
+    "max_depth": 4,
+    "learning_rate": 0.017121581419691216,
+    "subsample": 0.8711389425355227,
+    "colsample_bytree": 0.5318592908619478,
+    "min_child_weight": 1.1082406237477032,
+    "reg_lambda": 0.4850396753759714
+  },
+  "n_complete": 20,
+  "n_failed": 0,
+  "budget": 20,
+  "tuning_seconds": 1798.8999999999999,
+  "oof_file": "studies/xgboost/trial_015_oof.npy"
+}

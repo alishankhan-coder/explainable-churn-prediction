@@ -1,0 +1,7 @@
+model,fit_seconds,n_fit_rows,n_es_rows,n_after_resampling,best_iteration
+logistic_regression,10.81,241284,0,241284,
+decision_tree,12.04,241284,0,241284,
+xgboost,32.55,241284,0,241284,756.0
+lightgbm,16.57,241284,0,241284,625.0
+catboost,130.14,241284,0,241284,612.0
+ebm,1399.86,241284,0,241284,

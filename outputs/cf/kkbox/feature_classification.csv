@@ -1,0 +1,50 @@
+feature,role,action_group,reason
+last_payment_method,actionable,payment,customer can switch payment channel; only to set-ups observed in >= 20 development users; method 41 never proposed (approval constraint 3)
+txn_count_365,immutable_history,,count of past transactions; history cannot be edited
+txn_count_180,immutable_history,,count of past transactions; history cannot be edited
+txn_count_90,immutable_history,,count of past transactions; history cannot be edited
+renewal_count_365,immutable_history,,count of past transactions; history cannot be edited
+cancel_count_365,immutable_history,,count of past transactions; history cannot be edited
+cancel_count_180,immutable_history,,count of past transactions; history cannot be edited
+days_since_last_txn,immutable_history,,historical timing of past transactions (approval constraint 1)
+days_since_first_txn_365,immutable_history,,historical timing of past transactions (approval constraint 1)
+days_to_expiry,immutable_history,,historical timing of past transactions (approval constraint 1)
+last_txn_is_cancel,immutable_history,,previous cancellation status (approval constraint 2)
+last_is_auto_renew,actionable,renewal,customer can enable auto-renew (0 -> 1 only; never disabled)
+auto_renew_share,derived,renewal,recomputed exactly: share + (new - old) / txn_count_365
+last_plan_days,excluded,,"a plan-length change would move the expiry date, contradicting the immutable days_to_expiry; auto-renew occurs only on 30-day plans in the data"
+mean_plan_days,immutable_history,,aggregate of past plans; unaffected because plan length and list price are not changed
+last_list_price,excluded,,catalogue price of the plan; changing it is a plan change (see last_plan_days); discounts are modelled through the amount paid instead
+last_amount_paid,actionable (C2 only),price,"service discount on the current period: only price points observed for the same plan in >= 20 development users, below the current price; not for cancellation transactions"
+mean_list_price,immutable_history,,aggregate of past plans; unaffected because plan length and list price are not changed
+mean_amount_paid,derived,price,recomputed exactly from the changed amount paid (non-cancel aggregates over renewal_count_365 transactions)
+std_amount_paid,derived,price,recomputed exactly from the changed amount paid (non-cancel aggregates over renewal_count_365 transactions)
+total_amount_paid,derived,price,recomputed exactly from the changed amount paid (non-cancel aggregates over renewal_count_365 transactions)
+last_discount,derived,price,recomputed exactly from the changed amount paid (non-cancel aggregates over renewal_count_365 transactions)
+mean_discount,derived,price,recomputed exactly from the changed amount paid (non-cancel aggregates over renewal_count_365 transactions)
+share_free_txn,derived,price,recomputed exactly from the changed amount paid (non-cancel aggregates over renewal_count_365 transactions)
+subscription_days_total,immutable_history,,aggregate of past plans; unaffected because plan length and list price are not changed
+paid_per_plan_day,derived,price,recomputed exactly from the changed amount paid (non-cancel aggregates over renewal_count_365 transactions)
+n_payment_methods,derived,payment,"recomputed by rule: 1 if txn_count_365 = 1, else +1 when the method changes (primary); n-1 and n used as robustness alternatives"
+n_distinct_plans,immutable_history,,aggregate of past plans; unaffected because plan length and list price are not changed
+prior_lapses,immutable_history,,historical timing of past transactions (approval constraint 1)
+mean_renewal_gap,immutable_history,,historical timing of past transactions (approval constraint 1)
+active_days_30,immutable_history,,historical listening activity (approval constraint 5)
+total_secs_30,immutable_history,,historical listening activity (approval constraint 5)
+num_unq_30,immutable_history,,historical listening activity (approval constraint 5)
+num_songs_30,immutable_history,,historical listening activity (approval constraint 5)
+active_days_90,immutable_history,,historical listening activity (approval constraint 5)
+total_secs_90,immutable_history,,historical listening activity (approval constraint 5)
+num_unq_90,immutable_history,,historical listening activity (approval constraint 5)
+num_songs_90,immutable_history,,historical listening activity (approval constraint 5)
+active_days_180,immutable_history,,historical listening activity (approval constraint 5)
+total_secs_180,immutable_history,,historical listening activity (approval constraint 5)
+num_unq_180,immutable_history,,historical listening activity (approval constraint 5)
+num_songs_180,immutable_history,,historical listening activity (approval constraint 5)
+completion_ratio_90,immutable_history,,historical listening activity (approval constraint 5)
+skip_ratio_90,immutable_history,,historical listening activity (approval constraint 5)
+secs_per_active_day_30,immutable_history,,historical listening activity (approval constraint 5)
+listening_trend,immutable_history,,historical listening activity (approval constraint 5)
+days_since_last_listen,immutable_history,,historical listening activity (approval constraint 5)
+active_months_180,immutable_history,,historical listening activity (approval constraint 5)
+has_logs_180,immutable_history,,historical listening activity (approval constraint 5)

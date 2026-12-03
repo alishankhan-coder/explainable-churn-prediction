@@ -1,0 +1,58 @@
+# Python / tooling
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+catboost_info/
+*.log.tmp
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+myenv/
+
+# Local secrets and credentials (never commit)
+.env
+.env.*
+!.env.example
+secrets/
+*.key
+*.pem
+kaggle.json
+
+# Datasets: not redistributed (see data/README.md). Keep only the folder placeholders.
+data/raw/*
+data/processed/*
+data/samples/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!data/samples/.gitkeep
+
+# External KKBox download, if placed inside the repository by mistake
+kkbox-churn-prediction-challenge/
+
+# Archives / incomplete downloads
+*.zip
+*.7z
+*.rar
+*.tar
+*.gz
+*.crdownload
+
+# Scratch output of re-runs
+outputs/**/tmp/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*
+.vscode/
+.idea/
+
+# NOTE: the frozen models (*.joblib), prediction-free result tables (*.parquet, *.npz, *.npy)
+# and figures under outputs/ ARE part of the repository on purpose. Do not add blanket
+# ignores for those extensions.

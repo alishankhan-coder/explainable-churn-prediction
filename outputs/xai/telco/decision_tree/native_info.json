@@ -1,0 +1,3 @@
+{
+  "kind": "shap.TreeExplainer path-dependent on the one-hot representation, summed per feature; probability scale"
+}

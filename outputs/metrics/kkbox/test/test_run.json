@@ -1,0 +1,11 @@
+{
+  "scored_at": "2026-11-16T21:51:49",
+  "rows": 85663,
+  "positives": 3001,
+  "seen": 78330,
+  "unseen": 7333,
+  "inputs_verified": 7,
+  "frozen_artefacts_verified": 13,
+  "reference_model": "catboost",
+  "disclosure": "February prevalence (3.50%) was reported descriptively in kkbox_feature_report.md before modelling; it informed no modelling decision."
+}

@@ -1,0 +1,33 @@
+{
+  "native": {
+    "seconds": 1.5
+  },
+  "shap_test": {
+    "seconds": 2533.1,
+    "rows": 1409,
+    "peak_rss_mb": 267.4
+  },
+  "lime": {
+    "seconds": 417.4,
+    "rows": 100,
+    "repeats": 10,
+    "peak_rss_mb": 267.4
+  },
+  "permutation": {
+    "seconds": 30.2,
+    "repeats": 30,
+    "units": 22
+  },
+  "shap_stability": {
+    "seconds": 2158.7,
+    "rows": 100,
+    "repeats": 10,
+    "peak_rss_mb": 267.4
+  },
+  "faithfulness_local": {
+    "seconds": 12.2
+  },
+  "faithfulness_global": {
+    "seconds": 105.7
+  }
+}

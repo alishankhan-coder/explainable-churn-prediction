@@ -1,0 +1,60 @@
+term,importance,is_pair
+last_is_auto_renew,0.46418328571593426,False
+total_amount_paid,0.3433221606278028,False
+days_to_expiry & last_list_price,0.3100916461109932,True
+days_since_last_txn,0.298865296972907,False
+last_payment_method,0.2910392431458538,False
+last_list_price,0.2805757961131314,False
+days_since_last_txn & last_list_price,0.2756515978982749,True
+days_to_expiry,0.2753268421898923,False
+days_since_last_listen,0.26168741597834266,False
+last_payment_method & days_to_expiry,0.22430200732526057,True
+num_unq_30,0.20244458367713225,False
+num_songs_30,0.1739925187508674,False
+days_to_expiry & paid_per_plan_day,0.16779387461143763,True
+mean_renewal_gap,0.16755552745057145,False
+active_days_30,0.15808191535899416,False
+mean_list_price,0.13724203729704904,False
+total_secs_180,0.13369475635267736,False
+days_since_last_txn & paid_per_plan_day,0.11928200206192031,True
+days_since_first_txn_365,0.11715214835081184,False
+num_songs_90,0.11245430124665173,False
+num_unq_180,0.10981543910916636,False
+num_songs_180,0.10849158895867238,False
+total_secs_30,0.10703808875449912,False
+paid_per_plan_day,0.09564851182017493,False
+txn_count_90,0.08619480417473785,False
+txn_count_365,0.08542097362000393,False
+active_days_90,0.08452496414266077,False
+mean_amount_paid,0.08142620984385424,False
+n_distinct_plans,0.07606896528398956,False
+days_since_last_txn & mean_list_price,0.07578324918238759,True
+num_unq_90,0.07367590823773602,False
+active_days_180,0.0694509367002592,False
+days_to_expiry & mean_list_price,0.06488720657584698,True
+txn_count_180,0.06378650281042605,False
+active_months_180,0.0631210645619928,False
+auto_renew_share,0.06296832025510349,False
+completion_ratio_90,0.05960437034289702,False
+std_amount_paid,0.05740741771894061,False
+secs_per_active_day_30,0.05696469602929889,False
+listening_trend,0.05340572818542919,False
+days_to_expiry & mean_amount_paid,0.05155959283023566,True
+mean_plan_days,0.051446476072940076,False
+share_free_txn,0.04923518755131527,False
+skip_ratio_90,0.04891056264075581,False
+total_secs_90,0.04843387182252515,False
+days_since_last_txn & last_amount_paid,0.048274143484709355,True
+renewal_count_365,0.046961977177647544,False
+subscription_days_total,0.03633374035378181,False
+last_amount_paid,0.035151221105961736,False
+last_txn_is_cancel,0.03495173228827212,False
+days_to_expiry & last_amount_paid,0.028726088205810647,True
+cancel_count_180,0.027751261580146618,False
+cancel_count_365,0.02222289496396122,False
+n_payment_methods,0.01955597522008584,False
+mean_discount,0.018648543047806554,False
+last_plan_days,0.016020534363000646,False
+prior_lapses,0.011884977020380993,False
+last_discount,0.0073037795894800705,False
+has_logs_180,0.006511630392417462,False

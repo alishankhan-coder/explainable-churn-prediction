@@ -1,0 +1,9 @@
+cohort,role,users_primary,users_original,membership_differs,immature_original,changed_final_vs_final,changed_naive_v1_rule,changed_naive_pct,churn_rate_primary,churn_rate_original_final_only,churn_rate_original_naive,reason: renewal present only in v2 although dated within v1 coverage,reason: renewal dated after v1 ends (2017-02-28): only in v2
+201608,tuning-train,77678,77678,0,0,101,101,0.13,0.03639,0.03769,0.03769,101.0,0.0
+201609,tuning-train,82383,82383,0,0,172,172,0.209,0.05875,0.06084,0.06084,172.0,0.0
+201610,tuning-train,81223,81223,0,0,221,221,0.272,0.03215,0.03487,0.03487,221.0,0.0
+201611,refit only,87027,87027,0,0,289,289,0.332,0.08713,0.09045,0.09045,289.0,0.0
+201612,validation,85784,85784,0,0,301,301,0.351,0.07604,0.07955,0.07955,301.0,0.0
+201701,unused (gap),84498,84498,0,42,446,455,0.538,0.04064,0.04555,0.04602,455.0,0.0
+201702,test,85663,85663,0,5874,0,2873,3.354,0.03503,0.0,0.06857,460.0,2413.0
+201703,not used (immature),85553,85553,0,85553,0,82006,95.854,0.00158,0.0,1.0,0.0,82006.0

@@ -1,0 +1,25 @@
+model,source,kendall_vs_full,top5_overlap_vs_full,kendall_pairwise,top5_overlap_pairwise
+catboost,"SHAP global, bootstrap of test rows (200)",0.9899999999999999,1.0,,
+catboost,"SHAP global, background bootstrap (10 runs, common 100)",,,0.9823261858349576,1.0
+catboost,"LIME global, seeds (10 runs, common 100)",,,0.9695906432748536,1.0
+catboost,"Permutation importance, single repeats (30)",,,0.6831188038255466,0.8583908045977012
+ebm,"SHAP global, bootstrap of test rows (200)",0.9959064327485379,1.0,,
+ebm,"SHAP global, background bootstrap (10 runs, common 100)",,,0.9740090968161143,1.0
+ebm,"LIME global, seeds (10 runs, common 100)",,,0.9859649122807017,1.0
+ebm,"Permutation importance, single repeats (30)",,,0.6795006099455797,0.7535632183908045
+logistic_regression,"SHAP global, bootstrap of test rows (200)",0.9884210526315789,1.0,,
+logistic_regression,"SHAP global, background bootstrap (10 runs, common 100)",,,0.976348278102664,1.0
+logistic_regression,"LIME global, seeds (10 runs, common 100)",,,0.9857050032488628,1.0
+logistic_regression,"Permutation importance, single repeats (30)",,,0.5659076117170183,0.735632183908046
+xgboost,"SHAP global, bootstrap of test rows (200)",0.9976023391812865,1.0,,
+xgboost,"SHAP global, background bootstrap (10 runs, common 100)",,,0.9794671864847301,0.9066666666666664
+xgboost,"LIME global, seeds (10 runs, common 100)",,,0.9740090968161143,1.0
+xgboost,"Permutation importance, single repeats (30)",,,0.6819908304293151,0.7774712643678162
+lightgbm,"SHAP global, bootstrap of test rows (200)",0.9989411764705881,1.0,,
+lightgbm,"SHAP global, background bootstrap (10 runs, common 100)",,,0.9856209150326796,0.9600000000000001
+lightgbm,"LIME global, seeds (10 runs, common 100)",,,0.9693307342430147,1.0
+lightgbm,"Permutation importance, single repeats (30)",,,0.7221653715566999,0.8836781609195403
+decision_tree,"SHAP global, bootstrap of test rows (200)",0.990909090909091,0.919,,
+decision_tree,"SHAP global, background bootstrap (10 runs, common 100)",,,0.9657912457912458,0.9244444444444442
+decision_tree,"LIME global, seeds (10 runs, common 100)",,,0.9456790123456791,1.0
+decision_tree,"Permutation importance, single repeats (30)",,,0.63502589277239,0.8165517241379311

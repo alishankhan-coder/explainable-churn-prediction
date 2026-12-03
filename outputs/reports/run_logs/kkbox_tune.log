@@ -1,0 +1,139 @@
+START 2026-11-16T15:24:02+05:00
+[logistic_regression] 0/15 trials already complete
+[logistic_regression] trial 0: mean fold PR-AUC 0.6040 (folds 0.6114, 0.5985, 0.6022) iters [None, None, None] in 18 s  {"C": 0.017670169402947963}
+[logistic_regression] trial 1: mean fold PR-AUC 0.6083 (folds 0.6152, 0.6024, 0.6074) iters [None, None, None] in 23 s  {"C": 50.61576888752309}
+[logistic_regression] trial 2: mean fold PR-AUC 0.6082 (folds 0.6152, 0.6020, 0.6073) iters [None, None, None] in 23 s  {"C": 2.465832945854912}
+[logistic_regression] trial 3: mean fold PR-AUC 0.6079 (folds 0.6151, 0.6019, 0.6068) iters [None, None, None] in 24 s  {"C": 0.39079671568228835}
+[logistic_regression] trial 4: mean fold PR-AUC 0.5927 (folds 0.6007, 0.5849, 0.5926) iters [None, None, None] in 12 s  {"C": 0.0008632008168602544}
+[logistic_regression] trial 5: mean fold PR-AUC 0.5927 (folds 0.6007, 0.5849, 0.5926) iters [None, None, None] in 12 s  {"C": 0.0008629132190071859}
+[logistic_regression] trial 6: mean fold PR-AUC 0.5828 (folds 0.5927, 0.5737, 0.5820) iters [None, None, None] in 10 s  {"C": 0.00022310108018679258}
+[logistic_regression] trial 7: mean fold PR-AUC 0.6082 (folds 0.6152, 0.6020, 0.6074) iters [None, None, None] in 22 s  {"C": 15.741890047456648}
+[logistic_regression] trial 8: mean fold PR-AUC 0.6082 (folds 0.6152, 0.6021, 0.6073) iters [None, None, None] in 29 s  {"C": 0.4042872735027334}
+[logistic_regression] trial 9: mean fold PR-AUC 0.6082 (folds 0.6152, 0.6020, 0.6074) iters [None, None, None] in 45 s  {"C": 1.7718847354806828}
+[logistic_regression] trial 10: mean fold PR-AUC 0.6084 (folds 0.6153, 0.6021, 0.6077) iters [None, None, None] in 30 s  {"C": 66.3707571345052}
+[logistic_regression] trial 11: mean fold PR-AUC 0.6083 (folds 0.6155, 0.6023, 0.6072) iters [None, None, None] in 32 s  {"C": 56.61867321769052}
+[logistic_regression] trial 12: mean fold PR-AUC 0.6083 (folds 0.6152, 0.6021, 0.6075) iters [None, None, None] in 31 s  {"C": 76.23291656513322}
+[logistic_regression] trial 13: mean fold PR-AUC 0.6082 (folds 0.6153, 0.6020, 0.6073) iters [None, None, None] in 30 s  {"C": 8.889527146321171}
+[logistic_regression] trial 14: mean fold PR-AUC 0.6083 (folds 0.6154, 0.6021, 0.6074) iters [None, None, None] in 19 s  {"C": 87.94080529754362}
+[logistic_regression] best trial 10: CV PR-AUC 0.6084 {'C': 66.3707571345052}
+[decision_tree] 0/15 trials already complete
+[decision_tree] trial 0: mean fold PR-AUC 0.5113 (folds 0.5216, 0.5006, 0.5116) iters [None, None, None] in 14 s  {"max_depth": 6, "min_samples_leaf": 1481, "criterion": "gini", "ccp_alpha": 4.20798866960663e-07}
+[decision_tree] trial 1: mean fold PR-AUC 0.5241 (folds 0.5338, 0.5149, 0.5237) iters [None, None, None] in 11 s  {"max_depth": 4, "min_samples_leaf": 6, "criterion": "gini", "ccp_alpha": 6.796578090758147e-05}
+[decision_tree] trial 2: mean fold PR-AUC 0.3436 (folds 0.3473, 0.3419, 0.3417) iters [None, None, None] in 9 s  {"max_depth": 2, "min_samples_leaf": 1665, "criterion": "gini", "ccp_alpha": 5.337032762603952e-07}
+[decision_tree] trial 3: mean fold PR-AUC 0.5286 (folds 0.5385, 0.5202, 0.5270) iters [None, None, None] in 11 s  {"max_depth": 4, "min_samples_leaf": 29, "criterion": "gini", "ccp_alpha": 1.4618962793704944e-06}
+[decision_tree] trial 4: mean fold PR-AUC 0.5907 (folds 0.6038, 0.5858, 0.5825) iters [None, None, None] in 19 s  {"max_depth": 9, "min_samples_leaf": 11, "criterion": "entropy", "ccp_alpha": 6.6723671704642e-06}
+[decision_tree] trial 5: mean fold PR-AUC 0.5720 (folds 0.5873, 0.5618, 0.5668) iters [None, None, None] in 22 s  {"max_depth": 12, "min_samples_leaf": 15, "criterion": "entropy", "ccp_alpha": 1.5339162591163606e-07}
+[decision_tree] trial 6: mean fold PR-AUC 0.5402 (folds 0.5426, 0.5432, 0.5349) iters [None, None, None] in 20 s  {"max_depth": 9, "min_samples_leaf": 13, "criterion": "entropy", "ccp_alpha": 0.0007286653737491038}
+[decision_tree] trial 7: mean fold PR-AUC 0.5906 (folds 0.5983, 0.5840, 0.5895) iters [None, None, None] in 26 s  {"max_depth": 12, "min_samples_leaf": 29, "criterion": "entropy", "ccp_alpha": 5.762487216478598e-06}
+[decision_tree] trial 8: mean fold PR-AUC 0.5058 (folds 0.5162, 0.5013, 0.4999) iters [None, None, None] in 14 s  {"max_depth": 3, "min_samples_leaf": 92, "criterion": "entropy", "ccp_alpha": 1.0842262717330158e-06}
+[decision_tree] trial 9: mean fold PR-AUC 0.5999 (folds 0.6089, 0.5946, 0.5962) iters [None, None, None] in 24 s  {"max_depth": 10, "min_samples_leaf": 30, "criterion": "entropy", "ccp_alpha": 5.48804700076604e-07}
+[decision_tree] trial 10: mean fold PR-AUC 0.5544 (folds 0.5619, 0.5477, 0.5536) iters [None, None, None] in 24 s  {"max_depth": 11, "min_samples_leaf": 717, "criterion": "entropy", "ccp_alpha": 0.00010033891860103207}
+[decision_tree] trial 11: mean fold PR-AUC 0.6034 (folds 0.6179, 0.5966, 0.5956) iters [None, None, None] in 16 s  {"max_depth": 8, "min_samples_leaf": 72, "criterion": "entropy", "ccp_alpha": 1.4240404409060736e-07}
+[decision_tree] trial 12: mean fold PR-AUC 0.5955 (folds 0.6062, 0.5832, 0.5970) iters [None, None, None] in 17 s  {"max_depth": 9, "min_samples_leaf": 347, "criterion": "entropy", "ccp_alpha": 9.614134300089837e-07}
+[decision_tree] trial 13: mean fold PR-AUC 0.5474 (folds 0.5600, 0.5370, 0.5452) iters [None, None, None] in 11 s  {"max_depth": 4, "min_samples_leaf": 67, "criterion": "entropy", "ccp_alpha": 1.3457219148007083e-07}
+[decision_tree] trial 14: mean fold PR-AUC 0.5951 (folds 0.6053, 0.5888, 0.5912) iters [None, None, None] in 17 s  {"max_depth": 8, "min_samples_leaf": 17, "criterion": "entropy", "ccp_alpha": 1.2017191441542176e-07}
+[decision_tree] best trial 11: CV PR-AUC 0.6034 {'max_depth': 8, 'min_samples_leaf': 72, 'criterion': 'entropy', 'ccp_alpha': 1.4240404409060736e-07}
+[lightgbm] 0/20 trials already complete
+[lightgbm] trial 0: mean fold PR-AUC 0.6253 (folds 0.6333, 0.6164, 0.6261) iters [32, 16, 27] in 9 s  {"num_leaves": 28, "learning_rate": 0.2536999076681772, "min_child_samples": 173, "subsample": 0.7993292420985183, "colsample_bytree": 0.4936111842654619, "reg_lambda": 0.004207053950287938}
+[lightgbm] trial 1: mean fold PR-AUC 0.6343 (folds 0.6407, 0.6268, 0.6353) iters [146, 204, 85] in 15 s  {"num_leaves": 9, "learning_rate": 0.19030368381735815, "min_child_samples": 103, "subsample": 0.8540362888980227, "colsample_bytree": 0.41235069657748147, "reg_lambda": 7.579479953348009}
+[lightgbm] trial 2: mean fold PR-AUC 0.6376 (folds 0.6445, 0.6298, 0.6383) iters [199, 224, 209] in 53 s  {"num_leaves": 142, "learning_rate": 0.020589728197687916, "min_child_samples": 20, "subsample": 0.5917022549267169, "colsample_bytree": 0.5825453457757226, "reg_lambda": 0.12561043700013558}
+[lightgbm] trial 3: mean fold PR-AUC 0.6401 (folds 0.6471, 0.6322, 0.6410) iters [196, 185, 292] in 25 s  {"num_leaves": 34, "learning_rate": 0.02692655251486473, "min_child_samples": 107, "subsample": 0.569746930326021, "colsample_bytree": 0.5752867891211308, "reg_lambda": 0.029204338471814112}
+[lightgbm] trial 4: mean fold PR-AUC 0.6286 (folds 0.6330, 0.6214, 0.6314) iters [27, 25, 22] in 8 s  {"num_leaves": 38, "learning_rate": 0.14447746112718687, "min_child_samples": 21, "subsample": 0.7571172192068059, "colsample_bytree": 0.7554487413172255, "reg_lambda": 0.0015339162591163618}
+[lightgbm] trial 5: mean fold PR-AUC 0.6409 (folds 0.6497, 0.6325, 0.6407) iters [296, 511, 345] in 47 s  {"num_leaves": 64, "learning_rate": 0.0178601378893971, "min_child_samples": 12, "subsample": 0.9744427686266666, "colsample_bytree": 0.9793792198447356, "reg_lambda": 1.7123375973163988}
+[lightgbm] trial 6: mean fold PR-AUC 0.6420 (folds 0.6515, 0.6331, 0.6415) iters [727, 529, 595] in 58 s  {"num_leaves": 22, "learning_rate": 0.013940346079873234, "min_child_samples": 143, "subsample": 0.7200762468698007, "colsample_bytree": 0.47322294090686734, "reg_lambda": 0.09565499215943825}
+[lightgbm] trial 7: mean fold PR-AUC 0.6308 (folds 0.6396, 0.6217, 0.6311) iters [59, 83, 79] in 11 s  {"num_leaves": 8, "learning_rate": 0.22038218939289875, "min_child_samples": 27, "subsample": 0.831261142176991, "colsample_bytree": 0.5870266456536466, "reg_lambda": 0.12030178871154672}
+[lightgbm] trial 8: mean fold PR-AUC 0.6392 (folds 0.6481, 0.6302, 0.6394) iters [319, 362, 383] in 45 s  {"num_leaves": 52, "learning_rate": 0.01875220945578641, "min_child_samples": 444, "subsample": 0.8875664116805573, "colsample_bytree": 0.9636993649385135, "reg_lambda": 3.7958531426706403}
+[lightgbm] trial 9: mean fold PR-AUC 0.6044 (folds 0.6066, 0.5970, 0.6094) iters [15, 13, 11] in 6 s  {"num_leaves": 62, "learning_rate": 0.22999586428143728, "min_child_samples": 13, "subsample": 0.5979914312095727, "colsample_bytree": 0.4271363733463229, "reg_lambda": 0.02001342062287998}
+[lightgbm] trial 10: mean fold PR-AUC 0.6401 (folds 0.6497, 0.6297, 0.6408) iters [654, 669, 913] in 31 s  {"num_leaves": 10, "learning_rate": 0.022367315997298458, "min_child_samples": 43, "subsample": 0.8606606735499769, "colsample_bytree": 0.4513808301833317, "reg_lambda": 0.026817968089577086}
+[lightgbm] trial 11: mean fold PR-AUC 0.6404 (folds 0.6486, 0.6304, 0.6421) iters [204, 206, 193] in 19 s  {"num_leaves": 83, "learning_rate": 0.02947888130830553, "min_child_samples": 24, "subsample": 0.9143501322347026, "colsample_bytree": 0.4086784461191304, "reg_lambda": 0.7649858124213893}
+[lightgbm] trial 12: mean fold PR-AUC 0.6378 (folds 0.6471, 0.6292, 0.6372) iters [219, 262, 177] in 24 s  {"num_leaves": 114, "learning_rate": 0.02355082641731689, "min_child_samples": 36, "subsample": 0.9916613054783405, "colsample_bytree": 0.9079372910458675, "reg_lambda": 0.7498923812570062}
+[lightgbm] trial 13: mean fold PR-AUC 0.6419 (folds 0.6511, 0.6334, 0.6411) iters [551, 337, 353] in 35 s  {"num_leaves": 36, "learning_rate": 0.016427116753375014, "min_child_samples": 19, "subsample": 0.6767639267153623, "colsample_bytree": 0.9606611832447831, "reg_lambda": 0.11948659026509899}
+[lightgbm] trial 14: mean fold PR-AUC 0.6423 (folds 0.6508, 0.6333, 0.6426) iters [528, 513, 540] in 40 s  {"num_leaves": 40, "learning_rate": 0.012665205582332981, "min_child_samples": 22, "subsample": 0.6777945546639896, "colsample_bytree": 0.5661735484929242, "reg_lambda": 0.14686132517288591}
+[lightgbm] trial 15: mean fold PR-AUC 0.6407 (folds 0.6499, 0.6313, 0.6410) iters [696, 479, 844] in 43 s  {"num_leaves": 13, "learning_rate": 0.0181850638104956, "min_child_samples": 144, "subsample": 0.6213034086281295, "colsample_bytree": 0.4624912845895915, "reg_lambda": 0.16325225464482643}
+[lightgbm] trial 16: mean fold PR-AUC 0.6426 (folds 0.6508, 0.6341, 0.6428) iters [574, 577, 725] in 45 s  {"num_leaves": 29, "learning_rate": 0.011741979760724917, "min_child_samples": 151, "subsample": 0.8021229382867678, "colsample_bytree": 0.5709970083266243, "reg_lambda": 0.16080568224178687}
+[lightgbm] trial 17: mean fold PR-AUC 0.6418 (folds 0.6503, 0.6321, 0.6430) iters [543, 495, 497] in 44 s  {"num_leaves": 52, "learning_rate": 0.013228576062399062, "min_child_samples": 18, "subsample": 0.7369108085399472, "colsample_bytree": 0.5165602853012735, "reg_lambda": 0.4593434718833803}
+[lightgbm] trial 18: mean fold PR-AUC 0.6402 (folds 0.6488, 0.6304, 0.6414) iters [359, 427, 364] in 39 s  {"num_leaves": 36, "learning_rate": 0.01824739530752006, "min_child_samples": 311, "subsample": 0.7883346896134651, "colsample_bytree": 0.5588298681798947, "reg_lambda": 0.6962694852517165}
+[lightgbm] trial 19: mean fold PR-AUC 0.6409 (folds 0.6490, 0.6324, 0.6412) iters [420, 460, 500] in 31 s  {"num_leaves": 36, "learning_rate": 0.016747105159187717, "min_child_samples": 47, "subsample": 0.661209107860516, "colsample_bytree": 0.5620920516921496, "reg_lambda": 0.0634632494636239}
+[lightgbm] best trial 16: CV PR-AUC 0.6426 {'num_leaves': 29, 'learning_rate': 0.011741979760724917, 'min_child_samples': 151, 'subsample': 0.8021229382867678, 'colsample_bytree': 0.5709970083266243, 'reg_lambda': 0.16080568224178687}
+[xgboost] 0/20 trials already complete
+[xgboost] trial 0: mean fold PR-AUC 0.6259 (folds 0.6347, 0.6160, 0.6270) iters [25, 34, 28] in 12 s  {"max_depth": 5, "learning_rate": 0.2536999076681772, "subsample": 0.8659969709057025, "colsample_bytree": 0.759195090518222, "min_child_weight": 2.05133826308745, "reg_lambda": 0.004207053950287938}
+[xgboost] trial 1: mean fold PR-AUC 0.6369 (folds 0.6454, 0.6290, 0.6362) iters [224, 260, 339] in 41 s  {"max_depth": 2, "learning_rate": 0.19030368381735815, "subsample": 0.8005575058716043, "colsample_bytree": 0.8248435466776274, "min_child_weight": 1.0994335574766196, "reg_lambda": 7.579479953348009}
+[xgboost] trial 2: mean fold PR-AUC 0.6379 (folds 0.6458, 0.6286, 0.6394) iters [279, 214, 242] in 106 s  {"max_depth": 9, "learning_rate": 0.020589728197687916, "subsample": 0.5909124836035503, "colsample_bytree": 0.5100427059120604, "min_child_weight": 4.059611610484305, "reg_lambda": 0.12561043700013558}
+[xgboost] trial 3: mean fold PR-AUC 0.6413 (folds 0.6493, 0.6321, 0.6425) iters [411, 288, 359] in 59 s  {"max_depth": 5, "learning_rate": 0.02692655251486473, "subsample": 0.8059264473611898, "colsample_bytree": 0.4836963163912251, "min_child_weight": 3.839629299804171, "reg_lambda": 0.029204338471814112}
+[xgboost] trial 4: mean fold PR-AUC 0.6342 (folds 0.6415, 0.6260, 0.6350) iters [51, 37, 46] in 17 s  {"max_depth": 6, "learning_rate": 0.14447746112718687, "subsample": 0.5998368910791798, "colsample_bytree": 0.708540663048167, "min_child_weight": 15.304852121831463, "reg_lambda": 0.0015339162591163618}
+[xgboost] trial 5: mean fold PR-AUC 0.6223 (folds 0.6330, 0.6113, 0.6227) iters [978, 747, 1142] in 144 s  {"max_depth": 7, "learning_rate": 0.0178601378893971, "subsample": 0.5325257964926398, "colsample_bytree": 0.9693313223519999, "min_child_weight": 85.3618986286683, "reg_lambda": 1.7123375973163988}
+[xgboost] trial 6: mean fold PR-AUC 0.6413 (folds 0.6496, 0.6320, 0.6424) iters [1151, 886, 1269] in 163 s  {"max_depth": 4, "learning_rate": 0.013940346079873234, "subsample": 0.8421165132560784, "colsample_bytree": 0.6640914962437607, "min_child_weight": 1.7541893487450793, "reg_lambda": 0.09565499215943825}
+[xgboost] trial 7: mean fold PR-AUC 0.6342 (folds 0.6420, 0.6271, 0.6336) iters [310, 153, 218] in 33 s  {"max_depth": 2, "learning_rate": 0.22038218939289875, "subsample": 0.6293899908000085, "colsample_bytree": 0.7975133706123891, "min_child_weight": 4.201672054372529, "reg_lambda": 0.12030178871154672}
+[xgboost] trial 8: mean fold PR-AUC 0.6368 (folds 0.6456, 0.6277, 0.6371) iters [493, 580, 1187] in 106 s  {"max_depth": 6, "learning_rate": 0.01875220945578641, "subsample": 0.9847923138822793, "colsample_bytree": 0.8650796940166687, "min_child_weight": 75.68292060167619, "reg_lambda": 3.7958531426706403}
+[xgboost] trial 9: mean fold PR-AUC 0.6127 (folds 0.6184, 0.6040, 0.6158) iters [15, 18, 13] in 14 s  {"max_depth": 7, "learning_rate": 0.22999586428143728, "subsample": 0.5442462510259598, "colsample_bytree": 0.5175897174514872, "min_child_weight": 1.231557172366602, "reg_lambda": 0.02001342062287998}
+[xgboost] trial 10: mean fold PR-AUC 0.6408 (folds 0.6497, 0.6316, 0.6413) iters [733, 1029, 1006] in 110 s  {"max_depth": 4, "learning_rate": 0.011436997856439585, "subsample": 0.9929274618600034, "colsample_bytree": 0.9713766785409351, "min_child_weight": 5.285248108879183, "reg_lambda": 0.051081133971843155}
+[xgboost] trial 11: mean fold PR-AUC 0.6401 (folds 0.6479, 0.6309, 0.6415) iters [623, 445, 393] in 61 s  {"max_depth": 4, "learning_rate": 0.03957694332225915, "subsample": 0.8697985481681407, "colsample_bytree": 0.403120965239414, "min_child_weight": 6.815673098855707, "reg_lambda": 0.04178723526716557}
+[xgboost] trial 12: mean fold PR-AUC 0.6407 (folds 0.6492, 0.6314, 0.6414) iters [1767, 1522, 1708] in 180 s  {"max_depth": 3, "learning_rate": 0.014920719156854964, "subsample": 0.8134438593402223, "colsample_bytree": 0.6562669362506245, "min_child_weight": 1.1990048030907061, "reg_lambda": 0.0036221808698491593}
+[xgboost] trial 13: mean fold PR-AUC 0.6410 (folds 0.6491, 0.6327, 0.6414) iters [507, 362, 455] in 57 s  {"max_depth": 4, "learning_rate": 0.032498780508642015, "subsample": 0.8068232281108964, "colsample_bytree": 0.7923547296986774, "min_child_weight": 1.5378215951914158, "reg_lambda": 0.33006768324064234}
+[xgboost] trial 14: mean fold PR-AUC 0.6405 (folds 0.6491, 0.6326, 0.6398) iters [331, 263, 200] in 47 s  {"max_depth": 7, "learning_rate": 0.02053813447711508, "subsample": 0.8635597667033081, "colsample_bytree": 0.7731512172531121, "min_child_weight": 3.3793247906849664, "reg_lambda": 0.10675954904137663}
+[xgboost] trial 15: mean fold PR-AUC 0.6415 (folds 0.6501, 0.6322, 0.6424) iters [712, 682, 875] in 90 s  {"max_depth": 4, "learning_rate": 0.017121581419691216, "subsample": 0.8711389425355227, "colsample_bytree": 0.5318592908619478, "min_child_weight": 1.1082406237477032, "reg_lambda": 0.4850396753759714}
+[xgboost] trial 16: mean fold PR-AUC 0.6414 (folds 0.6493, 0.6322, 0.6428) iters [673, 887, 813] in 93 s  {"max_depth": 4, "learning_rate": 0.019833858438617333, "subsample": 0.8596900205675311, "colsample_bytree": 0.48179629832265236, "min_child_weight": 2.2458352097214807, "reg_lambda": 0.3520959504992203}
+[xgboost] trial 17: mean fold PR-AUC 0.6407 (folds 0.6494, 0.6317, 0.6409) iters [1997, 1525, 1813] in 180 s  {"max_depth": 3, "learning_rate": 0.014433720100582983, "subsample": 0.8898697766931285, "colsample_bytree": 0.4981754913613521, "min_child_weight": 2.8668609166615058, "reg_lambda": 1.1291994976731565}
+[xgboost] trial 18: mean fold PR-AUC 0.6407 (folds 0.6488, 0.6318, 0.6415) iters [310, 279, 241] in 60 s  {"max_depth": 7, "learning_rate": 0.0237951805680509, "subsample": 0.8336644538385544, "colsample_bytree": 0.5079650045467796, "min_child_weight": 3.7728961512638506, "reg_lambda": 1.241273777708796}
+[xgboost] trial 19: mean fold PR-AUC 0.6378 (folds 0.6460, 0.6297, 0.6376) iters [1166, 1411, 983] in 228 s  {"max_depth": 2, "learning_rate": 0.05057403189780992, "subsample": 0.9345575539597943, "colsample_bytree": 0.611455316678116, "min_child_weight": 1.0975521173245968, "reg_lambda": 1.4693860922294095}
+[xgboost] best trial 15: CV PR-AUC 0.6415 {'max_depth': 4, 'learning_rate': 0.017121581419691216, 'subsample': 0.8711389425355227, 'colsample_bytree': 0.5318592908619478, 'min_child_weight': 1.1082406237477032, 'reg_lambda': 0.4850396753759714}
+[ebm] 0/10 trials already complete
+Traceback (most recent call last):
+  File "<VENV>\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 397, in main
+    cache[rtype][name] -= 1
+    ~~~~~~~~~~~~^^^^^^
+KeyError: '<TEMP>\\joblib_memmapping_folder_33124_7c846cca3c0d477fac7a65764bd8664c_0ae8b8da928e45bd81f3941d3732b40c\\33124-2190019380560-af9dd2dc998e4fb9a842720004e5da19.pkl'
+Traceback (most recent call last):
+  File "<VENV>\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 397, in main
+    cache[rtype][name] -= 1
+    ~~~~~~~~~~~~^^^^^^
+KeyError: '<TEMP>\\joblib_memmapping_folder_33124_7c846cca3c0d477fac7a65764bd8664c_0ae8b8da928e45bd81f3941d3732b40c\\33124-2190019380560-515dcbb9ce344dc880398cf7f244a074.pkl'
+[ebm] trial 0: mean fold PR-AUC 0.6333 (folds 0.6413, 0.6276, 0.6309) iters [None, None, None] in 417 s  {"learning_rate": 0.015355286838886862, "interactions": 10, "max_leaves": 4, "min_samples_leaf": 19, "max_bins": 64}
+[ebm] trial 1: mean fold PR-AUC 0.6294 (folds 0.6385, 0.6237, 0.6259) iters [None, None, None] in 197 s  {"learning_rate": 0.06697167353375243, "interactions": 6, "max_leaves": 4, "min_samples_leaf": 2, "max_bins": 64}
+Traceback (most recent call last):
+  File "<VENV>\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 397, in main
+    cache[rtype][name] -= 1
+    ~~~~~~~~~~~~^^^^^^
+KeyError: '<TEMP>\\joblib_memmapping_folder_33124_7c846cca3c0d477fac7a65764bd8664c_83b2a410d26745588b989b18cbb20387\\33124-2190019380560-e071d3b32a944fbb888ce6df970518cd.pkl'
+[ebm] trial 2: mean fold PR-AUC 0.6303 (folds 0.6414, 0.6241, 0.6256) iters [None, None, None] in 1366 s  {"learning_rate": 0.008620446097910767, "interactions": 2, "max_leaves": 2, "min_samples_leaf": 14, "max_bins": 256}
+[ebm] trial 3: mean fold PR-AUC 0.6301 (folds 0.6402, 0.6239, 0.6261) iters [None, None, None] in 354 s  {"learning_rate": 0.007593739613361234, "interactions": 3, "max_leaves": 3, "min_samples_leaf": 10, "max_bins": 64}
+[ebm] trial 4: mean fold PR-AUC 0.6269 (folds 0.6345, 0.6219, 0.6242) iters [None, None, None] in 118 s  {"learning_rate": 0.029493012052163467, "interactions": 0, "max_leaves": 3, "min_samples_leaf": 3, "max_bins": 256}
+Traceback (most recent call last):
+  File "<VENV>\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 397, in main
+    cache[rtype][name] -= 1
+    ~~~~~~~~~~~~^^^^^^
+KeyError: '<TEMP>\\joblib_memmapping_folder_33124_7c846cca3c0d477fac7a65764bd8664c_2132139e25b041a391c000470b318f90\\33124-2190019380560-3bbe144009e74113bed5d1d76dc343fa.pkl'
+[ebm] trial 5: mean fold PR-AUC 0.6298 (folds 0.6402, 0.6235, 0.6257) iters [None, None, None] in 381 s  {"learning_rate": 0.05632733481673016, "interactions": 3, "max_leaves": 2, "min_samples_leaf": 27, "max_bins": 256}
+[ebm] trial 6: mean fold PR-AUC 0.6346 (folds 0.6423, 0.6291, 0.6323) iters [None, None, None] in 2145 s  {"learning_rate": 0.005542561258655853, "interactions": 10, "max_leaves": 2, "min_samples_leaf": 24, "max_bins": 256}
+[ebm] trial 7: mean fold PR-AUC 0.6335 (folds 0.6433, 0.6256, 0.6318) iters [None, None, None] in 605 s  {"learning_rate": 0.008699037355645861, "interactions": 10, "max_leaves": 4, "min_samples_leaf": 78, "max_bins": 256}
+[ebm] trial 8: mean fold PR-AUC 0.6302 (folds 0.6412, 0.6240, 0.6255) iters [None, None, None] in 1353 s  {"learning_rate": 0.006517805612564439, "interactions": 2, "max_leaves": 2, "min_samples_leaf": 6, "max_bins": 256}
+Traceback (most recent call last):
+  File "<VENV>\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 397, in main
+    cache[rtype][name] -= 1
+    ~~~~~~~~~~~~^^^^^^
+KeyError: '<TEMP>\\joblib_memmapping_folder_33124_7c846cca3c0d477fac7a65764bd8664c_5c1007feb64c450b901c69985ac65a88\\33124-2190019380560-0bafe0d3f1aa4d4c9a36f6701669b301.pkl'
+Traceback (most recent call last):
+  File "<VENV>\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 397, in main
+    cache[rtype][name] -= 1
+    ~~~~~~~~~~~~^^^^^^
+KeyError: '<TEMP>\\joblib_memmapping_folder_33124_7c846cca3c0d477fac7a65764bd8664c_5c1007feb64c450b901c69985ac65a88\\33124-2190019380560-5a2d32313f3e45dba17b6e05ce82b4e6.pkl'
+[ebm] trial 9: mean fold PR-AUC 0.6306 (folds 0.6416, 0.6235, 0.6267) iters [None, None, None] in 233 s  {"learning_rate": 0.014558505116213708, "interactions": 3, "max_leaves": 3, "min_samples_leaf": 3, "max_bins": 256}
+[ebm] best trial 6: CV PR-AUC 0.6346 {'learning_rate': 0.005542561258655853, 'interactions': 10, 'max_leaves': 2, 'min_samples_leaf': 24, 'max_bins': 256}
+[catboost] 0/15 trials already complete
+[catboost] trial 0: mean fold PR-AUC 0.6383 (folds 0.6455, 0.6307, 0.6386) iters [116, 87, 69] in 57 s  {"depth": 5, "learning_rate": 0.262516606324193, "l2_leaf_reg": 5.395030966670228}
+[catboost] trial 1: mean fold PR-AUC 0.6425 (folds 0.6496, 0.6340, 0.6439) iters [542, 373, 920] in 280 s  {"depth": 6, "learning_rate": 0.030515616964102342, "l2_leaf_reg": 1.4321698289111515}
+[catboost] trial 2: mean fold PR-AUC 0.6387 (folds 0.6457, 0.6314, 0.6389) iters [147, 178, 236] in 78 s  {"depth": 4, "learning_rate": 0.20880081501089318, "l2_leaf_reg": 3.9913058785616786}
+[catboost] trial 3: mean fold PR-AUC 0.6419 (folds 0.6490, 0.6326, 0.6440) iters [907, 968, 719] in 501 s  {"depth": 7, "learning_rate": 0.021146536167031597, "l2_leaf_reg": 9.330606024425668}
+[catboost] trial 4: mean fold PR-AUC 0.6424 (folds 0.6501, 0.6329, 0.6442) iters [312, 296, 305] in 221 s  {"depth": 8, "learning_rate": 0.035543498097189236, "l2_leaf_reg": 1.5199348301309807}
+[catboost] trial 5: mean fold PR-AUC 0.6415 (folds 0.6484, 0.6332, 0.6428) iters [581, 616, 638] in 214 s  {"depth": 4, "learning_rate": 0.0455875904753014, "l2_leaf_reg": 3.347776308515933}
+[catboost] trial 6: mean fold PR-AUC 0.6423 (folds 0.6496, 0.6338, 0.6434) iters [348, 547, 349] in 197 s  {"depth": 6, "learning_rate": 0.04400905486948213, "l2_leaf_reg": 4.091220574443785}
+[catboost] trial 7: mean fold PR-AUC 0.6409 (folds 0.6485, 0.6328, 0.6414) iters [717, 665, 528] in 214 s  {"depth": 4, "learning_rate": 0.04411829935614202, "l2_leaf_reg": 2.324672848950434}
+[catboost] trial 8: mean fold PR-AUC 0.6399 (folds 0.6492, 0.6302, 0.6402) iters [72, 128, 140] in 71 s  {"depth": 6, "learning_rate": 0.16767510257004176, "l2_leaf_reg": 1.5837031559118748}
+[catboost] trial 9: mean fold PR-AUC 0.6407 (folds 0.6481, 0.6321, 0.6420) iters [124, 175, 251] in 124 s  {"depth": 6, "learning_rate": 0.09948637159577052, "l2_leaf_reg": 1.1128853174905728}
+[catboost] trial 10: mean fold PR-AUC 0.6402 (folds 0.6476, 0.6328, 0.6402) iters [141, 154, 197] in 127 s  {"depth": 7, "learning_rate": 0.12315643678712218, "l2_leaf_reg": 6.032526469936676}
+[catboost] trial 11: mean fold PR-AUC 0.6423 (folds 0.6500, 0.6328, 0.6442) iters [472, 605, 534] in 492 s  {"depth": 8, "learning_rate": 0.021578540083689254, "l2_leaf_reg": 1.4173564763323576}
+[catboost] trial 12: mean fold PR-AUC 0.6399 (folds 0.6461, 0.6307, 0.6429) iters [247, 289, 160] in 192 s  {"depth": 8, "learning_rate": 0.06921625934196338, "l2_leaf_reg": 3.037316164549245}
+[catboost] trial 13: mean fold PR-AUC 0.6419 (folds 0.6493, 0.6337, 0.6426) iters [861, 1005, 758] in 419 s  {"depth": 5, "learning_rate": 0.020551784556952227, "l2_leaf_reg": 1.0581948294509094}
+[catboost] trial 14: mean fold PR-AUC 0.6407 (folds 0.6478, 0.6335, 0.6407) iters [470, 441, 610] in 197 s  {"depth": 4, "learning_rate": 0.07139900726881733, "l2_leaf_reg": 1.2801807422149658}
+[catboost] best trial 1: CV PR-AUC 0.6425 {'depth': 6, 'learning_rate': 0.030515616964102342, 'l2_leaf_reg': 1.4321698289111515}
+EXIT=0 2026-11-16T19:13:16+05:00

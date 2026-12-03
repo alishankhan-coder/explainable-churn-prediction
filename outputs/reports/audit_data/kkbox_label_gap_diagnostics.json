@@ -1,0 +1,37 @@
+{
+ "missing_n": 136846,
+ "missing_with_any_jan_txn": 105402,
+ "missing_with_any_txn_dec_to_mar": 130553,
+ "missing_lastexpire_month_dist": {
+  "201703": 84956,
+  "201701": 14240,
+  "201704": 3116,
+  "201705": 916,
+  "201706": 545,
+  "201708": 435,
+  "201803": 373,
+  "201707": 226
+ },
+ "missing_lastexpire_v1only_month_dist": {
+  "201703": 88474,
+  "201701": 15142,
+  "201702": 2483,
+  "201612": 158,
+  "197001": 32
+ },
+ "disagree_off1_rec0_n": 10357,
+ "disagree_gap_days_quantiles": {
+  "0.0": -27.0,
+  "0.1": -5.0,
+  "0.5": -1.0,
+  "0.9": 0.0,
+  "1.0": 29.0
+ },
+ "disagree_renew_month_dist": {
+  "201702.0": 10308,
+  "201703.0": 49
+ },
+ "disagree_renewal_row_only_in_v2": 0.11103601428985227,
+ "agree0_renewal_row_in_v2_share": 0.035895,
+ "feb_recon_users_in_txn_v2": 0.951773299818722
+}

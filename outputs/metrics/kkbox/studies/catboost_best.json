@@ -1,0 +1,26 @@
+{
+  "model": "catboost",
+  "study": "catboost__primary",
+  "best_trial": 1,
+  "cv_pr_auc_mean": 0.6425183403529281,
+  "fold_pr_auc": [
+    0.6496490496859836,
+    0.6339918586824731,
+    0.6439141126903279
+  ],
+  "best_iterations": [
+    542,
+    373,
+    920
+  ],
+  "params": {
+    "depth": 6,
+    "learning_rate": 0.030515616964102342,
+    "l2_leaf_reg": 1.4321698289111515
+  },
+  "n_complete": 15,
+  "n_failed": 0,
+  "budget": 15,
+  "tuning_seconds": 3381.9,
+  "oof_file": "studies/catboost/trial_001_oof.npy"
+}

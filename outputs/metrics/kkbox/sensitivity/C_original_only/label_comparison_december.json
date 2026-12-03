@@ -1,0 +1,8 @@
+{
+  "dec_primary_rows": 85784,
+  "dec_original_rows": 85784,
+  "in_both": 85784,
+  "label_differs": 301,
+  "primary_churn": 0.07603982094563089,
+  "original_churn": 0.07954863377786067
+}

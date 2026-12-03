@@ -1,0 +1,32 @@
+{
+  "shap_main": {
+    "seconds": 863.0,
+    "rows": 1315
+  },
+  "lime": {
+    "seconds": 253.7,
+    "rows": 120,
+    "repeats": 10
+  },
+  "permutation": {
+    "seconds": 233.2,
+    "repeats": 10,
+    "rows": 85663
+  },
+  "native": {
+    "seconds": 0.2,
+    "rows": 1315
+  },
+  "faithfulness_local": {
+    "seconds": 5.5
+  },
+  "faithfulness_global": {
+    "seconds": 881.2,
+    "sets": 368
+  },
+  "shap_stability": {
+    "seconds": 1521.7,
+    "rows": 120,
+    "repeats": 10
+  }
+}

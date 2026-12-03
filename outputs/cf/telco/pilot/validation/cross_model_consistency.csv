@@ -1,0 +1,8 @@
+config,row,models_with_valid,jaccard__catboost__ebm,jaccard__catboost__logistic_regression,jaccard__ebm__logistic_regression,all_need_contract__catboost,features__catboost,all_need_contract__ebm,features__ebm,all_need_contract__logistic_regression,features__logistic_regression
+C1,195,3,0.6,1.0,0.6,False,Contract|OnlineSecurity|StreamingTV|TechSupport,False,Contract|DeviceProtection|OnlineSecurity|TechSupport,False,Contract|OnlineSecurity|StreamingTV|TechSupport
+C1,1073,3,0.75,0.75,1.0,True,Contract|OnlineBackup|TechSupport,True,Contract|OnlineBackup|OnlineSecurity|TechSupport,True,Contract|OnlineBackup|OnlineSecurity|TechSupport
+C1,1109,2,,0.6666666666666666,,True,Contract|OnlineSecurity|PaymentMethod|TechSupport,,,True,Contract|DeviceProtection|OnlineBackup|OnlineSecurity|PaymentMethod|TechSupport
+C2,195,3,1.0,1.0,1.0,False,DeviceProtection|OnlineSecurity|TechSupport,False,DeviceProtection|OnlineSecurity|TechSupport,False,DeviceProtection|OnlineSecurity|TechSupport
+S1,195,3,0.6,1.0,0.6,False,Contract|OnlineSecurity|StreamingTV|TechSupport,False,Contract|DeviceProtection|OnlineSecurity|TechSupport,False,Contract|OnlineSecurity|StreamingTV|TechSupport
+S1,1073,3,0.75,0.75,1.0,True,Contract|OnlineBackup|TechSupport,True,Contract|OnlineBackup|OnlineSecurity|TechSupport,True,Contract|OnlineBackup|OnlineSecurity|TechSupport
+S1,1109,2,,0.6666666666666666,,True,Contract|OnlineSecurity|PaymentMethod|TechSupport,,,True,Contract|DeviceProtection|OnlineBackup|OnlineSecurity|PaymentMethod|TechSupport

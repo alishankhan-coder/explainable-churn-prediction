@@ -1,0 +1,348 @@
+{
+  "model": "catboost",
+  "variant": "B_ChargesDeviation",
+  "strategy": "smotenc",
+  "n_trials": 30,
+  "cv": "StratifiedKFold(5, shuffle, seed 42) on training split",
+  "objective": "mean CV PR-AUC (average precision)",
+  "best_value": 0.6575091233774606,
+  "best_params": {
+    "iterations": 639,
+    "depth": 3,
+    "learning_rate": 0.022082256315348152,
+    "l2_leaf_reg": 1.5043954733212224
+  },
+  "seconds": 71637.9,
+  "trials": [
+    {
+      "number": 0,
+      "value": 0.6215361162085767,
+      "params": {
+        "iterations": 425,
+        "depth": 8,
+        "learning_rate": 0.1205712628744377,
+        "l2_leaf_reg": 3.968793330444372
+      },
+      "seconds": 260.35554
+    },
+    {
+      "number": 1,
+      "value": 0.6513731098564923,
+      "params": {
+        "iterations": 293,
+        "depth": 3,
+        "learning_rate": 0.012184186502221764,
+        "l2_leaf_reg": 7.348118405270449
+      },
+      "seconds": 39.479428
+    },
+    {
+      "number": 2,
+      "value": 0.6494328200134838,
+      "params": {
+        "iterations": 561,
+        "depth": 7,
+        "learning_rate": 0.010725209743171996,
+        "l2_leaf_reg": 9.330606024425668
+      },
+      "seconds": 235.533699
+    },
+    {
+      "number": 3,
+      "value": 0.6568327589195145,
+      "params": {
+        "iterations": 700,
+        "depth": 4,
+        "learning_rate": 0.01855998084649059,
+        "l2_leaf_reg": 1.5254729458052607
+      },
+      "seconds": 137.087875
+    },
+    {
+      "number": 4,
+      "value": 0.6493588516826719,
+      "params": {
+        "iterations": 382,
+        "depth": 6,
+        "learning_rate": 0.04345454109729477,
+        "l2_leaf_reg": 1.9553708662745248
+      },
+      "seconds": 170.27107
+    },
+    {
+      "number": 5,
+      "value": 0.656994475161943,
+      "params": {
+        "iterations": 567,
+        "depth": 3,
+        "learning_rate": 0.027010527749605478,
+        "l2_leaf_reg": 2.324672848950434
+      },
+      "seconds": 158.449716
+    },
+    {
+      "number": 6,
+      "value": 0.6483635210070258,
+      "params": {
+        "iterations": 474,
+        "depth": 7,
+        "learning_rate": 0.019721610970574007,
+        "l2_leaf_reg": 3.2676417657817622
+      },
+      "seconds": 255.052817
+    },
+    {
+      "number": 7,
+      "value": 0.652215000138743,
+      "params": {
+        "iterations": 556,
+        "depth": 3,
+        "learning_rate": 0.07896186801026692,
+        "l2_leaf_reg": 1.4808945119975185
+      },
+      "seconds": 76.230619
+    },
+    {
+      "number": 8,
+      "value": 0.606621494608928,
+      "params": {
+        "iterations": 239,
+        "depth": 8,
+        "learning_rate": 0.26690431824362526,
+        "l2_leaf_reg": 6.432759992849893
+      },
+      "seconds": 4440.280562
+    },
+    {
+      "number": 9,
+      "value": 0.6525780577664149,
+      "params": {
+        "iterations": 383,
+        "depth": 3,
+        "learning_rate": 0.1024932221692416,
+        "l2_leaf_reg": 2.7551959649510764
+      },
+      "seconds": 55154.323227
+    },
+    {
+      "number": 10,
+      "value": 0.656354843856658,
+      "params": {
+        "iterations": 781,
+        "depth": 4,
+        "learning_rate": 0.010979021658389909,
+        "l2_leaf_reg": 5.010430125498669
+      },
+      "seconds": 148.282907
+    },
+    {
+      "number": 11,
+      "value": 0.656723578842175,
+      "params": {
+        "iterations": 767,
+        "depth": 3,
+        "learning_rate": 0.013970976383328712,
+        "l2_leaf_reg": 1.3456666502730568
+      },
+      "seconds": 118.805462
+    },
+    {
+      "number": 12,
+      "value": 0.6542525123097147,
+      "params": {
+        "iterations": 687,
+        "depth": 4,
+        "learning_rate": 0.03046317144568029,
+        "l2_leaf_reg": 2.203493591554791
+      },
+      "seconds": 196.469143
+    },
+    {
+      "number": 13,
+      "value": 0.6545466781057897,
+      "params": {
+        "iterations": 490,
+        "depth": 3,
+        "learning_rate": 0.012025355378640903,
+        "l2_leaf_reg": 1.2770520202826698
+      },
+      "seconds": 97.473314
+    },
+    {
+      "number": 14,
+      "value": 0.6552330755834501,
+      "params": {
+        "iterations": 599,
+        "depth": 4,
+        "learning_rate": 0.01648363529408511,
+        "l2_leaf_reg": 4.958609911820964
+      },
+      "seconds": 181.325516
+    },
+    {
+      "number": 15,
+      "value": 0.6537061321495695,
+      "params": {
+        "iterations": 734,
+        "depth": 5,
+        "learning_rate": 0.016844526875032902,
+        "l2_leaf_reg": 1.1152931368175865
+      },
+      "seconds": 308.068997
+    },
+    {
+      "number": 16,
+      "value": 0.6490420436059006,
+      "params": {
+        "iterations": 744,
+        "depth": 6,
+        "learning_rate": 0.020177240804999812,
+        "l2_leaf_reg": 2.0668059186338805
+      },
+      "seconds": 257.382774
+    },
+    {
+      "number": 17,
+      "value": 0.6538872467914855,
+      "params": {
+        "iterations": 514,
+        "depth": 3,
+        "learning_rate": 0.011694876017970444,
+        "l2_leaf_reg": 2.52317916594455
+      },
+      "seconds": 76.154324
+    },
+    {
+      "number": 18,
+      "value": 0.6519217098440813,
+      "params": {
+        "iterations": 782,
+        "depth": 3,
+        "learning_rate": 0.055923046647794725,
+        "l2_leaf_reg": 1.5092020192467552
+      },
+      "seconds": 167.775037
+    },
+    {
+      "number": 19,
+      "value": 0.6495956163001233,
+      "params": {
+        "iterations": 623,
+        "depth": 5,
+        "learning_rate": 0.03979528079840594,
+        "l2_leaf_reg": 4.521388201414365
+      },
+      "seconds": 210.271929
+    },
+    {
+      "number": 20,
+      "value": 0.6537164051896723,
+      "params": {
+        "iterations": 646,
+        "depth": 4,
+        "learning_rate": 0.03524509921818298,
+        "l2_leaf_reg": 1.1507270876691804
+      },
+      "seconds": 194.49295
+    },
+    {
+      "number": 21,
+      "value": 0.6552717703651123,
+      "params": {
+        "iterations": 674,
+        "depth": 3,
+        "learning_rate": 0.010065501454414566,
+        "l2_leaf_reg": 1.0383349951389222
+      },
+      "seconds": 126.829858
+    },
+    {
+      "number": 22,
+      "value": 0.6565034453491911,
+      "params": {
+        "iterations": 713,
+        "depth": 3,
+        "learning_rate": 0.012992490831584633,
+        "l2_leaf_reg": 1.7397078778905848
+      },
+      "seconds": 88.64188
+    },
+    {
+      "number": 23,
+      "value": 0.6553622291619584,
+      "params": {
+        "iterations": 545,
+        "depth": 4,
+        "learning_rate": 0.02462387651315471,
+        "l2_leaf_reg": 2.022751388680644
+      },
+      "seconds": 118.676773
+    },
+    {
+      "number": 24,
+      "value": 0.6575091233774606,
+      "params": {
+        "iterations": 639,
+        "depth": 3,
+        "learning_rate": 0.022082256315348152,
+        "l2_leaf_reg": 1.5043954733212224
+      },
+      "seconds": 110.204454
+    },
+    {
+      "number": 25,
+      "value": 0.6553294343835778,
+      "params": {
+        "iterations": 599,
+        "depth": 4,
+        "learning_rate": 0.010737245919319106,
+        "l2_leaf_reg": 1.8061956822939071
+      },
+      "seconds": 145.626086
+    },
+    {
+      "number": 26,
+      "value": 0.6567054308706782,
+      "params": {
+        "iterations": 553,
+        "depth": 4,
+        "learning_rate": 0.021698884750271964,
+        "l2_leaf_reg": 1.3390441644661593
+      },
+      "seconds": 108.646296
+    },
+    {
+      "number": 27,
+      "value": 0.6538012913700824,
+      "params": {
+        "iterations": 592,
+        "depth": 4,
+        "learning_rate": 0.036036725870790605,
+        "l2_leaf_reg": 2.820611945565651
+      },
+      "seconds": 101.385968
+    },
+    {
+      "number": 28,
+      "value": 0.6533650981154322,
+      "params": {
+        "iterations": 495,
+        "depth": 4,
+        "learning_rate": 0.035609651752681305,
+        "l2_leaf_reg": 1.165780661470427
+      },
+      "seconds": 7765.585241
+    },
+    {
+      "number": 29,
+      "value": 0.6542214943550035,
+      "params": {
+        "iterations": 635,
+        "depth": 5,
+        "learning_rate": 0.02448386544627396,
+        "l2_leaf_reg": 1.5716343988136248
+      },
+      "seconds": 188.723569
+    }
+  ]
+}

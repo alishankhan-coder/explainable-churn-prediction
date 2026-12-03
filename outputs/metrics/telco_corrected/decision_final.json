@@ -1,0 +1,146 @@
+{
+  "variant": "B_ChargesDeviation",
+  "per_model": {
+    "logistic_regression": {
+      "strategy": "none",
+      "calibration": "none",
+      "val_pr_auc_by_strategy": {
+        "balanced": 0.6655,
+        "none": 0.6663,
+        "smotenc": 0.6614
+      },
+      "val_brier_by_calibration": {
+        "none": 0.13362,
+        "sigmoid": 0.13323,
+        "isotonic": 0.13456
+      },
+      "params": {
+        "C": 0.025339892678805754
+      }
+    },
+    "decision_tree": {
+      "strategy": "none",
+      "calibration": "none",
+      "val_pr_auc_by_strategy": {
+        "balanced": 0.6407,
+        "none": 0.6364,
+        "smotenc": 0.6055
+      },
+      "val_brier_by_calibration": {
+        "none": 0.14083,
+        "sigmoid": 0.14041,
+        "isotonic": 0.13994
+      },
+      "params": {
+        "max_depth": 11,
+        "min_samples_leaf": 49,
+        "criterion": "gini",
+        "ccp_alpha": 0.00013097545456403493
+      }
+    },
+    "xgboost": {
+      "strategy": "none",
+      "calibration": "none",
+      "val_pr_auc_by_strategy": {
+        "balanced": 0.6692,
+        "none": 0.6721,
+        "smotenc": 0.6651
+      },
+      "val_brier_by_calibration": {
+        "none": 0.13237,
+        "sigmoid": 0.13215,
+        "isotonic": 0.13253
+      },
+      "params": {
+        "n_estimators": 517,
+        "max_depth": 3,
+        "learning_rate": 0.010054385076406614,
+        "subsample": 0.6953843880647236,
+        "colsample_bytree": 0.5994243267494364,
+        "min_child_weight": 2.042797870334145,
+        "reg_lambda": 1.6423284679733088
+      }
+    },
+    "lightgbm": {
+      "strategy": "none",
+      "calibration": "none",
+      "val_pr_auc_by_strategy": {
+        "balanced": 0.6684,
+        "none": 0.6658,
+        "smotenc": 0.6578
+      },
+      "val_brier_by_calibration": {
+        "none": 0.1337,
+        "sigmoid": 0.13274,
+        "isotonic": 0.13308
+      },
+      "params": {
+        "n_estimators": 130,
+        "num_leaves": 6,
+        "learning_rate": 0.026597790237135512,
+        "min_child_samples": 17,
+        "subsample": 0.7832725893763993,
+        "colsample_bytree": 0.7870494043256505,
+        "reg_lambda": 3.8126432849687677
+      }
+    },
+    "catboost": {
+      "strategy": "none",
+      "calibration": "sigmoid",
+      "val_pr_auc_by_strategy": {
+        "balanced": 0.6733,
+        "none": 0.6746,
+        "smotenc": 0.6603
+      },
+      "val_brier_by_calibration": {
+        "none": 0.1323,
+        "sigmoid": 0.13218,
+        "isotonic": 0.13122
+      },
+      "params": {
+        "iterations": 781,
+        "depth": 4,
+        "learning_rate": 0.010979021658389909,
+        "l2_leaf_reg": 5.010430125498669
+      }
+    },
+    "ebm": {
+      "strategy": "none",
+      "calibration": "none",
+      "val_pr_auc_by_strategy": {
+        "balanced": 0.6688,
+        "none": 0.6709,
+        "smotenc": 0.639
+      },
+      "val_brier_by_calibration": {
+        "none": 0.13287,
+        "sigmoid": 0.13291,
+        "isotonic": 0.1342
+      },
+      "params": {
+        "learning_rate": 0.08325527261662924,
+        "interactions": 0,
+        "max_leaves": 2,
+        "min_samples_leaf": 7,
+        "max_bins": 256
+      }
+    }
+  },
+  "best_validation_model": "catboost",
+  "best_validation_key": "catboost__B_ChargesDeviation__none",
+  "best_validation_calibration": "sigmoid",
+  "rules": {
+    "variant": "Mean validation PR-AUC across the six baseline (no weighting, uncalibrated) models; paired user-level bootstrap 95% CI of the mean difference (B - A). If the CI excludes 0, choose the better variant. If it includes 0 (no performance evidence either way), choose B for its lower collinearity (explanation stability), provided mean validation Brier of B is not worse by more than 0.002; otherwise choose A.",
+    "imbalance": "Per model, highest validation PR-AUC among none / balanced / smotenc (each tuned separately on the selected variant). Differences < 0.005 are ties, resolved toward the simpler strategy (none < balanced < smotenc).",
+    "calibration": "Per model, lowest validation Brier among none / sigmoid (Platt) / isotonic, each fitted on out-of-fold training predictions. Differences < 0.001 are ties, resolved toward the simpler method (none < sigmoid < isotonic).",
+    "threshold": "F1-maximising threshold chosen on out-of-fold TRAINING predictions (after calibration), then applied unchanged to validation.",
+    "best_model": "Highest validation PR-AUC among the six final configurations; bootstrap 95% CIs reported. Models whose CIs overlap the best are reported as statistically indistinguishable."
+  },
+  "seed": 42,
+  "profit_defaults": {
+    "offer_cost": 20.0,
+    "offer_success_rate": 0.15,
+    "horizon_months": 12,
+    "target_pct": 0.1
+  }
+}

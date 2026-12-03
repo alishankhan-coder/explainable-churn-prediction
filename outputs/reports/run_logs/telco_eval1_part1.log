@@ -1,0 +1,8 @@
+evaluated logistic_regression__A_TotalCharges__none: val PR-AUC (uncal) 0.6661, fit 1.3 s
+evaluated logistic_regression__B_ChargesDeviation__none: val PR-AUC (uncal) 0.6663, fit 0.6 s
+evaluated decision_tree__A_TotalCharges__none: val PR-AUC (uncal) 0.6478, fit 0.4 s
+evaluated decision_tree__B_ChargesDeviation__none: val PR-AUC (uncal) 0.6364, fit 0.7 s
+evaluated xgboost__A_TotalCharges__none: val PR-AUC (uncal) 0.6730, fit 3.3 s
+evaluated xgboost__B_ChargesDeviation__none: val PR-AUC (uncal) 0.6721, fit 7.7 s
+evaluated lightgbm__A_TotalCharges__none: val PR-AUC (uncal) 0.6694, fit 1.4 s
+evaluated lightgbm__B_ChargesDeviation__none: val PR-AUC (uncal) 0.6658, fit 1.1 s

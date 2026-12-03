@@ -1,0 +1,7 @@
+model,pr_auc,diff_best_minus_model,lo,hi,ci_includes_0
+logistic_regression,0.6663,0.0083,-0.0137,0.032,True
+decision_tree,0.6364,0.0382,0.01,0.0677,False
+xgboost,0.6721,0.0025,-0.0058,0.0108,True
+lightgbm,0.6658,0.0088,-0.0017,0.0174,True
+catboost,0.6746,0.0,0.0,0.0,True
+ebm,0.6709,0.0037,-0.0064,0.0141,True

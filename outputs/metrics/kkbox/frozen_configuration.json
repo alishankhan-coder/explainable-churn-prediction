@@ -1,0 +1,186 @@
+{
+  "created": "2026-11-16T19:55:36",
+  "decision_rules": {
+    "tuning": "Optuna TPE (seed 42) maximising mean PR-AUC over 3 StratifiedGroupKFold folds (groups = msno) of the Aug-Oct 2016 tuning cohorts. This is grouped cross-validation, NOT rolling temporal validation. Boosted trees use early stopping on a grouped 10% inner hold-out of each training fold.",
+    "imbalance": "Primary: no class weighting and no resampling for all six models. Supplementary comparison (specification requirement): balanced weights and SMOTE(NC) for logistic regression and LightGBM, reusing the primary hyperparameters.",
+    "calibration": "Decided on out-of-fold (OOF) tuning predictions only. Platt scaling is cross-fitted on the OOF predictions over the same 3 grouped folds; it is adopted only if it lowers OOF Brier by at least 1% (relative) AND lowers OOF ECE. Otherwise no calibration. The adopted calibrator is then fitted on all OOF predictions. Isotonic regression is not considered. December/February are never used.",
+    "threshold": "F1-maximising threshold on the (calibrated if adopted) OOF tuning predictions; applied unchanged to December and February. Never re-optimised on December or February.",
+    "iterations": "Validation and final fits of boosted models use a fixed number of iterations = rounded mean of the early-stopping best iterations of the 3 OOF fold fits of the selected configuration.",
+    "best_model": "Reference model = highest December PR-AUC (bootstrap 95% CI reported); models whose paired bootstrap CI of the PR-AUC difference to the reference includes 0 are reported as tied. February never influences any choice.",
+    "listening_trend": "Primary uses raw listening_trend (instruction 2026-11-16); log1p(listening_trend) is a sensitivity analysis with the primary hyperparameters (D4.4).",
+    "final_fit": "Refit on Aug-Dec 2016 (including Nov refit-only); Jan 2017 unused (gap); thresholds and calibrators from the Aug-Oct OOF predictions are kept unchanged; February scored once."
+  },
+  "reference_model": "catboost",
+  "feature_set": "49 (primary; member features excluded, D4.5)",
+  "features": [
+    "last_payment_method",
+    "txn_count_365",
+    "txn_count_180",
+    "txn_count_90",
+    "renewal_count_365",
+    "cancel_count_365",
+    "cancel_count_180",
+    "days_since_last_txn",
+    "days_since_first_txn_365",
+    "days_to_expiry",
+    "last_txn_is_cancel",
+    "last_is_auto_renew",
+    "auto_renew_share",
+    "last_plan_days",
+    "mean_plan_days",
+    "last_list_price",
+    "last_amount_paid",
+    "mean_list_price",
+    "mean_amount_paid",
+    "std_amount_paid",
+    "total_amount_paid",
+    "last_discount",
+    "mean_discount",
+    "share_free_txn",
+    "subscription_days_total",
+    "paid_per_plan_day",
+    "n_payment_methods",
+    "n_distinct_plans",
+    "prior_lapses",
+    "mean_renewal_gap",
+    "active_days_30",
+    "total_secs_30",
+    "num_unq_30",
+    "num_songs_30",
+    "active_days_90",
+    "total_secs_90",
+    "num_unq_90",
+    "num_songs_90",
+    "active_days_180",
+    "total_secs_180",
+    "num_unq_180",
+    "num_songs_180",
+    "completion_ratio_90",
+    "skip_ratio_90",
+    "secs_per_active_day_30",
+    "listening_trend",
+    "days_since_last_listen",
+    "active_months_180",
+    "has_logs_180"
+  ],
+  "listening_trend": "raw",
+  "refit_roles": [
+    "tuning_train",
+    "refit_only",
+    "validation"
+  ],
+  "refit_cohorts": [
+    201608,
+    201609,
+    201610,
+    201611,
+    201612
+  ],
+  "test_cohort": 201702,
+  "gap_cohort_unused": 201701,
+  "seed": 42,
+  "input_sha256_file": "outputs/reports/run_logs/kkbox_model_input_sha256.txt",
+  "inputs_verified": 7,
+  "versions": {
+    "python": "3.14.0",
+    "sklearn": "1.9.1",
+    "xgboost": "3.4.1",
+    "lightgbm": "4.7.0",
+    "catboost": "1.2.10",
+    "interpret": "0.7.8",
+    "optuna": "5.0.0"
+  },
+  "models": {
+    "logistic_regression": {
+      "params": {
+        "C": 66.3707571345052
+      },
+      "n_iter": null,
+      "calibration": "none",
+      "threshold": 0.30277908875185927,
+      "best_trial": 10,
+      "cv_pr_auc_mean": 0.6083576570312409,
+      "calibrator_file": "outputs/models/kkbox/final/logistic_regression_calibrator.joblib",
+      "calibrator_sha256": "c288ce5817d4c01c63c85f718633d5562cdb6a9f1cce95e25db4119eb650c4be"
+    },
+    "decision_tree": {
+      "params": {
+        "max_depth": 8,
+        "min_samples_leaf": 72,
+        "criterion": "entropy",
+        "ccp_alpha": 1.4240404409060736e-07
+      },
+      "n_iter": null,
+      "calibration": "none",
+      "threshold": 0.2661290322580645,
+      "best_trial": 11,
+      "cv_pr_auc_mean": 0.6033959473625542,
+      "calibrator_file": "outputs/models/kkbox/final/decision_tree_calibrator.joblib",
+      "calibrator_sha256": "c288ce5817d4c01c63c85f718633d5562cdb6a9f1cce95e25db4119eb650c4be"
+    },
+    "xgboost": {
+      "params": {
+        "max_depth": 4,
+        "learning_rate": 0.017121581419691216,
+        "subsample": 0.8711389425355227,
+        "colsample_bytree": 0.5318592908619478,
+        "min_child_weight": 1.1082406237477032,
+        "reg_lambda": 0.4850396753759714
+      },
+      "n_iter": 756,
+      "calibration": "none",
+      "threshold": 0.2821914255619049,
+      "best_trial": 15,
+      "cv_pr_auc_mean": 0.6415374218672821,
+      "calibrator_file": "outputs/models/kkbox/final/xgboost_calibrator.joblib",
+      "calibrator_sha256": "c288ce5817d4c01c63c85f718633d5562cdb6a9f1cce95e25db4119eb650c4be"
+    },
+    "lightgbm": {
+      "params": {
+        "num_leaves": 29,
+        "learning_rate": 0.011741979760724917,
+        "min_child_samples": 151,
+        "subsample": 0.8021229382867678,
+        "colsample_bytree": 0.5709970083266243,
+        "reg_lambda": 0.16080568224178687
+      },
+      "n_iter": 625,
+      "calibration": "none",
+      "threshold": 0.2936034080267648,
+      "best_trial": 16,
+      "cv_pr_auc_mean": 0.642561034694792,
+      "calibrator_file": "outputs/models/kkbox/final/lightgbm_calibrator.joblib",
+      "calibrator_sha256": "c288ce5817d4c01c63c85f718633d5562cdb6a9f1cce95e25db4119eb650c4be"
+    },
+    "catboost": {
+      "params": {
+        "depth": 6,
+        "learning_rate": 0.030515616964102342,
+        "l2_leaf_reg": 1.4321698289111515
+      },
+      "n_iter": 612,
+      "calibration": "none",
+      "threshold": 0.2752219349154351,
+      "best_trial": 1,
+      "cv_pr_auc_mean": 0.6425183403529281,
+      "calibrator_file": "outputs/models/kkbox/final/catboost_calibrator.joblib",
+      "calibrator_sha256": "c288ce5817d4c01c63c85f718633d5562cdb6a9f1cce95e25db4119eb650c4be"
+    },
+    "ebm": {
+      "params": {
+        "learning_rate": 0.005542561258655853,
+        "interactions": 10,
+        "max_leaves": 2,
+        "min_samples_leaf": 24,
+        "max_bins": 256
+      },
+      "n_iter": null,
+      "calibration": "none",
+      "threshold": 0.29693011676675746,
+      "best_trial": 6,
+      "cv_pr_auc_mean": 0.6345588209624397,
+      "calibrator_file": "outputs/models/kkbox/final/ebm_calibrator.joblib",
+      "calibrator_sha256": "c288ce5817d4c01c63c85f718633d5562cdb6a9f1cce95e25db4119eb650c4be"
+    }
+  }
+}

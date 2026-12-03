@@ -1,0 +1,9 @@
+model,comparison,kendall_tau,local_kendall_mean,ratio_mean_abs_pcal_over_praw,top5_overlap_mean
+catboost,"global ranking, p_raw vs logit",0.9766081871345028,0.9240935672514619,,
+catboost,"global ranking, p_raw vs p_cal (Platt)",0.9883040935672514,0.9969590643274853,1.0143248074904903,
+catboost,"LIME local, raw vs calibrated probability (run 0)",,0.9973099415204678,,0.998
+ebm,"global ranking, p_raw vs logit",0.9883040935672514,0.8901754385964911,,
+logistic_regression,"global ranking, p_raw vs logit",0.9532163742690059,0.9135672514619883,,
+xgboost,"global ranking, p_raw vs logit",0.9883040935672514,0.9328654970760232,,
+lightgbm,"global ranking, p_raw vs logit",0.976470588235294,0.950705882352941,,
+decision_tree,"global ranking, p_raw vs logit",0.9151515151515152,0.8993284396762659,,

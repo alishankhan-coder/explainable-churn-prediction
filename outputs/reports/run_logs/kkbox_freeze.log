@@ -1,0 +1,15 @@
+[freeze] configuration frozen at 2026-11-16T19:55:36
+[refit] logistic_regression: 23.92 s on 414095 rows
+[refit] decision_tree: 36.96 s on 414095 rows
+[refit] xgboost: 74.98 s on 414095 rows
+[refit] lightgbm: 49.99 s on 414095 rows
+[refit] catboost: 239.12 s on 414095 rows
+<VENV>\Lib\site-packages\interpret\glassbox\_ebm\_ebm.py:871: UserWarning: Missing values detected. Our visualizations do not currently display missing values. To retain the glassbox nature of the model you need to either set the missing values to an extreme value like -1000 that will be visible on the graphs, or manually examine the missing value score in ebm.term_scores_[term_index][0]
+  warn(
+Traceback (most recent call last):
+  File "<VENV>\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 397, in main
+    cache[rtype][name] -= 1
+    ~~~~~~~~~~~~^^^^^^
+KeyError: '<TEMP>\\joblib_memmapping_folder_16484_59450cc12c1c4250ba70e4912cd2ba82_022ba4764427463ca216185d1801ad0c\\16484-2460015861712-114c07afdde840e3bade9ed34032ff11.pkl'
+[refit] ebm: 6516.92 s on 414095 rows
+EXIT=0 2026-11-16T21:51:22+05:00

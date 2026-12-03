@@ -1,0 +1,24 @@
+{
+  "model": "logistic_regression",
+  "study": "logistic_regression__primary",
+  "best_trial": 10,
+  "cv_pr_auc_mean": 0.6083576570312409,
+  "fold_pr_auc": [
+    0.6152906922196022,
+    0.6021148485611365,
+    0.6076674303129839
+  ],
+  "best_iterations": [
+    null,
+    null,
+    null
+  ],
+  "params": {
+    "C": 66.3707571345052
+  },
+  "n_complete": 15,
+  "n_failed": 0,
+  "budget": 15,
+  "tuning_seconds": 358.5,
+  "oof_file": "studies/logistic_regression/trial_010_oof.npy"
+}

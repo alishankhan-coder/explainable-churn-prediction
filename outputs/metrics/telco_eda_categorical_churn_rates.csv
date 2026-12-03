@@ -1,0 +1,44 @@
+feature,level,n,churn_rate
+gender,Female,2801,0.2663
+gender,Male,2833,0.2644
+SeniorCitizen,0,4714,0.237
+SeniorCitizen,1,920,0.4109
+Partner,No,2905,0.3277
+Partner,Yes,2729,0.199
+Dependents,No,3955,0.3135
+Dependents,Yes,1679,0.1519
+PhoneService,No,559,0.2415
+PhoneService,Yes,5075,0.268
+MultipleLines,No,2685,0.2503
+MultipleLines,No phone service,559,0.2415
+MultipleLines,Yes,2390,0.2879
+InternetService,DSL,1937,0.1869
+InternetService,Fiber optic,2483,0.4209
+InternetService,No,1214,0.0725
+OnlineSecurity,No,2797,0.4194
+OnlineSecurity,No internet service,1214,0.0725
+OnlineSecurity,Yes,1623,0.1442
+OnlineBackup,No,2442,0.4013
+OnlineBackup,No internet service,1214,0.0725
+OnlineBackup,Yes,1978,0.2159
+DeviceProtection,No,2472,0.3896
+DeviceProtection,No internet service,1214,0.0725
+DeviceProtection,Yes,1948,0.2279
+TechSupport,No,2771,0.4175
+TechSupport,No internet service,1214,0.0725
+TechSupport,Yes,1649,0.1516
+StreamingTV,No,2226,0.3311
+StreamingTV,No internet service,1214,0.0725
+StreamingTV,Yes,2194,0.3054
+StreamingMovies,No,2217,0.336
+StreamingMovies,No internet service,1214,0.0725
+StreamingMovies,Yes,2203,0.3005
+Contract,Month-to-month,3102,0.4275
+Contract,One year,1173,0.1108
+Contract,Two year,1359,0.0287
+PaperlessBilling,No,2303,0.1602
+PaperlessBilling,Yes,3331,0.338
+PaymentMethod,Bank transfer (automatic),1244,0.1616
+PaymentMethod,Credit card (automatic),1213,0.1492
+PaymentMethod,Electronic check,1891,0.4574
+PaymentMethod,Mailed check,1286,0.1928

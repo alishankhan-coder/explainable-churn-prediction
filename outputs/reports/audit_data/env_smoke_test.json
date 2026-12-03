@@ -1,0 +1,223 @@
+{
+  "python": "3.14.0 (tags/v3.14.0:ebf955d, Oct  7 2025, 10:15:03) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "executable_venv": true,
+  "results": [
+    {
+      "check": "versions/import",
+      "status": "PASS",
+      "seconds": 18.21,
+      "detail": {
+        "pandas": "3.1.1",
+        "numpy": "2.5.4",
+        "sklearn": "1.9.1",
+        "xgboost": "3.4.1",
+        "lightgbm": "4.7.0",
+        "catboost": "1.2.10",
+        "interpret": "0.7.8",
+        "shap": "0.54.1",
+        "lime": "0.2.0.1",
+        "dice_ml": "0.12",
+        "imblearn": "0.14.2",
+        "optuna": "5.0.0",
+        "streamlit": "1.67.0",
+        "scipy": "1.18.1",
+        "matplotlib": "3.11.2",
+        "seaborn": "0.13.2",
+        "joblib": "1.6.0",
+        "pyarrow": "26.0.1"
+      },
+      "warnings": []
+    },
+    {
+      "check": "pandas3 string dtype behaviour",
+      "status": "PASS",
+      "seconds": 0.01,
+      "detail": {
+        "default_str_dtype": "str",
+        "object_cols_detected": [
+          "contract",
+          "payment"
+        ]
+      },
+      "warnings": []
+    },
+    {
+      "check": "sklearn LogisticRegression + DecisionTree pipeline",
+      "status": "PASS",
+      "seconds": 1.17,
+      "detail": {
+        "train_auc": {
+          "lr": 0.768,
+          "dt": 0.807
+        }
+      },
+      "warnings": []
+    },
+    {
+      "check": "xgboost",
+      "status": "PASS",
+      "seconds": 0.38,
+      "detail": {
+        "proba_mean": 0.32199999690055847
+      },
+      "warnings": []
+    },
+    {
+      "check": "lightgbm",
+      "status": "PASS",
+      "seconds": 0.09,
+      "detail": {
+        "proba_mean": 0.322
+      },
+      "warnings": []
+    },
+    {
+      "check": "catboost (native categorical)",
+      "status": "PASS",
+      "seconds": 3.51,
+      "detail": {
+        "proba_mean": 0.334
+      },
+      "warnings": []
+    },
+    {
+      "check": "interpret EBM (string categoricals) + global/local explanation",
+      "status": "PASS",
+      "seconds": 1.34,
+      "detail": {
+        "terms": [
+          "tenure",
+          "monthly",
+          "contract",
+          "payment"
+        ],
+        "local_keys": [
+          "extra",
+          "meta",
+          "names",
+          "perf",
+          "scores",
+          "type"
+        ]
+      },
+      "warnings": []
+    },
+    {
+      "check": "imblearn SMOTE inside CV folds",
+      "status": "PASS",
+      "seconds": 1.36,
+      "detail": {
+        "smote_cv_auc": 0.757,
+        "smotenc_cv_auc": 0.758
+      },
+      "warnings": []
+    },
+    {
+      "check": "optuna TPE (5 trials, LightGBM CV)",
+      "status": "PASS",
+      "seconds": 0.93,
+      "detail": {
+        "best": 0.74,
+        "params": {
+          "num_leaves": 8,
+          "lr": 0.03051362379613698
+        }
+      },
+      "warnings": []
+    },
+    {
+      "check": "shap TreeExplainer (xgb/lgb/catboost) additivity + plots",
+      "status": "PASS",
+      "seconds": 1.16,
+      "detail": {
+        "xgb_max_additivity_err": 1.430511474609375e-06,
+        "lgb_max_additivity_err": 3.552713678800501e-15,
+        "cb_shape": [
+          50,
+          4
+        ],
+        "linear_shape": [
+          5,
+          8
+        ]
+      },
+      "warnings": []
+    },
+    {
+      "check": "lime LimeTabularExplainer",
+      "status": "PASS",
+      "seconds": 0.42,
+      "detail": {
+        "top": [
+          [
+            "0.00 < contract_Month-to-month <= 1.00",
+            0.275
+          ],
+          [
+            "tenure <= 17.00",
+            0.168
+          ],
+          [
+            "43.54 < monthly <= 65.34",
+            -0.051
+          ],
+          [
+            "payment_Electronic check <= 0.00",
+            0.031
+          ]
+        ]
+      },
+      "warnings": []
+    },
+    {
+      "check": "dice_ml random method, sklearn Pipeline, string categoricals, features_to_vary",
+      "status": "PASS",
+      "seconds": 2.94,
+      "detail": {
+        "n_cfs": 2,
+        "immutable_tenure_respected": true
+      },
+      "warnings": [
+        "Pandas4Warning: The inplace keyword in DataFrame.drop_duplicates is deprecated and will be removed in a future version (PDEP-8).\nSee https://pandas.pydata.org/docs/dev/whatsnew",
+        "Pandas4Warning: The inplace keyword in DataFrame.reset_index is deprecated and will be removed in a future version (PDEP-8).\nSee https://pandas.pydata.org/docs/dev/whatsnew/v3."
+      ]
+    },
+    {
+      "check": "scipy kendalltau",
+      "status": "PASS",
+      "seconds": 0.04,
+      "detail": {
+        "tau": 0.7999999999999999
+      },
+      "warnings": []
+    },
+    {
+      "check": "streamlit AppTest headless run",
+      "status": "PASS",
+      "seconds": 6.16,
+      "detail": {
+        "title": "x"
+      },
+      "warnings": []
+    },
+    {
+      "check": "joblib round-trip of fitted models",
+      "status": "PASS",
+      "seconds": 0.1,
+      "detail": {
+        "models": [
+          "lr",
+          "dt",
+          "xgb",
+          "lgb",
+          "cb",
+          "ebm"
+        ]
+      },
+      "warnings": []
+    }
+  ],
+  "n_pass": 15,
+  "n_fail": 0
+}

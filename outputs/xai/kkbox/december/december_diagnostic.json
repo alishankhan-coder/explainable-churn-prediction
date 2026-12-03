@@ -1,0 +1,10 @@
+{
+  "cells_cosine_similarity_of_mean_shap": {
+    "A_spike_auto41_churn~B_auto41_stay": 0.9885297425424858,
+    "A_spike_auto41_churn~C_other_churn": -0.7012001174099279,
+    "B_auto41_stay~C_other_churn": -0.7015274983091628
+  },
+  "background_december_stage": "100 Aug-Oct 2016 rows (seed 42)",
+  "model_december_stage": "outputs/models/kkbox/validation/catboost.joblib (Aug-Oct fit; hash in run_logs/xai_kkbox_pre_run_sha256.txt)",
+  "q2_rows": 963
+}

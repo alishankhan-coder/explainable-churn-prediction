@@ -1,0 +1,66 @@
+model,method_a,method_b,kendall_tau,top5_overlap,top3_overlap
+catboost,SHAP,LIME,0.8830409356725145,1.0,1.0
+catboost,SHAP,Permutation,0.7774611870389904,0.8,1.0
+catboost,SHAP,Native,0.9298245614035087,1.0,0.6666666666666666
+catboost,SHAP,SHAP(logit),0.9766081871345028,1.0,1.0
+catboost,LIME,Permutation,0.7895148488535483,0.8,1.0
+catboost,LIME,Native,0.8596491228070176,1.0,0.6666666666666666
+catboost,LIME,SHAP(logit),0.9064327485380117,1.0,1.0
+catboost,Permutation,Native,0.7171928779662003,0.8,0.6666666666666666
+catboost,Permutation,SHAP(logit),0.7774611870389904,0.8,1.0
+catboost,Native,SHAP(logit),0.9298245614035087,1.0,0.6666666666666666
+ebm,SHAP,LIME,0.7192982456140351,0.8,1.0
+ebm,SHAP,Permutation,0.6857371344792687,0.8,1.0
+ebm,SHAP,Native,0.9883040935672514,1.0,1.0
+ebm,SHAP,SHAP(logit),0.9883040935672514,1.0,1.0
+ebm,LIME,Permutation,0.6245106046150483,0.6,1.0
+ebm,LIME,Native,0.7309941520467835,0.8,1.0
+ebm,LIME,SHAP(logit),0.7309941520467835,0.8,1.0
+ebm,Permutation,Native,0.6734918285064246,0.8,1.0
+ebm,Permutation,SHAP(logit),0.6734918285064246,0.8,1.0
+ebm,Native,SHAP(logit),1.0,1.0,1.0
+ebm,SHAP,EBM term importance,0.9766081871345028,1.0,1.0
+ebm,LIME,EBM term importance,0.7192982456140351,0.8,1.0
+ebm,Permutation,EBM term importance,0.6612465225335805,0.8,1.0
+ebm,Native,EBM term importance,0.9883040935672514,1.0,1.0
+ebm,SHAP(logit),EBM term importance,0.9883040935672514,1.0,1.0
+logistic_regression,SHAP,LIME,0.8011695906432749,0.8,1.0
+logistic_regression,SHAP,Permutation,0.6846329752703809,0.8,1.0
+logistic_regression,SHAP,Native,0.9532163742690059,1.0,1.0
+logistic_regression,SHAP,SHAP(logit),0.9532163742690059,1.0,1.0
+logistic_regression,LIME,Permutation,0.7203529565888356,0.8,1.0
+logistic_regression,LIME,Native,0.847953216374269,0.8,1.0
+logistic_regression,LIME,SHAP(logit),0.847953216374269,0.8,1.0
+logistic_regression,Permutation,Native,0.7084462961493506,0.8,1.0
+logistic_regression,Permutation,SHAP(logit),0.7084462961493506,0.8,1.0
+logistic_regression,Native,SHAP(logit),1.0,1.0,1.0
+xgboost,SHAP,LIME,0.8362573099415204,0.8,1.0
+xgboost,SHAP,Permutation,0.7654075252244322,0.8,1.0
+xgboost,SHAP,Native,0.9883040935672514,1.0,1.0
+xgboost,SHAP,SHAP(logit),0.9883040935672514,1.0,1.0
+xgboost,LIME,Permutation,0.6930855543370844,0.8,1.0
+xgboost,LIME,Native,0.8245614035087718,0.8,1.0
+xgboost,LIME,SHAP(logit),0.8245614035087718,0.8,1.0
+xgboost,Permutation,Native,0.7774611870389904,0.8,1.0
+xgboost,Permutation,SHAP(logit),0.7774611870389904,0.8,1.0
+xgboost,Native,SHAP(logit),1.0,1.0,1.0
+lightgbm,SHAP,LIME,0.9266902017190859,1.0,1.0
+lightgbm,SHAP,Permutation,0.8165823428712351,1.0,1.0
+lightgbm,SHAP,Native,0.9529411764705882,1.0,0.6666666666666666
+lightgbm,SHAP,SHAP(logit),0.976470588235294,1.0,1.0
+lightgbm,LIME,Permutation,0.7669916858551876,1.0,1.0
+lightgbm,LIME,Native,0.8797691788472335,1.0,0.6666666666666666
+lightgbm,LIME,SHAP(logit),0.9032296902831597,1.0,1.0
+lightgbm,Permutation,Native,0.8402513962877928,1.0,0.6666666666666666
+lightgbm,Permutation,SHAP(logit),0.8402513962877928,1.0,1.0
+lightgbm,Native,SHAP(logit),0.976470588235294,1.0,0.6666666666666666
+decision_tree,SHAP,LIME,0.7084462961493506,0.6,1.0
+decision_tree,SHAP,Permutation,0.7354916321399863,0.6,1.0
+decision_tree,SHAP,Native,0.9393939393939393,0.8,1.0
+decision_tree,SHAP,SHAP(logit),0.9151515151515152,0.8,1.0
+decision_tree,LIME,Permutation,0.6245106046150483,0.8,1.0
+decision_tree,LIME,Native,0.7441662774678053,0.8,1.0
+decision_tree,LIME,SHAP(logit),0.7441662774678053,0.8,1.0
+decision_tree,Permutation,Native,0.7479575920067657,0.8,1.0
+decision_tree,Permutation,SHAP(logit),0.6731618328060891,0.6,1.0
+decision_tree,Native,SHAP(logit),0.9272727272727272,0.8,1.0

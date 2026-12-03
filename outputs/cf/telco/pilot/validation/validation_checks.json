@@ -1,0 +1,7 @@
+{
+  "dice_valid_in_enumeration": 1.0,
+  "minimality_agreement": 1.0,
+  "pilot_failures": 32,
+  "pilot_failures_in_no_solution_cells": 32,
+  "pilot_successes_in_solution_cells": "76/76"
+}

@@ -1,0 +1,39 @@
+model,source,pair_type,pairs,flip_rate,corr_across_runs
+catboost,LIME seed,between groups,2022,0.02933289372458512,0.04571700853357498
+catboost,LIME seed,within group,778,0.0536989431590974,0.059288711584102
+catboost,LIME seed (calibrated p),between groups,2022,0.029541707879986813,0.04721820414176001
+catboost,LIME seed (calibrated p),within group,778,0.055584118823193376,0.0601957375236712
+catboost,SHAP background bootstrap,between groups,2018,0.05466358330580333,0.14539250332431455
+catboost,SHAP background bootstrap,within group,782,0.06240409207161126,0.30484511545018694
+catboost,SHAP explainer seed,between groups,2041,0.006423866296477761,-0.004424393135930694
+catboost,SHAP explainer seed,within group,759,0.0071439027960767095,-0.050776795422626024
+decision_tree,LIME seed,between groups,2083,0.12227022990345122,0.02879226292010581
+decision_tree,LIME seed,within group,717,0.13060591972725863,0.038164753041805326
+decision_tree,SHAP background bootstrap,between groups,2209,0.0958804889090086,0.034884992720651556
+decision_tree,SHAP background bootstrap,within group,591,0.10547095318668923,0.12541423360437565
+decision_tree,SHAP explainer seed,between groups,2238,0.06162248038923643,-0.04960319730388118
+decision_tree,SHAP explainer seed,within group,562,0.07323052589956505,-0.09069557410115782
+ebm,LIME seed,between groups,2307,0.07527813899725475,0.03694922389122827
+ebm,LIME seed,within group,493,0.10083389677710164,0.045882705271104454
+ebm,SHAP background bootstrap,between groups,2254,0.08225377107364686,0.1956204697964888
+ebm,SHAP background bootstrap,within group,546,0.08347578347578347,0.3777486095627988
+ebm,SHAP explainer seed,between groups,2315,0.013160547156227503,0.01891485620982308
+ebm,SHAP explainer seed,within group,485,0.0340893470790378,-0.03957005263621624
+lightgbm,LIME seed,between groups,2120,0.04436058700209644,0.050998928659269444
+lightgbm,LIME seed,within group,680,0.05800653594771241,0.06709158535056145
+lightgbm,SHAP background bootstrap,between groups,2073,0.051776812992442516,0.1261822728664869
+lightgbm,SHAP background bootstrap,within group,727,0.07794589637780835,0.3185994016726154
+lightgbm,SHAP explainer seed,between groups,2103,0.01030274211443969,-0.039957180934693866
+lightgbm,SHAP explainer seed,within group,697,0.010648812370476646,0.007928706282896431
+logistic_regression,LIME seed,between groups,2354,0.07571037477579534,0.013182874525820096
+logistic_regression,LIME seed,within group,446,0.0898355754857997,0.018194761186450515
+logistic_regression,SHAP background bootstrap,between groups,2209,0.07327599215331221,0.1580936568173654
+logistic_regression,SHAP background bootstrap,within group,591,0.13385974807294604,0.33158141487420145
+logistic_regression,SHAP explainer seed,between groups,2277,0.009476406577855853,0.016902619136426624
+logistic_regression,SHAP explainer seed,within group,523,0.01266199277671553,-0.07289764078615742
+xgboost,LIME seed,between groups,2080,0.05022435897435897,0.046766235864247246
+xgboost,LIME seed,within group,720,0.0425,0.06145659146715753
+xgboost,SHAP background bootstrap,between groups,2115,0.06277909114788548,0.14751411458148941
+xgboost,SHAP background bootstrap,within group,685,0.08528791565287916,0.32660516281715213
+xgboost,SHAP explainer seed,between groups,2158,0.01227473998558336,-0.021626295910500862
+xgboost,SHAP explainer seed,within group,642,0.01986846659743856,-0.04360835682609111

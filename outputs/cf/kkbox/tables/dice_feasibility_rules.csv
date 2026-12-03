@@ -1,0 +1,13 @@
+model,config,method,rule__immutable_unchanged,rule__cancellation_no_action,rule__only_config_groups,rule__auto_renew_not_disabled,rule__no_forbidden_method_proposed,rule__known_method,rule__setup_supported,rule__price_discount_observed,rule__derived_consistent,rule__n_methods_rule
+catboost,C1,genetic,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+catboost,C1,random,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+catboost,C2,genetic,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+catboost,C2,random,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+ebm,C1,genetic,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+ebm,C1,random,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+ebm,C2,genetic,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+ebm,C2,random,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+logistic_regression,C1,genetic,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+logistic_regression,C1,random,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+logistic_regression,C2,genetic,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+logistic_regression,C2,random,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0

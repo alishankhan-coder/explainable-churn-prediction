@@ -1,0 +1,4 @@
+tuned catboost__A_TotalCharges__none.json: CV PR-AUC 0.6706 in 1904.2 s
+tuned catboost__B_ChargesDeviation__none.json: CV PR-AUC 0.6708 in 4945.4 s
+EXIT=0
+2026-11-11T18:49:34+05:00

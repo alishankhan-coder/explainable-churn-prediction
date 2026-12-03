@@ -1,0 +1,180 @@
+{
+  "frozen_at": "2026-11-12T19:37:18",
+  "status": "Frozen before any final-test scoring. Must not change after test results are seen.",
+  "variant": "B_ChargesDeviation",
+  "categorical_features": [
+    "gender",
+    "SeniorCitizen",
+    "Partner",
+    "Dependents",
+    "PhoneService",
+    "MultipleLines",
+    "InternetService",
+    "OnlineSecurity",
+    "OnlineBackup",
+    "DeviceProtection",
+    "TechSupport",
+    "StreamingTV",
+    "StreamingMovies",
+    "Contract",
+    "PaperlessBilling",
+    "PaymentMethod"
+  ],
+  "numeric_features": [
+    "tenure",
+    "MonthlyCharges",
+    "ChargesDeviation"
+  ],
+  "feature_note": "ChargesDeviation = TotalCharges - tenure * MonthlyCharges (row-wise, no fitted statistic); SeniorCitizen treated as categorical",
+  "preprocessing": "Pipeline: OrdinalEncoder fitted in fit() -> model adapter (one-hot + scaling for LR; one-hot for DT/XGBoost/LightGBM; native categoricals for CatBoost and EBM). No resampling, no class weights (strategy 'none' for all six).",
+  "training_data": "training + validation splits (5,634 rows); test rows never used for fitting, preprocessing, calibration or thresholds",
+  "calibration_and_threshold_source": "training-only out-of-fold predictions saved in the validation stage (StratifiedKFold(5, shuffle, seed 42) on the 4,507-row training split). Calibrators and thresholds are applied unchanged to the refitted models.",
+  "models": {
+    "logistic_regression": {
+      "strategy": "none",
+      "calibration": "none",
+      "hyperparameters": {
+        "C": 0.025339892678805754
+      },
+      "threshold": 0.3342080323254009,
+      "threshold_objective": "max F1 on calibrated training-only OOF predictions",
+      "oof_rows": 4507,
+      "oof_pr_auc": 0.6551383552425654
+    },
+    "decision_tree": {
+      "strategy": "none",
+      "calibration": "none",
+      "hyperparameters": {
+        "max_depth": 11,
+        "min_samples_leaf": 49,
+        "criterion": "gini",
+        "ccp_alpha": 0.00013097545456403493
+      },
+      "threshold": 0.3548387096774194,
+      "threshold_objective": "max F1 on calibrated training-only OOF predictions",
+      "oof_rows": 4507,
+      "oof_pr_auc": 0.6176555129902426
+    },
+    "xgboost": {
+      "strategy": "none",
+      "calibration": "none",
+      "hyperparameters": {
+        "n_estimators": 517,
+        "max_depth": 3,
+        "learning_rate": 0.010054385076406614,
+        "subsample": 0.6953843880647236,
+        "colsample_bytree": 0.5994243267494364,
+        "min_child_weight": 2.042797870334145,
+        "reg_lambda": 1.6423284679733088
+      },
+      "threshold": 0.3083137571811676,
+      "threshold_objective": "max F1 on calibrated training-only OOF predictions",
+      "oof_rows": 4507,
+      "oof_pr_auc": 0.6648179567597859
+    },
+    "lightgbm": {
+      "strategy": "none",
+      "calibration": "none",
+      "hyperparameters": {
+        "n_estimators": 130,
+        "num_leaves": 6,
+        "learning_rate": 0.026597790237135512,
+        "min_child_samples": 17,
+        "subsample": 0.7832725893763993,
+        "colsample_bytree": 0.7870494043256505,
+        "reg_lambda": 3.8126432849687677
+      },
+      "threshold": 0.2852040193685381,
+      "threshold_objective": "max F1 on calibrated training-only OOF predictions",
+      "oof_rows": 4507,
+      "oof_pr_auc": 0.660591563311336
+    },
+    "catboost": {
+      "strategy": "none",
+      "calibration": "sigmoid",
+      "hyperparameters": {
+        "iterations": 781,
+        "depth": 4,
+        "learning_rate": 0.010979021658389909,
+        "l2_leaf_reg": 5.010430125498669
+      },
+      "threshold": 0.32466976723023994,
+      "threshold_objective": "max F1 on calibrated training-only OOF predictions",
+      "oof_rows": 4507,
+      "oof_pr_auc": 0.6645004976541489,
+      "platt": {
+        "coef_on_logit": 1.0279179085205201,
+        "intercept": 0.0157466324299638
+      }
+    },
+    "ebm": {
+      "strategy": "none",
+      "calibration": "none",
+      "hyperparameters": {
+        "learning_rate": 0.08325527261662924,
+        "interactions": 0,
+        "max_leaves": 2,
+        "min_samples_leaf": 7,
+        "max_bins": 256
+      },
+      "threshold": 0.29513695610581503,
+      "threshold_objective": "max F1 on calibrated training-only OOF predictions",
+      "oof_rows": 4507,
+      "oof_pr_auc": 0.6720558020352299
+    }
+  },
+  "seed": 42,
+  "top_pct": 0.1,
+  "calibration_bins": 10,
+  "profit_defaults": {
+    "offer_cost": 20.0,
+    "offer_success_rate": 0.15,
+    "horizon_months": 12,
+    "target_pct": 0.1
+  },
+  "profit_grid": {
+    "offer_cost": [
+      10.0,
+      20.0,
+      50.0
+    ],
+    "offer_success_rate": [
+      0.05,
+      0.1,
+      0.15,
+      0.3
+    ],
+    "horizon_months": [
+      6,
+      12,
+      24
+    ],
+    "target_pct": [
+      0.05,
+      0.1,
+      0.2
+    ]
+  },
+  "bootstrap": {
+    "n_boot": 1000,
+    "seed": 42,
+    "type": "percentile; rows resampled with replacement; the same resampled rows are used for every model (paired)"
+  },
+  "reference_model_for_paired_comparisons": "catboost",
+  "reference_reason": "highest validation PR-AUC point estimate (pre-specified; not chosen on test)",
+  "metrics": [
+    "roc_auc",
+    "pr_auc",
+    "f1",
+    "precision",
+    "recall",
+    "recall_top10",
+    "precision_top10",
+    "brier",
+    "ece",
+    "confusion_matrix",
+    "ev_top",
+    "ev_random_expected",
+    "label_value_top"
+  ]
+}

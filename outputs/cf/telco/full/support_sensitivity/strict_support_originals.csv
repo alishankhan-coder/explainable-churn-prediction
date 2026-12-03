@@ -1,0 +1,101 @@
+row,tenure,Contract,InternetService,PaymentMethod,strict_support_orig
+5,21.0,Month-to-month,Fiber optic,Credit card (automatic),46
+9,17.0,Month-to-month,DSL,Electronic check,84
+17,15.0,Month-to-month,Fiber optic,Electronic check,270
+20,2.0,Month-to-month,Fiber optic,Mailed check,84
+31,1.0,Month-to-month,DSL,Mailed check,163
+34,2.0,Month-to-month,Fiber optic,Electronic check,400
+41,2.0,Month-to-month,Fiber optic,Electronic check,400
+49,23.0,Month-to-month,Fiber optic,Bank transfer (automatic),56
+51,1.0,Month-to-month,Fiber optic,Electronic check,375
+83,1.0,Month-to-month,Fiber optic,Electronic check,375
+90,20.0,Month-to-month,Fiber optic,Credit card (automatic),46
+93,23.0,Month-to-month,Fiber optic,Electronic check,184
+101,10.0,Month-to-month,Fiber optic,Electronic check,339
+103,34.0,Month-to-month,Fiber optic,Mailed check,15
+111,3.0,Month-to-month,Fiber optic,Mailed check,87
+113,2.0,Month-to-month,DSL,Credit card (automatic),45
+121,1.0,Month-to-month,Fiber optic,Electronic check,375
+155,21.0,Month-to-month,DSL,Electronic check,57
+158,1.0,Month-to-month,DSL,Mailed check,163
+191,1.0,Month-to-month,DSL,Electronic check,179
+195,31.0,Month-to-month,Fiber optic,Bank transfer (automatic),42
+198,60.0,Month-to-month,Fiber optic,Electronic check,70
+232,33.0,Month-to-month,Fiber optic,Electronic check,135
+235,4.0,Month-to-month,Fiber optic,Electronic check,461
+240,2.0,Month-to-month,DSL,Electronic check,194
+264,1.0,Month-to-month,Fiber optic,Bank transfer (automatic),37
+270,3.0,Month-to-month,DSL,Electronic check,202
+276,1.0,Month-to-month,Fiber optic,Credit card (automatic),35
+285,12.0,Month-to-month,Fiber optic,Electronic check,304
+288,30.0,Month-to-month,Fiber optic,Electronic check,154
+341,1.0,Month-to-month,Fiber optic,Electronic check,375
+357,30.0,Month-to-month,Fiber optic,Electronic check,154
+370,7.0,Month-to-month,Fiber optic,Electronic check,531
+377,22.0,Month-to-month,Fiber optic,Electronic check,185
+412,2.0,Month-to-month,Fiber optic,Credit card (automatic),41
+441,12.0,Month-to-month,Fiber optic,Credit card (automatic),54
+448,7.0,Month-to-month,DSL,Electronic check,241
+449,3.0,Month-to-month,Fiber optic,Electronic check,431
+450,42.0,Month-to-month,Fiber optic,Electronic check,99
+499,46.0,Month-to-month,Fiber optic,Electronic check,94
+530,22.0,Month-to-month,Fiber optic,Electronic check,185
+533,4.0,Month-to-month,Fiber optic,Electronic check,461
+555,2.0,Month-to-month,Fiber optic,Electronic check,400
+576,58.0,Month-to-month,Fiber optic,Electronic check,69
+618,1.0,Month-to-month,Fiber optic,Electronic check,375
+622,47.0,Month-to-month,Fiber optic,Electronic check,92
+630,6.0,Month-to-month,Fiber optic,Electronic check,506
+653,15.0,Month-to-month,Fiber optic,Electronic check,270
+723,17.0,Month-to-month,Fiber optic,Electronic check,233
+733,1.0,Month-to-month,Fiber optic,Mailed check,82
+740,1.0,Month-to-month,Fiber optic,Electronic check,375
+746,6.0,Month-to-month,Fiber optic,Electronic check,506
+770,5.0,Month-to-month,Fiber optic,Mailed check,95
+773,15.0,Month-to-month,Fiber optic,Credit card (automatic),48
+801,13.0,Month-to-month,DSL,Electronic check,105
+806,29.0,Month-to-month,Fiber optic,Bank transfer (automatic),44
+816,1.0,Month-to-month,Fiber optic,Bank transfer (automatic),37
+826,27.0,Month-to-month,Fiber optic,Electronic check,160
+828,2.0,Month-to-month,Fiber optic,Electronic check,400
+830,14.0,Month-to-month,Fiber optic,Electronic check,282
+854,3.0,Month-to-month,DSL,Electronic check,202
+863,38.0,Month-to-month,Fiber optic,Credit card (automatic),47
+881,7.0,Month-to-month,Fiber optic,Electronic check,531
+882,2.0,Month-to-month,Fiber optic,Electronic check,400
+913,63.0,Month-to-month,Fiber optic,Electronic check,56
+936,35.0,Month-to-month,Fiber optic,Electronic check,131
+938,21.0,Month-to-month,Fiber optic,Electronic check,196
+960,2.0,Month-to-month,Fiber optic,Electronic check,400
+987,4.0,Month-to-month,Fiber optic,Electronic check,461
+997,13.0,Month-to-month,DSL,Electronic check,105
+1000,26.0,Month-to-month,Fiber optic,Mailed check,29
+1040,25.0,Month-to-month,Fiber optic,Electronic check,167
+1053,21.0,Month-to-month,Fiber optic,Mailed check,28
+1064,2.0,Month-to-month,Fiber optic,Bank transfer (automatic),44
+1073,18.0,Month-to-month,Fiber optic,Credit card (automatic),44
+1094,40.0,Month-to-month,Fiber optic,Electronic check,107
+1107,10.0,Month-to-month,DSL,Credit card (automatic),40
+1109,1.0,Month-to-month,Fiber optic,Electronic check,375
+1112,1.0,Month-to-month,DSL,Mailed check,163
+1120,42.0,Month-to-month,Fiber optic,Bank transfer (automatic),43
+1138,3.0,Month-to-month,Fiber optic,Electronic check,431
+1148,37.0,Month-to-month,Fiber optic,Electronic check,128
+1163,34.0,Month-to-month,Fiber optic,Electronic check,132
+1171,21.0,Month-to-month,Fiber optic,Bank transfer (automatic),67
+1175,7.0,Month-to-month,Fiber optic,Electronic check,531
+1178,1.0,Month-to-month,DSL,Electronic check,179
+1186,2.0,Month-to-month,DSL,Electronic check,194
+1190,31.0,Month-to-month,Fiber optic,Electronic check,148
+1213,1.0,Month-to-month,DSL,Mailed check,163
+1225,22.0,Month-to-month,Fiber optic,Electronic check,185
+1235,18.0,Month-to-month,Fiber optic,Mailed check,30
+1243,20.0,Month-to-month,Fiber optic,Bank transfer (automatic),64
+1250,3.0,Month-to-month,DSL,Mailed check,184
+1259,1.0,Month-to-month,Fiber optic,Electronic check,375
+1277,32.0,Month-to-month,Fiber optic,Bank transfer (automatic),40
+1289,1.0,Month-to-month,Fiber optic,Electronic check,375
+1292,1.0,Month-to-month,DSL,Electronic check,179
+1374,9.0,Month-to-month,DSL,Electronic check,153
+1377,20.0,Month-to-month,Fiber optic,Electronic check,207
+1396,3.0,Month-to-month,Fiber optic,Mailed check,87

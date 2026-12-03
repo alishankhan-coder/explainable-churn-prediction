@@ -1,0 +1,153 @@
+{
+  "logistic_regression": {
+    "params": {
+      "C": 66.3707571345052
+    },
+    "best_trial": 10,
+    "cv_pr_auc_mean": 0.6083576570312409,
+    "fold_pr_auc": [
+      0.6152906922196022,
+      0.6021148485611365,
+      0.6076674303129839
+    ],
+    "best_iterations": [
+      null,
+      null,
+      null
+    ],
+    "n_iter": null,
+    "calibration": "none",
+    "threshold": 0.30277908875185927,
+    "threshold_source": "OOF Aug-Oct (F1-max)",
+    "calibrator_file": "outputs/models/kkbox/dev/logistic_regression_calibrator.joblib"
+  },
+  "decision_tree": {
+    "params": {
+      "max_depth": 8,
+      "min_samples_leaf": 72,
+      "criterion": "entropy",
+      "ccp_alpha": 1.4240404409060736e-07
+    },
+    "best_trial": 11,
+    "cv_pr_auc_mean": 0.6033959473625542,
+    "fold_pr_auc": [
+      0.6179172908451487,
+      0.5966387535583338,
+      0.5956317976841802
+    ],
+    "best_iterations": [
+      null,
+      null,
+      null
+    ],
+    "n_iter": null,
+    "calibration": "none",
+    "threshold": 0.2661290322580645,
+    "threshold_source": "OOF Aug-Oct (F1-max)",
+    "calibrator_file": "outputs/models/kkbox/dev/decision_tree_calibrator.joblib"
+  },
+  "xgboost": {
+    "params": {
+      "max_depth": 4,
+      "learning_rate": 0.017121581419691216,
+      "subsample": 0.8711389425355227,
+      "colsample_bytree": 0.5318592908619478,
+      "min_child_weight": 1.1082406237477032,
+      "reg_lambda": 0.4850396753759714
+    },
+    "best_trial": 15,
+    "cv_pr_auc_mean": 0.6415374218672821,
+    "fold_pr_auc": [
+      0.6500648135913247,
+      0.632181628362929,
+      0.6423658236475926
+    ],
+    "best_iterations": [
+      712,
+      682,
+      875
+    ],
+    "n_iter": 756,
+    "calibration": "none",
+    "threshold": 0.2821914255619049,
+    "threshold_source": "OOF Aug-Oct (F1-max)",
+    "calibrator_file": "outputs/models/kkbox/dev/xgboost_calibrator.joblib"
+  },
+  "lightgbm": {
+    "params": {
+      "num_leaves": 29,
+      "learning_rate": 0.011741979760724917,
+      "min_child_samples": 151,
+      "subsample": 0.8021229382867678,
+      "colsample_bytree": 0.5709970083266243,
+      "reg_lambda": 0.16080568224178687
+    },
+    "best_trial": 16,
+    "cv_pr_auc_mean": 0.642561034694792,
+    "fold_pr_auc": [
+      0.6507633972232342,
+      0.6341296139287911,
+      0.6427900929323507
+    ],
+    "best_iterations": [
+      574,
+      577,
+      725
+    ],
+    "n_iter": 625,
+    "calibration": "none",
+    "threshold": 0.2936034080267648,
+    "threshold_source": "OOF Aug-Oct (F1-max)",
+    "calibrator_file": "outputs/models/kkbox/dev/lightgbm_calibrator.joblib"
+  },
+  "catboost": {
+    "params": {
+      "depth": 6,
+      "learning_rate": 0.030515616964102342,
+      "l2_leaf_reg": 1.4321698289111515
+    },
+    "best_trial": 1,
+    "cv_pr_auc_mean": 0.6425183403529281,
+    "fold_pr_auc": [
+      0.6496490496859836,
+      0.6339918586824731,
+      0.6439141126903279
+    ],
+    "best_iterations": [
+      542,
+      373,
+      920
+    ],
+    "n_iter": 612,
+    "calibration": "none",
+    "threshold": 0.2752219349154351,
+    "threshold_source": "OOF Aug-Oct (F1-max)",
+    "calibrator_file": "outputs/models/kkbox/dev/catboost_calibrator.joblib"
+  },
+  "ebm": {
+    "params": {
+      "learning_rate": 0.005542561258655853,
+      "interactions": 10,
+      "max_leaves": 2,
+      "min_samples_leaf": 24,
+      "max_bins": 256
+    },
+    "best_trial": 6,
+    "cv_pr_auc_mean": 0.6345588209624397,
+    "fold_pr_auc": [
+      0.642322482859628,
+      0.6290917329061895,
+      0.6322622471215014
+    ],
+    "best_iterations": [
+      null,
+      null,
+      null
+    ],
+    "n_iter": null,
+    "calibration": "none",
+    "threshold": 0.29693011676675746,
+    "threshold_source": "OOF Aug-Oct (F1-max)",
+    "calibrator_file": "outputs/models/kkbox/dev/ebm_calibrator.joblib"
+  }
+}

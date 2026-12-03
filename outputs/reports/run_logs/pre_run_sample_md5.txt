@@ -1,0 +1,2 @@
+e40bec7cbae954aa57483b83a4d6224d *data/samples/kkbox_sample_users.parquet
+6acbd06ab9531a26289f648960d88a49 *data/samples/kkbox_transactions_sample.parquet

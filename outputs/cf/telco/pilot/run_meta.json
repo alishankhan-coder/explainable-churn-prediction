@@ -1,0 +1,37 @@
+{
+  "stage": "pilot",
+  "rows": [
+    195,
+    1073,
+    1109
+  ],
+  "configs": [
+    "C1",
+    "C2",
+    "S1"
+  ],
+  "runs": [
+    [
+      "genetic",
+      0
+    ],
+    [
+      "genetic",
+      1
+    ],
+    [
+      "genetic",
+      2
+    ],
+    [
+      "random",
+      0
+    ]
+  ],
+  "tasks": 108,
+  "workers": 6,
+  "wall_seconds": 1558.0,
+  "frozen_verified_before": 17,
+  "frozen_verified_after": 17,
+  "python": "3.14.0"
+}

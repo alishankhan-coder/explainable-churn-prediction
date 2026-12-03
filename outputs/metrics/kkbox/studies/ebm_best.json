@@ -1,0 +1,28 @@
+{
+  "model": "ebm",
+  "study": "ebm__primary",
+  "best_trial": 6,
+  "cv_pr_auc_mean": 0.6345588209624397,
+  "fold_pr_auc": [
+    0.642322482859628,
+    0.6290917329061895,
+    0.6322622471215014
+  ],
+  "best_iterations": [
+    null,
+    null,
+    null
+  ],
+  "params": {
+    "learning_rate": 0.005542561258655853,
+    "interactions": 10,
+    "max_leaves": 2,
+    "min_samples_leaf": 24,
+    "max_bins": 256
+  },
+  "n_complete": 10,
+  "n_failed": 0,
+  "budget": 10,
+  "tuning_seconds": 7168.3,
+  "oof_file": "studies/ebm/trial_006_oof.npy"
+}

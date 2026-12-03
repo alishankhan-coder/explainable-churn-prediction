@@ -1,0 +1,33 @@
+[    0.0s] file headers/tails checked
+[    6.7s] label files profiled
+[   20.4s] members profiled
+[   36.2s]   transactions: 3,000,000 rows
+[   43.9s]   transactions: 6,000,000 rows
+[   52.0s]   transactions: 9,000,000 rows
+[   59.8s]   transactions: 12,000,000 rows
+[   67.8s]   transactions: 15,000,000 rows
+[   76.1s]   transactions: 18,000,000 rows
+[   84.1s]   transactions: 21,000,000 rows
+[   85.8s]   transactions: 21,547,746 rows
+[  114.8s] transactions.csv scanned
+[  118.6s]   transactions_v2: 1,431,009 rows
+[  120.1s] transactions_v2.csv scanned
+[  158.7s]   user_logs_v2: 3,000,000 rows
+[  165.6s]   user_logs_v2: 6,000,000 rows
+[  172.5s]   user_logs_v2: 9,000,000 rows
+[  178.4s]   user_logs_v2: 12,000,000 rows
+[  184.5s]   user_logs_v2: 15,000,000 rows
+[  191.2s]   user_logs_v2: 18,000,000 rows
+[  192.3s]   user_logs_v2: 18,396,362 rows
+[  216.5s] user_logs_v2 scanned
+[  222.3s] user_logs.csv sampled + benchmarked
+[  241.6s] coverage computed
+[  306.6s]   cohort 201609: {'expiry_month': 201609, 'candidates': 825089, 'churn_rate_raw': np.float64(0.058), 'censored': 0, 'censored_share': np.float64(0.0), 'churn_rate_mature_only': np.float64(0.058), 'no_future_txn': 25879}
+[  355.7s]   cohort 201610: {'expiry_month': 201610, 'candidates': 814166, 'churn_rate_raw': np.float64(0.0324), 'censored': 0, 'censored_share': np.float64(0.0), 'churn_rate_mature_only': np.float64(0.0324), 'no_future_txn': 11561}
+[  405.9s]   cohort 201611: {'expiry_month': 201611, 'candidates': 871553, 'churn_rate_raw': np.float64(0.0867), 'censored': 0, 'censored_share': np.float64(0.0), 'churn_rate_mature_only': np.float64(0.0867), 'no_future_txn': 59731}
+[  454.9s]   cohort 201612: {'expiry_month': 201612, 'candidates': 858982, 'churn_rate_raw': np.float64(0.0766), 'censored': 0, 'censored_share': np.float64(0.0), 'churn_rate_mature_only': np.float64(0.0766), 'no_future_txn': 36471}
+[  501.6s]   cohort 201701: {'expiry_month': 201701, 'candidates': 844756, 'churn_rate_raw': np.float64(0.0393), 'censored': 0, 'censored_share': np.float64(0.0), 'churn_rate_mature_only': np.float64(0.0393), 'no_future_txn': 19814}
+[  559.5s]   cohort 201702: {'expiry_month': 201702, 'candidates': 856144, 'churn_rate_raw': np.float64(0.0333), 'censored': 0, 'censored_share': np.float64(0.0), 'churn_rate_mature_only': np.float64(0.0333), 'no_future_txn': 16673}
+[  609.7s]   cohort 201703: {'expiry_month': 201703, 'candidates': 853904, 'churn_rate_raw': np.float64(0.0394), 'censored': 32419, 'censored_share': np.float64(0.038), 'churn_rate_mature_only': np.float64(0.0015), 'no_future_txn': 23665}
+[  610.1s] DONE -> <PROJECT_ROOT>\outputs\reports\audit_data\kkbox_audit.json
+exit 0

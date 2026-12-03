@@ -1,0 +1,31 @@
+2026-11-18 16:30:03 enumeration approved C1: 1703 users
+2026-11-18 16:37:01 enumeration approved C2: 1703 users
+2026-11-18 16:41:00 DiCE pilot: 24 queries to run, 48 decided without DiCE, workers=6
+2026-11-18 16:42:37 DiCE pilot finished in 1.6 min
+2026-11-18 16:42:54 enumeration diagnostic_method41_allowed C1: 1703 users
+2026-11-18 16:43:02 evaluated pilot: 72 queries, 103 counterfactuals
+2026-11-18 16:43:15 DiCE full: 1800 queries to run, 600 decided without DiCE, workers=6
+2026-11-18 16:46:27   100/1800 done (3.2 min)
+2026-11-18 16:48:46   200/1800 done (5.5 min)
+2026-11-18 16:49:34   300/1800 done (6.3 min)
+2026-11-18 16:52:05   400/1800 done (8.8 min)
+2026-11-18 16:52:23 enumeration diagnostic_method41_allowed C2: 1703 users
+2026-11-18 16:54:18   500/1800 done (11.1 min)
+2026-11-18 16:55:05   600/1800 done (11.8 min)
+2026-11-18 16:57:19   700/1800 done (14.1 min)
+2026-11-18 16:59:31   800/1800 done (16.3 min)
+2026-11-18 17:00:15   900/1800 done (17.0 min)
+2026-11-18 17:02:20   1000/1800 done (19.1 min)
+2026-11-18 17:04:23   1100/1800 done (21.1 min)
+2026-11-18 17:05:05   1200/1800 done (21.8 min)
+2026-11-18 17:07:26   1300/1800 done (24.2 min)
+2026-11-18 17:09:39   1400/1800 done (26.4 min)
+2026-11-18 17:10:20   1500/1800 done (27.1 min)
+2026-11-18 17:12:19   1600/1800 done (29.1 min)
+2026-11-18 17:44:50   1700/1800 done (61.6 min)
+2026-11-18 17:45:37   1800/1800 done (62.4 min)
+2026-11-18 17:45:38 DiCE full finished in 62.4 min
+2026-11-18 17:45:48 DiCE full rerun: 431 queries with latest status in ('error', 'timeout')
+2026-11-18 18:10:25 DiCE full rerun finished in 24.6 min
+2026-11-18 18:10:48 evaluated pilot: 72 queries, 103 counterfactuals
+2026-11-18 18:14:58 evaluated full: 2400 queries, 6403 counterfactuals

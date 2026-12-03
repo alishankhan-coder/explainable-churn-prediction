@@ -1,0 +1,3 @@
+{
+  "kind": "LightGBM pred_contrib (path-dependent TreeSHAP, log-odds) on one-hot input, summed per feature"
+}

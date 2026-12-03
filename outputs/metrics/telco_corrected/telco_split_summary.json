@@ -1,0 +1,20 @@
+{
+  "train": {
+    "rows": 4507,
+    "churn": 1196,
+    "prevalence": 0.26536,
+    "share_of_total": 0.6399
+  },
+  "val": {
+    "rows": 1127,
+    "churn": 299,
+    "prevalence": 0.26531,
+    "share_of_total": 0.16
+  },
+  "test": {
+    "rows": 1409,
+    "churn": 374,
+    "prevalence": 0.26544,
+    "share_of_total": 0.2001
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "reference_model": "catboost",
+  "rule": "Reference model = highest December PR-AUC (bootstrap 95% CI reported); models whose paired bootstrap CI of the PR-AUC difference to the reference includes 0 are reported as tied. February never influences any choice.",
+  "december_pr_auc": {
+    "logistic_regression": 0.6121209488553955,
+    "decision_tree": 0.5949272136084598,
+    "xgboost": 0.6150197880663237,
+    "lightgbm": 0.6144034833011226,
+    "catboost": 0.6154815241730661,
+    "ebm": 0.6118965786434952
+  }
+}

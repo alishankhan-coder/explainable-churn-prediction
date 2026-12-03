@@ -1,0 +1,16 @@
+{
+  "wall_seconds": 20301.8,
+  "workers": 3,
+  "models": [
+    "lightgbm",
+    "xgboost",
+    "catboost",
+    "ebm",
+    "logistic_regression",
+    "decision_tree"
+  ],
+  "verified_before": {
+    "inputs_verified": 7,
+    "frozen_artefacts_verified": 13
+  }
+}

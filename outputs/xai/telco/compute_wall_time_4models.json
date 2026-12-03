@@ -1,0 +1,10 @@
+{
+  "wall_seconds": 5276.6,
+  "workers": 4,
+  "models": [
+    "catboost",
+    "xgboost",
+    "lightgbm",
+    "ebm"
+  ]
+}

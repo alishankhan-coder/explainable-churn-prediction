@@ -1,0 +1,7 @@
+{
+  "definition": "exact match on Contract, InternetService, PaymentMethod; |tenure diff| <= 6 months (inclusive, not binned); reference = train+val (n=5634); pass if >= 10",
+  "sensitivity_realistic": "primary realistic candidate AND strict support >= 10",
+  "replace_equals_add": true,
+  "recomputed_equals_stored_support_profile": true,
+  "cfs": 13982
+}

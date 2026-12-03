@@ -1,0 +1,12 @@
+tuned logistic_regression__A_TotalCharges__none.json: CV PR-AUC 0.6591 in 24.0 s
+tuned logistic_regression__B_ChargesDeviation__none.json: CV PR-AUC 0.6569 in 13.9 s
+tuned decision_tree__A_TotalCharges__none.json: CV PR-AUC 0.6189 in 16.4 s
+tuned decision_tree__B_ChargesDeviation__none.json: CV PR-AUC 0.6216 in 13.9 s
+tuned xgboost__A_TotalCharges__none.json: CV PR-AUC 0.6689 in 98.6 s
+tuned xgboost__B_ChargesDeviation__none.json: CV PR-AUC 0.6713 in 109.7 s
+tuned lightgbm__A_TotalCharges__none.json: CV PR-AUC 0.6677 in 28.8 s
+tuned lightgbm__B_ChargesDeviation__none.json: CV PR-AUC 0.6678 in 41.0 s
+tuned ebm__A_TotalCharges__none.json: CV PR-AUC 0.6724 in 896.0 s
+tuned ebm__B_ChargesDeviation__none.json: CV PR-AUC 0.6721 in 698.3 s
+EXIT=0
+2026-11-11T17:27:43+05:00

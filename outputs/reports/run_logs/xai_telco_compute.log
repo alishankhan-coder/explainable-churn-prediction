@@ -1,0 +1,112 @@
+[decision_tree] run_shap_main done (821 s)
+[logistic_regression] run_shap_main done (838 s)
+[decision_tree] run_lime done (102 s)
+[decision_tree] run_permutation done (30 s)
+[decision_tree] run_native done (0 s)
+[logistic_regression] run_lime done (118 s)
+[logistic_regression] run_permutation done (32 s)
+[logistic_regression] run_native done (0 s)
+[ebm] run_shap_main done (1292 s)
+--- resumed 2026-11-13 18:28:39 after interruption (no process running; completed outputs kept, missing stages recomputed) ---
+concurrent.futures.process._RemoteTraceback: 
+"""
+AttributeError: module '__main__' has no attribute '_worker'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Python314\Lib\multiprocessing\queues.py", line 262, in _feed
+    obj = _ForkingPickler.dumps(obj)
+  File "C:\Python314\Lib\multiprocessing\reduction.py", line 51, in dumps
+    cls(buf, protocol).dump(obj)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+_pickle.PicklingError: Can't pickle <function _worker at 0x000002A4798A2C40>: it's not found as __main__._worker
+when serializing dict item 'fn'
+when serializing concurrent.futures.process._CallItem state
+when serializing concurrent.futures.process._CallItem object
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "<string>", line 5, in <module>
+    runpy.run_module('src.xai_telco.run', run_name='__main__')
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen runpy>", line 229, in run_module
+  File "<frozen runpy>", line 88, in _run_code
+  File "<PROJECT_ROOT>\src\xai_telco\run.py", line 62, in <module>
+    main()
+    ~~~~^^
+  File "<PROJECT_ROOT>\src\xai_telco\run.py", line 52, in main
+    compute_all(a.models, a.workers)
+    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "<PROJECT_ROOT>\src\xai_telco\run.py", line 36, in compute_all
+    m, secs = f.result()
+              ~~~~~~~~^^
+  File "C:\Python314\Lib\concurrent\futures\_base.py", line 443, in result
+    return self.__get_result()
+           ~~~~~~~~~~~~~~~~~^^
+  File "C:\Python314\Lib\concurrent\futures\_base.py", line 395, in __get_result
+    raise self._exception
+  File "C:\Python314\Lib\multiprocessing\queues.py", line 262, in _feed
+    obj = _ForkingPickler.dumps(obj)
+  File "C:\Python314\Lib\multiprocessing\reduction.py", line 51, in dumps
+    cls(buf, protocol).dump(obj)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+_pickle.PicklingError: Can't pickle <function _worker at 0x000002A4798A2C40>: it's not found as __main__._worker
+when serializing dict item 'fn'
+when serializing concurrent.futures.process._CallItem state
+when serializing concurrent.futures.process._CallItem object
+exit 1
+--- relaunch 2026-11-13 18:29:04 (previous launch failed in launcher before any work: pickling of _worker under runpy) ---
+[ebm] run_shap_main done (0 s)
+[ebm] run_lime done (121 s)
+[ebm] run_permutation done (36 s)
+[ebm] run_native done (0 s)
+[lightgbm] run_shap_main done (1452 s)
+[lightgbm] run_lime done (239 s)
+[lightgbm] run_permutation done (35 s)
+[lightgbm] run_native done (0 s)
+[ebm] run_shap_stability done (1594 s)
+[ebm] run_faithfulness_local done (15 s)
+[xgboost] run_shap_main done (1907 s)
+[ebm] run_faithfulness_global done (171 s)
+== ebm finished in 32.3 min
+[xgboost] run_lime done (236 s)
+[xgboost] run_permutation done (56 s)
+[xgboost] run_native done (0 s)
+[catboost] run_shap_main done (2536 s)
+[catboost] run_lime done (417 s)
+[catboost] run_permutation done (30 s)
+[catboost] run_native done (0 s)
+[lightgbm] run_shap_stability done (1920 s)
+[lightgbm] run_faithfulness_local done (9 s)
+[lightgbm] run_faithfulness_global done (108 s)
+== lightgbm finished in 62.7 min
+[xgboost] run_shap_stability done (2172 s)
+[xgboost] run_faithfulness_local done (20 s)
+[xgboost] run_faithfulness_global done (150 s)
+== xgboost finished in 75.7 min
+[catboost] run_shap_stability done (2159 s)
+[catboost] run_faithfulness_local done (12 s)
+[catboost] run_faithfulness_global done (106 s)
+== catboost finished in 87.7 min
+exit 0
+--- relaunch 2026-11-13 19:57:23 for decision_tree + logistic_regression (shap_stability / faithfulness missing after the 2026-11-12 interruption) ---
+[logistic_regression] run_shap_main done (0 s)
+[logistic_regression] run_lime done (0 s)
+[logistic_regression] run_permutation done (0 s)
+[logistic_regression] run_native done (0 s)
+[decision_tree] run_shap_main done (0 s)
+[decision_tree] run_lime done (0 s)
+[decision_tree] run_permutation done (0 s)
+[decision_tree] run_native done (0 s)
+[decision_tree] run_shap_stability done (465 s)
+[decision_tree] run_faithfulness_local done (4 s)
+[logistic_regression] run_shap_stability done (476 s)
+[logistic_regression] run_faithfulness_local done (4 s)
+[decision_tree] run_faithfulness_global done (38 s)
+== decision_tree finished in 8.4 min
+[logistic_regression] run_faithfulness_global done (36 s)
+== logistic_regression finished in 8.6 min
+exit 0

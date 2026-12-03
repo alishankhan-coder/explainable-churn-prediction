@@ -1,0 +1,29 @@
+{
+  "model": "lightgbm",
+  "study": "lightgbm__primary",
+  "best_trial": 16,
+  "cv_pr_auc_mean": 0.642561034694792,
+  "fold_pr_auc": [
+    0.6507633972232342,
+    0.6341296139287911,
+    0.6427900929323507
+  ],
+  "best_iterations": [
+    574,
+    577,
+    725
+  ],
+  "params": {
+    "num_leaves": 29,
+    "learning_rate": 0.011741979760724917,
+    "min_child_samples": 151,
+    "subsample": 0.8021229382867678,
+    "colsample_bytree": 0.5709970083266243,
+    "reg_lambda": 0.16080568224178687
+  },
+  "n_complete": 20,
+  "n_failed": 0,
+  "budget": 20,
+  "tuning_seconds": 625.8,
+  "oof_file": "studies/lightgbm/trial_016_oof.npy"
+}

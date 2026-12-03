@@ -1,0 +1,37 @@
+model,source,pair_type,pairs,flip_rate
+catboost,LIME seed,between groups,2698,0.1344205584383494
+catboost,LIME seed,within group,662,0.10318898959382344
+catboost,SHAP background resample,between groups,2827,0.11834296270093934
+catboost,SHAP background resample,within group,533,0.14484052532833022
+catboost,SHAP explainer seed,between groups,2816,0.054103535353535355
+catboost,SHAP explainer seed,within group,544,0.06625816993464052
+decision_tree,LIME seed,between groups,2992,0.09838829471182413
+decision_tree,LIME seed,within group,368,0.21805555555555553
+decision_tree,SHAP background resample,between groups,2826,0.17456161044271448
+decision_tree,SHAP background resample,within group,534,0.18926342072409488
+decision_tree,SHAP explainer seed,between groups,2828,0.10421184975640421
+decision_tree,SHAP explainer seed,within group,532,0.12063492063492064
+ebm,LIME seed,between groups,3042,0.14905398495142086
+ebm,LIME seed,within group,318,0.10286512928022361
+ebm,SHAP background resample,between groups,2988,0.12885616540235015
+ebm,SHAP background resample,within group,372,0.0958183990442055
+ebm,SHAP explainer seed,between groups,2998,0.06320509969609368
+ebm,SHAP explainer seed,within group,362,0.06912216083486802
+lightgbm,LIME seed,between groups,3037,0.1523945413968463
+lightgbm,LIME seed,within group,323,0.07230822153422772
+lightgbm,SHAP background resample,between groups,2847,0.1415134839792374
+lightgbm,SHAP background resample,within group,513,0.098635477582846
+lightgbm,SHAP explainer seed,between groups,2840,0.056330203442879506
+lightgbm,SHAP explainer seed,within group,520,0.05957264957264957
+logistic_regression,LIME seed,between groups,2988,0.07547225940800238
+logistic_regression,LIME seed,within group,372,0.07126642771804062
+logistic_regression,SHAP background resample,between groups,2436,0.15800036489691663
+logistic_regression,SHAP background resample,within group,924,0.13184223184223184
+logistic_regression,SHAP explainer seed,between groups,2419,0.08578384088925635
+logistic_regression,SHAP explainer seed,within group,941,0.10756878025740939
+xgboost,LIME seed,between groups,2976,0.1373431899641577
+xgboost,LIME seed,within group,384,0.13356481481481483
+xgboost,SHAP background resample,between groups,2864,0.14304003724394787
+xgboost,SHAP background resample,within group,496,0.1024641577060932
+xgboost,SHAP explainer seed,between groups,2877,0.06305179005908933
+xgboost,SHAP explainer seed,within group,483,0.04531861053600184

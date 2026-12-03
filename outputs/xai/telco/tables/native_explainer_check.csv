@@ -1,0 +1,7 @@
+model,native_explainer,compared_scale,max_abs_diff,local_kendall_mean,global_kendall,global_top5_overlap
+catboost,"CatBoost native ShapValues (path-dependent TreeSHAP, raw margin/log-odds)",logit,0.29703851389328895,0.8903871934390033,0.9298245614035087,1.0
+ebm,"EBM intrinsic term contributions (log-odds), centred on the SHAP background",logit,2.761531075003154e-05,1.0,1.0,1.0
+logistic_regression,"exact linear attributions on log-odds (coef x (x - mean background)), one-hot summed",logit,2.7478019859472624e-15,1.0,1.0,1.0
+xgboost,"shap.TreeExplainer path-dependent on the one-hot representation, summed per feature; raw margin (log-odds)",logit,0.1693025404513171,0.9091720310950073,1.0,1.0
+lightgbm,"shap.TreeExplainer path-dependent on the one-hot representation, summed per feature; raw margin (log-odds)",logit,0.23894477412938464,0.9437815722456477,0.976470588235294,1.0
+decision_tree,"shap.TreeExplainer path-dependent on the one-hot representation, summed per feature; probability scale",p_raw,0.1008230954093162,0.8707227600767276,0.9393939393939393,0.8

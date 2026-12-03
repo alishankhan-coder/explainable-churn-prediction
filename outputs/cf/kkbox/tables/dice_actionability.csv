@@ -1,0 +1,13 @@
+model,config,method,auto_renew_plus_discount,discount_only,enable_auto_renew,switch_payment_only
+catboost,C1,genetic,0,0,795,0
+catboost,C1,random,0,0,266,0
+catboost,C2,genetic,0,18,774,0
+catboost,C2,random,0,4,262,0
+ebm,C1,genetic,0,0,787,27
+ebm,C1,random,0,0,263,9
+ebm,C2,genetic,0,20,769,27
+ebm,C2,random,1,8,255,9
+logistic_regression,C1,genetic,0,0,775,12
+logistic_regression,C1,random,0,0,266,4
+logistic_regression,C2,genetic,0,11,759,12
+logistic_regression,C2,random,0,3,263,4

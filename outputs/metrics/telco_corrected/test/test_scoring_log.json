@@ -1,0 +1,8 @@
+{
+  "scored_at": "2026-11-12T19:42:26",
+  "test_rows": 1409,
+  "test_churners": 374,
+  "frozen_configuration_sha256": "45fcfe8934a0cf6f0c2b72179fa3912f1b9e30a4c9dd0bddc22f30471bc9a76d",
+  "customer_overlap_with_train_val": 0,
+  "note": "single scoring run of the final corrected models; earlier provisional legacy models scored this test set on 2026-11-08 (separate, superseded evaluation)"
+}

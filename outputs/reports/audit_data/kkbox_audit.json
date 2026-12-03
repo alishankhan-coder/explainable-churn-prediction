@@ -1,0 +1,864 @@
+{
+  "files": {
+    "train": {
+      "path": "<KKBOX_DIR>\\train.csv\\train.csv",
+      "bytes": 46667771,
+      "header": [
+        "msno",
+        "is_churn"
+      ],
+      "ends_with_newline": true,
+      "last_line": "ZoVEIVMCpKT9/MJgqO+fh9xYrNM2vNisLhJ4xY/CVyk=,0",
+      "last_line_field_count_ok": true
+    },
+    "train_v2": {
+      "path": "<KKBOX_DIR>\\train_v2.csv\\data\\churn_comp_refresh\\train_v2.csv",
+      "bytes": 45635134,
+      "header": [
+        "msno",
+        "is_churn"
+      ],
+      "ends_with_newline": true,
+      "last_line": "oECkzJik4wKsbOEVY6UACLbmgM8qymFdb5cJaHrodY8=,0",
+      "last_line_field_count_ok": true
+    },
+    "sample_submission_zero": {
+      "path": "<KKBOX_DIR>\\sample_submission_zero.csv\\sample_submission_zero.csv",
+      "bytes": 45635134,
+      "header": [
+        "msno",
+        "is_churn"
+      ],
+      "ends_with_newline": true,
+      "last_line": "oECkzJik4wKsbOEVY6UACLbmgM8qymFdb5cJaHrodY8=,0",
+      "last_line_field_count_ok": true
+    },
+    "sample_submission_v2": {
+      "path": "<KKBOX_DIR>\\sample_submission_v2.csv\\data\\churn_comp_refresh\\sample_submission_v2.csv",
+      "bytes": 42651151,
+      "header": [
+        "msno",
+        "is_churn"
+      ],
+      "ends_with_newline": true,
+      "last_line": "YhPGjMES6gPOZMm33BmxwM4hg5I1gbpBM5Be16NXZoI=,0",
+      "last_line_field_count_ok": true
+    },
+    "members_v3": {
+      "path": "<KKBOX_DIR>\\members_v3.csv\\members_v3.csv",
+      "bytes": 427921437,
+      "header": [
+        "msno",
+        "city",
+        "bd",
+        "gender",
+        "registered_via",
+        "registration_init_time"
+      ],
+      "ends_with_newline": true,
+      "last_line": "isBt+JlgvZRNy6lxVr5vvuJ4lD00ofTaKyJ+uRnGcPg=,1,0,,4,20151021",
+      "last_line_field_count_ok": true
+    },
+    "transactions": {
+      "path": "<KKBOX_DIR>\\transactions.csv\\transactions.csv",
+      "bytes": 1729298376,
+      "header": [
+        "msno",
+        "payment_method_id",
+        "payment_plan_days",
+        "plan_list_price",
+        "actual_amount_paid",
+        "is_auto_renew",
+        "transaction_date",
+        "membership_expire_date",
+        "is_cancel"
+      ],
+      "ends_with_newline": true,
+      "last_line": "oE4y2wK5E7OR8zyrCHeW02uTeI6wTwT4QTApEVBNEdM=,41,30,149,0,1,20151029,20151029,1",
+      "last_line_field_count_ok": true
+    },
+    "transactions_v2": {
+      "path": "<KKBOX_DIR>\\transactions_v2.csv\\data\\churn_comp_refresh\\transactions_v2.csv",
+      "bytes": 115394513,
+      "header": [
+        "msno",
+        "payment_method_id",
+        "payment_plan_days",
+        "plan_list_price",
+        "actual_amount_paid",
+        "is_auto_renew",
+        "transaction_date",
+        "membership_expire_date",
+        "is_cancel"
+      ],
+      "ends_with_newline": true,
+      "last_line": "zzZmdSzz7J9oyC/5nHr/HBvWg6k+p2W15b6lt/VKUQE=,32,180,699,699,0,20161212,20170613,0",
+      "last_line_field_count_ok": true
+    },
+    "user_logs": {
+      "path": "<KKBOX_DIR>\\user_logs.csv\\user_logs.csv",
+      "bytes": 30514081415,
+      "header": [
+        "msno",
+        "date",
+        "num_25",
+        "num_50",
+        "num_75",
+        "num_985",
+        "num_100",
+        "num_unq",
+        "total_secs"
+      ],
+      "ends_with_newline": true,
+      "last_line": "LeTZKMKX37wmtfaWLuvtZW1zvrX8rph9scPDXVcHaCY=,20170228,1,1,1,1,32,6,9220.6610",
+      "last_line_field_count_ok": true
+    },
+    "user_logs_v2": {
+      "path": "<KKBOX_DIR>\\user_logs_v2.csv\\data\\churn_comp_refresh\\user_logs_v2.csv",
+      "bytes": 1431465728,
+      "header": [
+        "msno",
+        "date",
+        "num_25",
+        "num_50",
+        "num_75",
+        "num_985",
+        "num_100",
+        "num_unq",
+        "total_secs"
+      ],
+      "ends_with_newline": true,
+      "last_line": "pDQSIFZchNPmOproRzaNzy51/8yRXzLK3vvDXKzzGLQ=,20170329,0,0,0,0,1,1,264.2880",
+      "last_line_field_count_ok": true
+    }
+  },
+  "labels": {
+    "train": {
+      "rows": 992931,
+      "dtypes": {
+        "msno": "str",
+        "is_churn": "int64"
+      },
+      "nulls": 0,
+      "dup_msno": 0,
+      "is_churn_counts": {
+        "0": 929460,
+        "1": 63471
+      },
+      "churn_rate": 0.06392
+    },
+    "train_v2": {
+      "rows": 970960,
+      "dtypes": {
+        "msno": "str",
+        "is_churn": "int64"
+      },
+      "nulls": 0,
+      "dup_msno": 0,
+      "is_churn_counts": {
+        "0": 883630,
+        "1": 87330
+      },
+      "churn_rate": 0.08994
+    },
+    "sample_submission_v2": {
+      "rows": 907471,
+      "dtypes": {
+        "msno": "str",
+        "is_churn": "int64"
+      },
+      "nulls": 0,
+      "dup_msno": 0,
+      "is_churn_counts": {
+        "0": 907471
+      },
+      "churn_rate": 0.0
+    },
+    "sample_submission_zero": {
+      "rows": 970960,
+      "dtypes": {
+        "msno": "str",
+        "is_churn": "int64"
+      },
+      "nulls": 0,
+      "dup_msno": 0,
+      "is_churn_counts": {
+        "0": 970960
+      },
+      "churn_rate": 0.0
+    },
+    "sample_submission_zero_ids_equal_train_v2": true,
+    "feb_to_mar_transition": {
+      "0": {
+        "0": 824659,
+        "1": 5269
+      },
+      "1": {
+        "0": 40721,
+        "1": 11052
+      }
+    }
+  },
+  "members": {
+    "rows": 6769473,
+    "dtypes": {
+      "msno": "str",
+      "city": "int16",
+      "bd": "int32",
+      "gender": "str",
+      "registered_via": "int16",
+      "registration_init_time": "int32"
+    },
+    "memory_mb": 499.9,
+    "dup_msno": 0,
+    "nulls": {
+      "msno": 0,
+      "city": 0,
+      "bd": 0,
+      "gender": 4429505,
+      "registered_via": 0,
+      "registration_init_time": 0
+    },
+    "gender": {
+      "NaN": 4429505,
+      "male": 1195355,
+      "female": 1144613
+    },
+    "bd_zero_share": 0.6707,
+    "bd_plausible_10_80_share": 0.3278,
+    "bd_min_max": [
+      -7168,
+      2016
+    ],
+    "city_top": {
+      "1": 4804326,
+      "5": 385069,
+      "13": 320978,
+      "4": 246848,
+      "22": 210407,
+      "15": 190213,
+      "6": 135200,
+      "14": 89940
+    },
+    "n_city": 21,
+    "registered_via": {
+      "4": 2793213,
+      "3": 1643208,
+      "9": 1482863,
+      "7": 805895,
+      "11": 25047,
+      "13": 5455,
+      "8": 3982,
+      "5": 3115,
+      "17": 1494,
+      "2": 1452,
+      "6": 1213,
+      "19": 974,
+      "16": 888,
+      "14": 615,
+      "1": 43,
+      "10": 10,
+      "18": 5,
+      "-1": 1
+    },
+    "registration_range": [
+      "2004-03-26",
+      "2017-04-29"
+    ],
+    "registration_unparseable": 0,
+    "registered_after_2017_01_31": 317963
+  },
+  "transactions": {
+    "transactions": {
+      "rows": 21547746,
+      "unique_users": 2363626,
+      "nulls": {
+        "msno": 0,
+        "payment_method_id": 0,
+        "payment_plan_days": 0,
+        "plan_list_price": 0,
+        "actual_amount_paid": 0,
+        "is_auto_renew": 0,
+        "transaction_date": 0,
+        "membership_expire_date": 0,
+        "is_cancel": 0
+      },
+      "min": {
+        "payment_method_id": 1,
+        "payment_plan_days": 0,
+        "plan_list_price": 0,
+        "actual_amount_paid": 0,
+        "is_auto_renew": 0,
+        "transaction_date": 20150101,
+        "membership_expire_date": 19700101,
+        "is_cancel": 0
+      },
+      "max": {
+        "payment_method_id": 41,
+        "payment_plan_days": 450,
+        "plan_list_price": 2000,
+        "actual_amount_paid": 2000,
+        "is_auto_renew": 1,
+        "transaction_date": 20170228,
+        "membership_expire_date": 20170331,
+        "is_cancel": 1
+      },
+      "exact_duplicate_rows": 3339,
+      "flags": {
+        "expire_before_txn": 153660,
+        "expire_19700101": 1776,
+        "plan_days_0": 870124,
+        "list_price_0": 1498544,
+        "paid_0": 1196876,
+        "paid_gt_list": 857422,
+        "is_cancel_1": 856851,
+        "is_auto_renew_1": 18357950,
+        "expire_after_2018": 0
+      },
+      "monthly_txn_counts": {
+        "201501": 576349,
+        "201502": 569421,
+        "201503": 657379,
+        "201504": 595444,
+        "201505": 601063,
+        "201506": 818903,
+        "201507": 697086,
+        "201508": 740477,
+        "201509": 744636,
+        "201510": 716146,
+        "201511": 867730,
+        "201512": 933513,
+        "201601": 891582,
+        "201602": 852021,
+        "201603": 801239,
+        "201604": 794364,
+        "201605": 803763,
+        "201606": 824188,
+        "201607": 961914,
+        "201608": 990767,
+        "201609": 1007322,
+        "201610": 1061077,
+        "201611": 1123250,
+        "201612": 994299,
+        "201701": 1015550,
+        "201702": 908263
+      }
+    },
+    "transactions_v2": {
+      "rows": 1431009,
+      "unique_users": 1197050,
+      "nulls": {
+        "msno": 0,
+        "payment_method_id": 0,
+        "payment_plan_days": 0,
+        "plan_list_price": 0,
+        "actual_amount_paid": 0,
+        "is_auto_renew": 0,
+        "transaction_date": 0,
+        "membership_expire_date": 0,
+        "is_cancel": 0
+      },
+      "min": {
+        "payment_method_id": 2,
+        "payment_plan_days": 0,
+        "plan_list_price": 0,
+        "actual_amount_paid": 0,
+        "is_auto_renew": 0,
+        "transaction_date": 20150101,
+        "membership_expire_date": 20160419,
+        "is_cancel": 0
+      },
+      "max": {
+        "payment_method_id": 41,
+        "payment_plan_days": 450,
+        "plan_list_price": 2000,
+        "actual_amount_paid": 2000,
+        "is_auto_renew": 1,
+        "transaction_date": 20170331,
+        "membership_expire_date": 20361015,
+        "is_cancel": 1
+      },
+      "exact_duplicate_rows": 0,
+      "flags": {
+        "expire_before_txn": 5106,
+        "expire_19700101": 0,
+        "plan_days_0": 2218,
+        "list_price_0": 18413,
+        "paid_0": 21448,
+        "paid_gt_list": 2264,
+        "is_cancel_1": 35133,
+        "is_auto_renew_1": 1123775,
+        "expire_after_2018": 75879
+      },
+      "monthly_txn_counts": {
+        "201501": 1169,
+        "201502": 1504,
+        "201503": 3371,
+        "201504": 3579,
+        "201505": 4393,
+        "201506": 5179,
+        "201507": 6247,
+        "201508": 7095,
+        "201509": 7692,
+        "201510": 9222,
+        "201511": 11295,
+        "201512": 10620,
+        "201601": 2607,
+        "201602": 7042,
+        "201603": 8262,
+        "201604": 7967,
+        "201605": 7431,
+        "201606": 7140,
+        "201607": 8516,
+        "201608": 8134,
+        "201609": 10586,
+        "201610": 17743,
+        "201611": 18819,
+        "201612": 23787,
+        "201701": 32871,
+        "201702": 128916,
+        "201703": 1069822
+      }
+    },
+    "v2_rows_also_in_v1": 0,
+    "v2_rows_dated_before_2017_03": 361187
+  },
+  "user_logs_v2": {
+    "rows": 18396362,
+    "unique_users": 1103894,
+    "nulls": {
+      "msno": 0,
+      "date": 0,
+      "num_25": 0,
+      "num_50": 0,
+      "num_75": 0,
+      "num_985": 0,
+      "num_100": 0,
+      "num_unq": 0,
+      "total_secs": 0
+    },
+    "min": {
+      "date": 20170301.0,
+      "num_25": 0.0,
+      "num_50": 0.0,
+      "num_75": 0.0,
+      "num_985": 0.0,
+      "num_100": 0.0,
+      "num_unq": 1.0,
+      "total_secs": 0.001
+    },
+    "max": {
+      "date": 20170331.0,
+      "num_25": 5639.0,
+      "num_50": 912.0,
+      "num_75": 508.0,
+      "num_985": 1561.0,
+      "num_100": 41107.0,
+      "num_unq": 4925.0,
+      "total_secs": 9194058.522
+    },
+    "negative_counts": {
+      "num_25": 0,
+      "num_50": 0,
+      "num_75": 0,
+      "num_985": 0,
+      "num_100": 0,
+      "num_unq": 0,
+      "total_secs": 0
+    },
+    "total_secs_gt_86400": 4200,
+    "duplicate_msno_date_pairs": 0,
+    "daily_counts": {
+      "20170301": 575889,
+      "20170302": 580623,
+      "20170303": 590594,
+      "20170304": 584124,
+      "20170305": 589177,
+      "20170306": 577955,
+      "20170307": 579079,
+      "20170308": 581288,
+      "20170309": 584919,
+      "20170310": 597915,
+      "20170311": 592497,
+      "20170312": 598768,
+      "20170313": 587823,
+      "20170314": 589627,
+      "20170315": 592706,
+      "20170316": 595837,
+      "20170317": 608931,
+      "20170318": 597723,
+      "20170319": 604289,
+      "20170320": 602846,
+      "20170321": 603087,
+      "20170322": 604399,
+      "20170323": 606033,
+      "20170324": 608478,
+      "20170325": 590241,
+      "20170326": 591254,
+      "20170327": 592870,
+      "20170328": 599412,
+      "20170329": 602508,
+      "20170330": 607740,
+      "20170331": 577730
+    }
+  },
+  "user_logs_v1": {
+    "sampled_rows": 300000,
+    "offsets": 300,
+    "malformed_lines": 0,
+    "mean_bytes_per_line": 77.83,
+    "estimated_rows": 392039171,
+    "dtypes": {
+      "msno": "str",
+      "date": "int64",
+      "num_25": "int64",
+      "num_50": "int64",
+      "num_75": "int64",
+      "num_985": "int64",
+      "num_100": "int64",
+      "num_unq": "int64",
+      "total_secs": "float64"
+    },
+    "nulls": {
+      "msno": 0,
+      "date": 0,
+      "num_25": 0,
+      "num_50": 0,
+      "num_75": 0,
+      "num_985": 0,
+      "num_100": 0,
+      "num_unq": 0,
+      "total_secs": 0
+    },
+    "date_min_max_in_sample": [
+      20150101,
+      20170228
+    ],
+    "sample_month_distribution": {
+      "201501": 11273,
+      "201502": 10021,
+      "201503": 11334,
+      "201504": 11101,
+      "201505": 11570,
+      "201506": 10953,
+      "201507": 10942,
+      "201508": 10784,
+      "201509": 11004,
+      "201510": 11606,
+      "201511": 11232,
+      "201512": 11515,
+      "201601": 11084,
+      "201602": 10309,
+      "201603": 11875,
+      "201604": 11773,
+      "201605": 12079,
+      "201606": 11733,
+      "201607": 11945,
+      "201608": 11829,
+      "201609": 11484,
+      "201610": 12236,
+      "201611": 12318,
+      "201612": 12888,
+      "201701": 13118,
+      "201702": 11994
+    },
+    "negative_counts_in_sample": {
+      "num_25": 0,
+      "num_50": 0,
+      "num_75": 0,
+      "num_985": 0,
+      "num_100": 0,
+      "num_unq": 0,
+      "total_secs": 47
+    },
+    "total_secs_lt_0_share": 0.000157,
+    "total_secs_gt_86400_share": 0.00032,
+    "describe": {
+      "num_25": {
+        "count": 300000.0,
+        "mean": 6.49,
+        "std": 14.11,
+        "min": 0.0,
+        "1%": 0.0,
+        "50%": 2.0,
+        "99%": 61.0,
+        "max": 1223.0
+      },
+      "num_50": {
+        "count": 300000.0,
+        "mean": 1.62,
+        "std": 4.09,
+        "min": 0.0,
+        "1%": 0.0,
+        "50%": 1.0,
+        "99%": 16.0,
+        "max": 393.0
+      },
+      "num_75": {
+        "count": 300000.0,
+        "mean": 1.02,
+        "std": 2.17,
+        "min": 0.0,
+        "1%": 0.0,
+        "50%": 0.0,
+        "99%": 8.0,
+        "max": 278.0
+      },
+      "num_985": {
+        "count": 300000.0,
+        "mean": 1.14,
+        "std": 2.96,
+        "min": 0.0,
+        "1%": 0.0,
+        "50%": 0.0,
+        "99%": 9.0,
+        "max": 601.0
+      },
+      "num_100": {
+        "count": 300000.0,
+        "mean": 31.0,
+        "std": 44.33,
+        "min": 0.0,
+        "1%": 0.0,
+        "50%": 17.0,
+        "99%": 181.0,
+        "max": 5377.0
+      },
+      "num_unq": {
+        "count": 300000.0,
+        "mean": 30.31,
+        "std": 33.59,
+        "min": 1.0,
+        "1%": 1.0,
+        "50%": 19.0,
+        "99%": 155.0,
+        "max": 932.0
+      },
+      "total_secs": {
+        "count": 300000.0,
+        "mean": -1444994944196.85,
+        "std": 115436919771127.52,
+        "min": -9223372036854212.0,
+        "1%": 79.59,
+        "50%": 4697.72,
+        "99%": 44271.47,
+        "max": 10410586.76
+      }
+    },
+    "mean_consecutive_rows_per_user_run": 5.33,
+    "share_blocks_sorted_by_msno": 0.0,
+    "duplicate_msno_date_in_sample": 0,
+    "benchmark_rows": 10000000,
+    "benchmark_seconds": 4.1,
+    "estimated_full_pass_minutes": 2.7
+  },
+  "coverage_row_in_col": {
+    "train": {
+      "train": 1.0,
+      "train_v2": 0.888,
+      "sub_v2": 0.8066,
+      "members": 0.8834,
+      "txn_v1": 1.0,
+      "txn_v2": 0.9438,
+      "logs_v2": 0.7451,
+      "logs_v1_sample": 0.0255
+    },
+    "train_v2": {
+      "train": 0.9081,
+      "train_v2": 1.0,
+      "sub_v2": 0.8255,
+      "members": 0.8867,
+      "txn_v1": 0.9974,
+      "txn_v2": 0.9615,
+      "logs_v2": 0.7771,
+      "logs_v1_sample": 0.0252
+    },
+    "sub_v2": {
+      "train": 0.8826,
+      "train_v2": 0.8832,
+      "sub_v2": 1.0,
+      "members": 0.8762,
+      "txn_v1": 0.9633,
+      "txn_v2": 1.0,
+      "logs_v2": 0.7716,
+      "logs_v1_sample": 0.0236
+    },
+    "members": {
+      "train": 0.1296,
+      "train_v2": 0.1272,
+      "sub_v2": 0.1175,
+      "members": 1.0,
+      "txn_v1": 0.2853,
+      "txn_v2": 0.1592,
+      "logs_v2": 0.1631,
+      "logs_v1_sample": 0.0077
+    },
+    "txn_v1": {
+      "train": 0.4201,
+      "train_v2": 0.4097,
+      "sub_v2": 0.3698,
+      "members": 0.817,
+      "txn_v1": 1.0,
+      "txn_v2": 0.48,
+      "logs_v2": 0.4022,
+      "logs_v1_sample": 0.0192
+    },
+    "txn_v2": {
+      "train": 0.7829,
+      "train_v2": 0.7799,
+      "sub_v2": 0.7581,
+      "members": 0.9001,
+      "txn_v1": 0.9478,
+      "txn_v2": 1.0,
+      "logs_v2": 0.8079,
+      "logs_v1_sample": 0.0257
+    },
+    "logs_v2": {
+      "train": 0.6702,
+      "train_v2": 0.6835,
+      "sub_v2": 0.6343,
+      "members": 1.0,
+      "txn_v1": 0.8612,
+      "txn_v2": 0.876,
+      "logs_v2": 1.0,
+      "logs_v1_sample": 0.0276
+    },
+    "logs_v1_sample": {
+      "train": 0.4762,
+      "train_v2": 0.4611,
+      "sub_v2": 0.4041,
+      "members": 0.9825,
+      "txn_v1": 0.8538,
+      "txn_v2": 0.5796,
+      "logs_v2": 0.574,
+      "logs_v1_sample": 1.0
+    }
+  },
+  "set_sizes": {
+    "train": 992931,
+    "train_v2": 970960,
+    "sub_v2": 907471,
+    "members": 6769473,
+    "txn_v1": 2363626,
+    "txn_v2": 1197050,
+    "logs_v2": 1103894,
+    "logs_v1_sample": 53078
+  },
+  "population": {
+    "txn_v1_users_outside_any_label_file": 1255527,
+    "txn_v2_users_outside_any_label_file": 128679,
+    "logs_v2_users_outside_any_label_file": 230403,
+    "logs_v1_sample_users_outside_any_label_file_share": 0.463
+  },
+  "label_reconstruction_input_rows": 8530075,
+  "label_reconstruction": {
+    "cohorts": [
+      {
+        "expiry_month": 201609,
+        "candidates": 825089,
+        "churn_rate_raw": 0.058,
+        "censored": 0,
+        "censored_share": 0.0,
+        "churn_rate_mature_only": 0.058,
+        "no_future_txn": 25879
+      },
+      {
+        "expiry_month": 201610,
+        "candidates": 814166,
+        "churn_rate_raw": 0.0324,
+        "censored": 0,
+        "censored_share": 0.0,
+        "churn_rate_mature_only": 0.0324,
+        "no_future_txn": 11561
+      },
+      {
+        "expiry_month": 201611,
+        "candidates": 871553,
+        "churn_rate_raw": 0.0867,
+        "censored": 0,
+        "censored_share": 0.0,
+        "churn_rate_mature_only": 0.0867,
+        "no_future_txn": 59731
+      },
+      {
+        "expiry_month": 201612,
+        "candidates": 858982,
+        "churn_rate_raw": 0.0766,
+        "censored": 0,
+        "censored_share": 0.0,
+        "churn_rate_mature_only": 0.0766,
+        "no_future_txn": 36471
+      },
+      {
+        "expiry_month": 201701,
+        "candidates": 844756,
+        "churn_rate_raw": 0.0393,
+        "censored": 0,
+        "censored_share": 0.0,
+        "churn_rate_mature_only": 0.0393,
+        "no_future_txn": 19814
+      },
+      {
+        "expiry_month": 201702,
+        "candidates": 856144,
+        "churn_rate_raw": 0.0333,
+        "censored": 0,
+        "censored_share": 0.0,
+        "churn_rate_mature_only": 0.0333,
+        "no_future_txn": 16673
+      },
+      {
+        "expiry_month": 201703,
+        "candidates": 853904,
+        "churn_rate_raw": 0.0394,
+        "censored": 32419,
+        "censored_share": 0.038,
+        "churn_rate_mature_only": 0.0015,
+        "no_future_txn": 23665
+      }
+    ],
+    "comparison_with_official": {
+      "train": {
+        "official_rows": 992931,
+        "reconstructed_rows": 856144,
+        "intersection": 856085,
+        "official_not_reconstructed": 136846,
+        "reconstructed_not_official": 59,
+        "label_agreement_on_intersection": 0.98771,
+        "label_agreement_mature_subset": 0.98771,
+        "confusion_reconstructed_vs_official": {
+          "0": {
+            "0": 817233,
+            "1": 168
+          },
+          "1": {
+            "0": 10357,
+            "1": 28327
+          }
+        },
+        "official_churn_rate_on_missing": 0.1811
+      },
+      "train_v2": {
+        "official_rows": 970960,
+        "reconstructed_rows": 853904,
+        "intersection": 832239,
+        "official_not_reconstructed": 138721,
+        "reconstructed_not_official": 21665,
+        "label_agreement_on_intersection": 0.96999,
+        "label_agreement_mature_subset": 0.9783,
+        "confusion_reconstructed_vs_official": {
+          "0": {
+            "0": 781447,
+            "1": 7630
+          },
+          "1": {
+            "0": 17346,
+            "1": 25816
+          }
+        },
+        "official_churn_rate_on_missing": 0.3184
+      }
+    },
+    "data_end": 20170331
+  }
+}

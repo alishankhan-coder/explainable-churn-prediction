@@ -1,0 +1,27 @@
+{
+  "model": "decision_tree",
+  "study": "decision_tree__primary",
+  "best_trial": 11,
+  "cv_pr_auc_mean": 0.6033959473625542,
+  "fold_pr_auc": [
+    0.6179172908451487,
+    0.5966387535583338,
+    0.5956317976841802
+  ],
+  "best_iterations": [
+    null,
+    null,
+    null
+  ],
+  "params": {
+    "max_depth": 8,
+    "min_samples_leaf": 72,
+    "criterion": "entropy",
+    "ccp_alpha": 1.4240404409060736e-07
+  },
+  "n_complete": 15,
+  "n_failed": 0,
+  "budget": 15,
+  "tuning_seconds": 255.5,
+  "oof_file": "studies/decision_tree/trial_011_oof.npy"
+}

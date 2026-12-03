@@ -1,0 +1,117 @@
+[A_53_features] logistic_regression: CV 0.6092  Dec PR-AUC 0.6129  Feb PR-AUC 0.4081  (72.5 s)
+[A_53_features] decision_tree: CV 0.6033  Dec PR-AUC 0.5966  Feb PR-AUC 0.3943  (79.4 s)
+[A_53_features] xgboost: CV 0.6434  Dec PR-AUC 0.6163  Feb PR-AUC 0.4437  (171.9 s)
+<VENV>\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+<VENV>\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+<VENV>\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+[A_53_features] lightgbm: CV 0.6437  Dec PR-AUC 0.6158  Feb PR-AUC 0.4434  (75.0 s)
+[A_53_features] catboost: CV 0.6444  Dec PR-AUC 0.6180  Feb PR-AUC 0.4473  (605.4 s)
+[B_log1p_trend] logistic_regression: CV 0.6087  Dec PR-AUC 0.6120  Feb PR-AUC 0.4080  (54.7 s)
+[B_log1p_trend] decision_tree: CV 0.6034  Dec PR-AUC 0.5949  Feb PR-AUC 0.3910  (65.5 s)
+[B_log1p_trend] xgboost: CV 0.6415  Dec PR-AUC 0.6150  Feb PR-AUC 0.4426  (141.7 s)
+<VENV>\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+<VENV>\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+<VENV>\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+[B_log1p_trend] lightgbm: CV 0.6426  Dec PR-AUC 0.6144  Feb PR-AUC 0.4438  (71.8 s)
+[B_log1p_trend] catboost: CV 0.6424  Dec PR-AUC 0.6155  Feb PR-AUC 0.4479  (580.3 s)
+[C_original_only] logistic_regression: CV 0.6066  Dec PR-AUC 0.6141  (33.8 s)
+[C_original_only] decision_tree: CV 0.6028  Dec PR-AUC 0.6002  (40.1 s)
+[C_original_only] xgboost: CV 0.6389  Dec PR-AUC 0.6177  (119.8 s)
+<VENV>\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+<VENV>\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+<VENV>\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+[C_original_only] lightgbm: CV 0.6382  Dec PR-AUC 0.6169  (46.7 s)
+[C_original_only] catboost: CV 0.6385  Dec PR-AUC 0.6182  (417.3 s)
+[D]  {"feb_rows": 85663, "official_rows_total": 992931, "overlap": 85656, "overlap_share_of_feb": 0.99991828444019, "label_agreement_on_overlap": 0.9877183151209489, "reconstructed_churn_on_overlap": 0.03503549080041095, "official_churn_on_overlap": 0.046990286728308586, "official_1_reconstructed_0": 1038, "official_0_reconstructed_1": 14}
+[E_balanced] logistic_regression: CV 0.5912  Dec PR-AUC 0.6058  Feb PR-AUC 0.3806  (96.0 s)
+<VENV>\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+<VENV>\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+<VENV>\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+[E_balanced] lightgbm: CV 0.6344  Dec PR-AUC 0.6119  Feb PR-AUC 0.4432  (276.7 s)
+[E_smote] logistic_regression: CV 0.5891  Dec PR-AUC 0.6049  Feb PR-AUC 0.3823  (1292.8 s)
+<VENV>\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+<VENV>\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+<VENV>\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+[E_smote] lightgbm: CV 0.6093  Dec PR-AUC 0.5985  Feb PR-AUC 0.3827  (47412.0 s)
+<VENV>\Lib\site-packages\interpret\glassbox\_ebm\_ebm.py:871: UserWarning: Missing values detected. Our visualizations do not currently display missing values. To retain the glassbox nature of the model you need to either set the missing values to an extreme value like -1000 that will be visible on the graphs, or manually examine the missing value score in ebm.term_scores_[term_index][0]
+  warn(
+Traceback (most recent call last):
+  File "<VENV>\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 397, in main
+    cache[rtype][name] -= 1
+    ~~~~~~~~~~~~^^^^^^
+KeyError: '<TEMP>\\joblib_memmapping_folder_19224_bc02729b9d3e470eb1e4e9e626f3252e_b7409b6524dc4699b27bd2952beb0203\\19224-2248705076192-a6ad1258051745b1944e9f504f1a4394.pkl'
+Traceback (most recent call last):
+  File "<VENV>\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 397, in main
+    cache[rtype][name] -= 1
+    ~~~~~~~~~~~~^^^^^^
+KeyError: '<TEMP>\\joblib_memmapping_folder_19224_bc02729b9d3e470eb1e4e9e626f3252e_b7409b6524dc4699b27bd2952beb0203\\19224-2248705076192-85d986f90539453c978e2221e7cda877.pkl'
+<VENV>\Lib\site-packages\interpret\glassbox\_ebm\_ebm.py:871: UserWarning: Missing values detected. Our visualizations do not currently display missing values. To retain the glassbox nature of the model you need to either set the missing values to an extreme value like -1000 that will be visible on the graphs, or manually examine the missing value score in ebm.term_scores_[term_index][0]
+  warn(
+Traceback (most recent call last):
+  File "<VENV>\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 397, in main
+    cache[rtype][name] -= 1
+    ~~~~~~~~~~~~^^^^^^
+KeyError: '<TEMP>\\joblib_memmapping_folder_19224_bc02729b9d3e470eb1e4e9e626f3252e_a3d756850a3a4027b19060509a998666\\19224-2248705076192-8b463c1b7ffe4f6e99940ec83cdf71ef.pkl'
+Traceback (most recent call last):
+  File "<VENV>\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 397, in main
+    cache[rtype][name] -= 1
+    ~~~~~~~~~~~~^^^^^^
+KeyError: '<TEMP>\\joblib_memmapping_folder_19224_bc02729b9d3e470eb1e4e9e626f3252e_a3d756850a3a4027b19060509a998666\\19224-2248705076192-9d2c7e415ec9439cabe4447f87ccc8e5.pkl'
+<VENV>\Lib\site-packages\interpret\glassbox\_ebm\_ebm.py:871: UserWarning: Missing values detected. Our visualizations do not currently display missing values. To retain the glassbox nature of the model you need to either set the missing values to an extreme value like -1000 that will be visible on the graphs, or manually examine the missing value score in ebm.term_scores_[term_index][0]
+  warn(
+Traceback (most recent call last):
+  File "<VENV>\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 397, in main
+    cache[rtype][name] -= 1
+    ~~~~~~~~~~~~^^^^^^
+KeyError: '<TEMP>\\joblib_memmapping_folder_19224_bc02729b9d3e470eb1e4e9e626f3252e_14b48e949ab143af8866b19635e5bde1\\19224-2248705076192-3a46921e8b834ae8b14f6e425dd7e1ce.pkl'
+Traceback (most recent call last):
+  File "<VENV>\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 397, in main
+    cache[rtype][name] -= 1
+    ~~~~~~~~~~~~^^^^^^
+KeyError: '<TEMP>\\joblib_memmapping_folder_19224_bc02729b9d3e470eb1e4e9e626f3252e_14b48e949ab143af8866b19635e5bde1\\19224-2248705076192-7980cceb21ee49e4ac4d71510df461c2.pkl'
+<VENV>\Lib\site-packages\interpret\glassbox\_ebm\_ebm.py:871: UserWarning: Missing values detected. Our visualizations do not currently display missing values. To retain the glassbox nature of the model you need to either set the missing values to an extreme value like -1000 that will be visible on the graphs, or manually examine the missing value score in ebm.term_scores_[term_index][0]
+  warn(
+Traceback (most recent call last):
+  File "<VENV>\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 397, in main
+    cache[rtype][name] -= 1
+    ~~~~~~~~~~~~^^^^^^
+KeyError: '<TEMP>\\joblib_memmapping_folder_19224_bc02729b9d3e470eb1e4e9e626f3252e_b6b231fda700422a8524b6e1a9c260d4\\19224-2248705076192-52e5f3faba204a7c985bd2beb103e851.pkl'
+<VENV>\Lib\site-packages\interpret\glassbox\_ebm\_ebm.py:871: UserWarning: Missing values detected. Our visualizations do not currently display missing values. To retain the glassbox nature of the model you need to either set the missing values to an extreme value like -1000 that will be visible on the graphs, or manually examine the missing value score in ebm.term_scores_[term_index][0]
+  warn(
+[A_53_features] ebm: CV 0.6343  Dec PR-AUC 0.6128  Feb PR-AUC 0.4123  (10520.5 s)
+<VENV>\Lib\site-packages\interpret\glassbox\_ebm\_ebm.py:871: UserWarning: Missing values detected. Our visualizations do not currently display missing values. To retain the glassbox nature of the model you need to either set the missing values to an extreme value like -1000 that will be visible on the graphs, or manually examine the missing value score in ebm.term_scores_[term_index][0]
+  warn(
+<VENV>\Lib\site-packages\interpret\glassbox\_ebm\_ebm.py:871: UserWarning: Missing values detected. Our visualizations do not currently display missing values. To retain the glassbox nature of the model you need to either set the missing values to an extreme value like -1000 that will be visible on the graphs, or manually examine the missing value score in ebm.term_scores_[term_index][0]
+  warn(
+<VENV>\Lib\site-packages\interpret\glassbox\_ebm\_ebm.py:871: UserWarning: Missing values detected. Our visualizations do not currently display missing values. To retain the glassbox nature of the model you need to either set the missing values to an extreme value like -1000 that will be visible on the graphs, or manually examine the missing value score in ebm.term_scores_[term_index][0]
+  warn(
+<VENV>\Lib\site-packages\interpret\glassbox\_ebm\_ebm.py:871: UserWarning: Missing values detected. Our visualizations do not currently display missing values. To retain the glassbox nature of the model you need to either set the missing values to an extreme value like -1000 that will be visible on the graphs, or manually examine the missing value score in ebm.term_scores_[term_index][0]
+  warn(
+<VENV>\Lib\site-packages\interpret\glassbox\_ebm\_ebm.py:871: UserWarning: Missing values detected. Our visualizations do not currently display missing values. To retain the glassbox nature of the model you need to either set the missing values to an extreme value like -1000 that will be visible on the graphs, or manually examine the missing value score in ebm.term_scores_[term_index][0]
+  warn(
+[B_log1p_trend] ebm: CV 0.6346  Dec PR-AUC 0.6119  Feb PR-AUC 0.4129  (8122.8 s)
+<VENV>\Lib\site-packages\interpret\glassbox\_ebm\_ebm.py:871: UserWarning: Missing values detected. Our visualizations do not currently display missing values. To retain the glassbox nature of the model you need to either set the missing values to an extreme value like -1000 that will be visible on the graphs, or manually examine the missing value score in ebm.term_scores_[term_index][0]
+  warn(
+<VENV>\Lib\site-packages\interpret\glassbox\_ebm\_ebm.py:871: UserWarning: Missing values detected. Our visualizations do not currently display missing values. To retain the glassbox nature of the model you need to either set the missing values to an extreme value like -1000 that will be visible on the graphs, or manually examine the missing value score in ebm.term_scores_[term_index][0]
+  warn(
+<VENV>\Lib\site-packages\interpret\glassbox\_ebm\_ebm.py:871: UserWarning: Missing values detected. Our visualizations do not currently display missing values. To retain the glassbox nature of the model you need to either set the missing values to an extreme value like -1000 that will be visible on the graphs, or manually examine the missing value score in ebm.term_scores_[term_index][0]
+  warn(
+<VENV>\Lib\site-packages\interpret\glassbox\_ebm\_ebm.py:871: UserWarning: Missing values detected. Our visualizations do not currently display missing values. To retain the glassbox nature of the model you need to either set the missing values to an extreme value like -1000 that will be visible on the graphs, or manually examine the missing value score in ebm.term_scores_[term_index][0]
+  warn(
+[C_original_only] ebm: CV 0.6329  Dec PR-AUC 0.6151  (3073.0 s)
+EXIT=0 2026-11-17T19:06:47+05:00

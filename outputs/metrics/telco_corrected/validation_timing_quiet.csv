@@ -1,0 +1,7 @@
+model,strategy,fit_seconds_median,predict_ms_per_1000_median,repeats,threads
+logistic_regression,none,0.149,29.324,3,1
+decision_tree,none,0.131,26.329,3,1
+xgboost,none,1.784,41.488,3,1
+lightgbm,none,0.252,39.814,3,1
+catboost,none,40.979,49.942,3,1
+ebm,none,3.824,35.997,3,1

@@ -1,0 +1,191 @@
+cohort 201608: 77,678 rows, 26.8 s, txn max 20160731, log max 20160731
+cohort 201609: 82,383 rows, 29.2 s, txn max 20160831, log max 20160831
+cohort 201610: 81,223 rows, 29.9 s, txn max 20160930, log max 20160930
+cohort 201611: 87,027 rows, 31.8 s, txn max 20161031, log max 20161031
+cohort 201612: 85,784 rows, 33.3 s, txn max 20161130, log max 20161130
+cohort 201702: 85,663 rows, 36.0 s, txn max 20170131, log max 20170131
+ cohort         role  rows  users  churn  churn_rate_primary  churn_original_only  churn_rate_original_only
+ 201608 tuning_train 77678  77678   2827             0.03639                 2928                   0.03769
+ 201609 tuning_train 82383  82383   4840             0.05875                 5012                   0.06084
+ 201610 tuning_train 81223  81223   2611             0.03215                 2832                   0.03487
+ 201611   refit_only 87027  87027   7583             0.08713                 7872                   0.09045
+ 201612   validation 85784  85784   6523             0.07604                 6824                   0.07955
+ 201702         test 85663  85663   3001             0.03503                 <NA>                      <NA>
+                 feature  missing_pct  n_unique        median          p99          max  top_value_share  near_zero_variance
+           txn_count_365        0.000        33     11.000000 1.400000e+01 4.300000e+01         0.409782               False
+           txn_count_180        0.000        13      6.000000 8.000000e+00 1.300000e+01         0.617835               False
+            txn_count_90        0.000        10      3.000000 4.000000e+00 1.000000e+01         0.784492               False
+       renewal_count_365        0.000        34     11.000000 1.300000e+01 4.300000e+01         0.441023               False
+        cancel_count_365        0.000         8      0.000000 2.000000e+00 7.000000e+00         0.879452               False
+        cancel_count_180        0.000         6      0.000000 1.000000e+00 5.000000e+00         0.944219               False
+     days_since_last_txn        0.000        31     14.000000 3.000000e+01 3.000000e+01         0.135874               False
+days_since_first_txn_365        0.000       365    335.000000 3.640000e+02 3.640000e+02         0.049718               False
+          days_to_expiry        0.000        31     16.000000 3.100000e+01 3.100000e+01         0.067273               False
+      last_txn_is_cancel        0.000         2      0.000000 0.000000e+00 1.000000e+00         0.995636                True
+      last_is_auto_renew        0.000         2      1.000000 1.000000e+00 1.000000e+00         0.876722               False
+        auto_renew_share        0.000        85      1.000000 1.000000e+00 1.000000e+00         0.840521               False
+          last_plan_days        0.000        12     30.000000 3.000000e+01 4.100000e+02         0.977791                True
+          mean_plan_days        0.000       517     30.000000 3.522222e+01 4.100000e+02         0.916998                True
+         last_list_price        0.000        18    149.000000 1.800000e+02 3.000000e+02         0.434931               False
+        last_amount_paid        0.000        18    149.000000 1.800000e+02 3.000000e+02         0.431417               False
+         mean_list_price        0.000      2405    131.000000 1.800000e+02 6.456667e+02         0.371593               False
+        mean_amount_paid        0.000      2522    133.076923 1.800000e+02 6.293333e+02         0.371703               False
+         std_amount_paid        0.000      4813      0.000000 7.857198e+01 4.650000e+02         0.811783                True
+       total_amount_paid        0.000      1249   1188.000000 1.926000e+03 2.582000e+03         0.249089               False
+           last_discount        0.000         5      0.000000 0.000000e+00 1.800000e+02         0.996468                True
+           mean_discount        0.000       166      0.000000 2.292308e+01 1.490000e+02         0.931907                True
+          share_free_txn        0.000        75      0.000000 1.000000e+00 1.000000e+00         0.932899                True
+ subscription_days_total        0.000       298    330.000000 3.900000e+02 7.400000e+02         0.406683               False
+       paid_per_plan_day        0.000      3308      4.470000 6.622222e+00 4.257143e+01         0.371703               False
+       n_payment_methods        0.000         5      1.000000 2.000000e+00 5.000000e+00         0.928792               False
+        n_distinct_plans        0.000         7      1.000000 3.000000e+00 6.000000e+00         0.791125               False
+            prior_lapses        0.000         5      0.000000 2.000000e+00 4.000000e+00         0.873447               False
+        mean_renewal_gap        5.614      3528      0.000000 6.800000e+01 3.640000e+02         0.572280               False
+     last_payment_method        0.000        24     41.000000 4.100000e+01 4.100000e+01         0.626229               False
+          active_days_30        0.000        31     11.000000 3.000000e+01 3.000000e+01         0.240779               False
+           total_secs_30        0.000    378828  41448.845000 7.601729e+05 2.544537e+06         0.240779               False
+              num_unq_30        0.000      4410    170.000000 2.481000e+03 1.196100e+04         0.240779                True
+            num_songs_30        0.000      5822    227.000000 3.495000e+03 2.222200e+04         0.240779                True
+          active_days_90        0.000        91     32.000000 9.000000e+01 9.000000e+01         0.203737               False
+           total_secs_90        0.000    392976 126830.535000 2.145504e+06 7.254021e+06         0.203737               False
+              num_unq_90        0.000     10072    515.000000 6.987000e+03 2.847900e+04         0.203737                True
+            num_songs_90        0.000     13136    690.000000 9.814430e+03 4.506800e+04         0.203737                True
+         active_days_180        0.000       181     59.000000 1.780000e+02 1.800000e+02         0.182044               False
+          total_secs_180        0.000    398963 244264.697000 4.011369e+06 1.364383e+07         0.182044               False
+             num_unq_180        0.000     16517    989.000000 1.322343e+04 5.401100e+04         0.182044                True
+           num_songs_180        0.000     21081   1325.000000 1.843529e+04 8.711000e+04         0.182044                True
+     completion_ratio_90       20.374    241917      0.714365 9.833325e-01 1.000000e+00         0.014191               False
+           skip_ratio_90       20.374    223734      0.166667 7.665337e-01 1.000000e+00         0.010401               False
+  secs_per_active_day_30       24.078    378911   4713.216250 3.130384e+04 8.640000e+04         0.000026               False
+         listening_trend        0.000    379294      0.835264 9.592470e+04 1.970212e+06         0.240779               False
+  days_since_last_listen       18.204       180      0.000000 1.380000e+02 1.790000e+02         0.524920               False
+       active_months_180        0.000         7      6.000000 6.000000e+00 6.000000e+00         0.546799               False
+            has_logs_180        0.000         2      1.000000 1.000000e+00 1.000000e+00         0.817956               False
+                    city       12.942        21      1.000000 2.200000e+01 2.200000e+01         0.566318               False
+          registered_via       12.942         5      7.000000 9.000000e+00 1.300000e+01         0.599128               False
+registration_tenure_days       12.942      4653    847.000000 4.301000e+03 4.694000e+03         0.001239               False
+       has_member_record        0.000         2      1.000000 1.000000e+00 1.000000e+00         0.870579               False
+            feature  cohort         role  n_levels  missing_pct  top_level  top_level_share  levels_unseen_in_tuning_train
+last_payment_method  201608 tuning_train        23        0.000         41           0.6366                              0
+last_payment_method  201609 tuning_train        24        0.000         41           0.6217                              0
+last_payment_method  201610 tuning_train        23        0.000         41           0.6359                              0
+last_payment_method  201611   refit_only        23        0.000         41           0.6007                              0
+last_payment_method  201612   validation        24        0.000         41           0.6226                              0
+last_payment_method  201702         test        24        0.000         41           0.6415                              0
+               city  201608 tuning_train        21       12.915          1           0.5507                              0
+               city  201609 tuning_train        21       12.961          1           0.5576                              0
+               city  201610 tuning_train        21       12.842          1           0.5595                              0
+               city  201611   refit_only        21       12.851          1           0.5736                              0
+               city  201612   validation        21       13.018          1           0.5739                              0
+               city  201702         test        21       13.059          1           0.5804                              0
+     registered_via  201608 tuning_train         4       12.915          7           0.6065                              0
+     registered_via  201609 tuning_train         5       12.961          7           0.5940                              0
+     registered_via  201610 tuning_train         5       12.842          7           0.6073                              0
+     registered_via  201611   refit_only         5       12.851          7           0.5762                              0
+     registered_via  201612   validation         5       13.018          7           0.5965                              0
+     registered_via  201702         test         5       13.059          7           0.6155                              0
+{
+  "preparation": {
+    "rows_in": 2294210,
+    "invalid_transaction_date": 0,
+    "invalid_expire_date_kept_flagged": 167,
+    "invalid_other_fields": 0,
+    "rows_dropped_invalid": 0,
+    "exact_duplicates_dropped": 0,
+    "rows_out": 2294210,
+    "rows_out_by_source": {
+      "v1": 2151012,
+      "v2": 143198
+    }
+  },
+  "checks": {
+    "L1_L3_201608_identical_without_v2_and_post_cutoff_rows": true,
+    "L1_201608_txn_max_date_le_cutoff": true,
+    "L3_201608_txn_sources_used": [
+      "v1"
+    ],
+    "L2_201608_log_max_date_le_cutoff": true,
+    "L1_L3_201609_identical_without_v2_and_post_cutoff_rows": true,
+    "L1_201609_txn_max_date_le_cutoff": true,
+    "L3_201609_txn_sources_used": [
+      "v1"
+    ],
+    "L2_201609_log_max_date_le_cutoff": true,
+    "L1_L3_201610_identical_without_v2_and_post_cutoff_rows": true,
+    "L1_201610_txn_max_date_le_cutoff": true,
+    "L3_201610_txn_sources_used": [
+      "v1"
+    ],
+    "L2_201610_log_max_date_le_cutoff": true,
+    "L1_L3_201611_identical_without_v2_and_post_cutoff_rows": true,
+    "L1_201611_txn_max_date_le_cutoff": true,
+    "L3_201611_txn_sources_used": [
+      "v1"
+    ],
+    "L2_201611_log_max_date_le_cutoff": true,
+    "L1_L3_201612_identical_without_v2_and_post_cutoff_rows": true,
+    "L1_201612_txn_max_date_le_cutoff": true,
+    "L3_201612_txn_sources_used": [
+      "v1"
+    ],
+    "L2_201612_log_max_date_le_cutoff": true,
+    "L1_L3_201702_identical_without_v2_and_post_cutoff_rows": true,
+    "L1_201702_txn_max_date_le_cutoff": true,
+    "L3_201702_txn_sources_used": [
+      "v1"
+    ],
+    "L2_201702_log_max_date_le_cutoff": true,
+    "L6_feature_rows_without_label": 0,
+    "L6_label_rows_without_features": 0,
+    "L6_last_expire_matches_label_module": true,
+    "table_feature_columns_match_dictionary": true,
+    "table_no_target_or_provenance_columns": true,
+    "table_ids_excluded_from_model_inputs": true,
+    "table_duplicate_user_cohort_rows": 0,
+    "table_cutoffs_match_cohorts": true,
+    "table_missing_and_range_rules_respected": true,
+    "table_keys_match_eligible_labels": true,
+    "L8_201608_rebuild_from_shuffled_inputs_identical": true,
+    "L8_201702_rebuild_from_shuffled_inputs_identical": true,
+    "L10_builders_receive_labels": false,
+    "L10_fitted_preprocessing_in_table": false,
+    "original_only_keys_equal_primary_keys_on_common_cohorts": true
+  },
+  "n_features": 53,
+  "n_by_type": {
+    "numeric": 46,
+    "binary": 4,
+    "categorical": 3
+  },
+  "rows": {
+    "features": 499758,
+    "primary": 499758,
+    "original_only": 414095
+  },
+  "user_overlap_between_roles": {
+    "refit_only&test": 73451,
+    "refit_only&tuning_train": 77985,
+    "refit_only&validation": 77134,
+    "test&tuning_train": 72667,
+    "test&validation": 76183,
+    "tuning_train&validation": 76335
+  },
+  "users_in_more_than_one_cohort": 91108,
+  "distinct_users": 114882,
+  "near_zero_variance": [
+    "last_txn_is_cancel",
+    "last_plan_days",
+    "mean_plan_days",
+    "std_amount_paid",
+    "last_discount",
+    "mean_discount",
+    "share_free_txn",
+    "num_unq_30",
+    "num_songs_30",
+    "num_unq_90",
+    "num_songs_90",
+    "num_unq_180",
+    "num_songs_180"
+  ],
+  "seconds_total": 402.7
+}

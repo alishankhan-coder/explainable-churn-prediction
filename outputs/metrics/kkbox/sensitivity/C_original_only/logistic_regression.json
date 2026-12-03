@@ -1,0 +1,37 @@
+{
+  "variant": "C_original_only",
+  "model": "logistic_regression",
+  "cv_pr_auc_mean": 0.6065595206189732,
+  "fold_pr_auc": [
+    0.6012657805807681,
+    0.6100883384339265,
+    0.6083244428422253
+  ],
+  "n_iter": null,
+  "calibration": "none",
+  "threshold": 0.2977935050803836,
+  "dec": {
+    "roc_auc": 0.7915734496060154,
+    "pr_auc": 0.614085365463297,
+    "f1": 0.6026005338844399,
+    "threshold": 0.2977935050803836,
+    "recall_top10": 0.6147420867526378,
+    "precision_top10": 0.48898473015502975,
+    "brier": 0.0436434555566741,
+    "ece": 0.02102186071786584,
+    "mean_pred": 0.059222014919175996,
+    "prevalence": 0.07954863377786067,
+    "precision": 0.7306326999373565,
+    "recall": 0.5127491207502931,
+    "tp": 3499,
+    "fp": 1290,
+    "tn": 77670,
+    "fn": 3325,
+    "n": 85784,
+    "positives": 6824,
+    "calibration_in_the_large": -0.020326618858684677,
+    "calibration_slope": 0.6544967350903114,
+    "calibration_intercept": -0.21035550588369992
+  },
+  "seconds": 33.8
+}

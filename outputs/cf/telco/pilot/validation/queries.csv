@@ -1,0 +1,109 @@
+model,config,method,seed,row,gen_status,seconds,n_returned,error,n_identical_removed,n_duplicate_removed,n_valid,n_feasible,n_valid_feasible,n_realistic,diversity_gower,n_distinct_change_sets,features_to_vary,outcome
+catboost,C1,genetic,0,195,returned,13.24,5,,0,0,5,5,5,4,0.10788277007157218,4,Contract|DeviceProtection|OnlineSecurity|StreamingTV|TechSupport,success
+catboost,C1,genetic,1,195,returned,11.98,5,,0,0,5,5,5,4,0.10788277007157218,4,Contract|DeviceProtection|OnlineSecurity|StreamingTV|TechSupport,success
+catboost,C1,genetic,2,195,returned,11.73,5,,0,0,5,5,5,4,0.10788277007157218,4,Contract|DeviceProtection|OnlineSecurity|StreamingTV|TechSupport,success
+catboost,C1,random,0,195,returned,10.33,5,,0,0,5,5,5,2,0.13422487345959125,5,Contract|DeviceProtection|OnlineSecurity|StreamingTV|TechSupport,success
+catboost,C2,genetic,0,195,returned,12.22,5,,0,0,5,5,5,2,0.09632367040880752,5,DeviceProtection|OnlineSecurity|StreamingTV|TechSupport,success
+catboost,C2,genetic,1,195,returned,14.36,5,,0,0,5,5,5,2,0.09632367040880752,5,DeviceProtection|OnlineSecurity|StreamingTV|TechSupport,success
+catboost,C2,genetic,2,195,returned,6.12,5,,0,0,5,5,5,2,0.09632367040880752,5,DeviceProtection|OnlineSecurity|StreamingTV|TechSupport,success
+catboost,C2,random,0,195,returned,4.49,5,,0,0,5,5,5,2,0.09632367040880752,5,DeviceProtection|OnlineSecurity|StreamingTV|TechSupport,success
+catboost,S1,genetic,0,195,returned,5.19,5,,0,0,5,5,5,4,0.11883455147233572,4,Contract|DeviceProtection|OnlineSecurity|StreamingTV|TechSupport,success
+catboost,S1,genetic,1,195,returned,6.24,5,,0,0,5,5,5,4,0.11883455147233572,4,Contract|DeviceProtection|OnlineSecurity|StreamingTV|TechSupport,success
+catboost,S1,genetic,2,195,returned,4.68,5,,0,0,5,5,5,4,0.11883455147233572,4,Contract|DeviceProtection|OnlineSecurity|StreamingTV|TechSupport,success
+catboost,S1,random,0,195,returned,2.58,5,,0,0,5,5,5,1,0.1452234386949565,5,Contract|DeviceProtection|OnlineSecurity|StreamingTV|TechSupport,success
+ebm,C1,genetic,0,195,returned,4.96,5,,0,0,5,5,5,5,0.10158778100667958,4,Contract|DeviceProtection|OnlineSecurity|StreamingTV|TechSupport,success
+ebm,C1,genetic,1,195,returned,5.32,5,,0,0,5,5,5,5,0.10158778100667958,4,Contract|DeviceProtection|OnlineSecurity|StreamingTV|TechSupport,success
+ebm,C1,genetic,2,195,returned,5.13,5,,0,0,5,5,5,5,0.10158778100667958,4,Contract|DeviceProtection|OnlineSecurity|StreamingTV|TechSupport,success
+ebm,C1,random,0,195,returned,2.02,5,,0,0,5,5,5,2,0.128948558607687,4,Contract|DeviceProtection|OnlineSecurity|StreamingTV|TechSupport,success
+ebm,C2,genetic,0,195,returned,4.71,5,,0,0,5,5,5,3,0.09632670257496519,5,DeviceProtection|OnlineSecurity|StreamingTV|TechSupport,success
+ebm,C2,genetic,1,195,returned,6.24,5,,0,0,5,5,5,3,0.09632670257496519,5,DeviceProtection|OnlineSecurity|StreamingTV|TechSupport,success
+ebm,C2,genetic,2,195,returned,7.57,5,,0,0,5,5,5,3,0.09632670257496519,5,DeviceProtection|OnlineSecurity|StreamingTV|TechSupport,success
+ebm,C2,random,0,195,returned,2.2,5,,0,0,5,5,5,2,0.09632670257496519,5,DeviceProtection|OnlineSecurity|StreamingTV|TechSupport,success
+ebm,S1,genetic,0,195,returned,7.53,5,,0,0,5,5,5,5,0.10822579813425533,4,Contract|DeviceProtection|OnlineSecurity|StreamingTV|TechSupport,success
+ebm,S1,genetic,1,195,returned,5.75,5,,0,0,5,5,5,5,0.10822579813425533,4,Contract|DeviceProtection|OnlineSecurity|StreamingTV|TechSupport,success
+ebm,S1,genetic,2,195,returned,5.69,5,,0,0,5,5,5,5,0.10822579813425533,4,Contract|DeviceProtection|OnlineSecurity|StreamingTV|TechSupport,success
+ebm,S1,random,0,195,returned,4.54,5,,0,0,5,5,5,2,0.10556435717427148,4,Contract|DeviceProtection|OnlineSecurity|StreamingTV|TechSupport,success
+logistic_regression,C1,genetic,0,195,returned,6.3,5,,0,0,5,5,5,4,0.10788277007157218,4,Contract|DeviceProtection|OnlineSecurity|StreamingTV|TechSupport,success
+logistic_regression,C1,genetic,1,195,returned,4.34,5,,0,0,5,5,5,4,0.10788277007157218,4,Contract|DeviceProtection|OnlineSecurity|StreamingTV|TechSupport,success
+logistic_regression,C1,genetic,2,195,returned,3.85,5,,0,0,5,5,5,4,0.10788277007157218,4,Contract|DeviceProtection|OnlineSecurity|StreamingTV|TechSupport,success
+logistic_regression,C1,random,0,195,returned,1.99,5,,0,0,5,5,5,2,0.13422487345959125,5,Contract|DeviceProtection|OnlineSecurity|StreamingTV|TechSupport,success
+logistic_regression,C2,genetic,0,195,returned,4.68,5,,0,0,5,5,5,2,0.09632367040880752,5,DeviceProtection|OnlineSecurity|StreamingTV|TechSupport,success
+logistic_regression,C2,genetic,1,195,returned,5.1,5,,0,0,5,5,5,2,0.09632367040880752,5,DeviceProtection|OnlineSecurity|StreamingTV|TechSupport,success
+logistic_regression,C2,genetic,2,195,returned,5.33,5,,0,0,5,5,5,2,0.09632367040880752,5,DeviceProtection|OnlineSecurity|StreamingTV|TechSupport,success
+logistic_regression,C2,random,0,195,returned,1.85,5,,0,0,5,5,5,2,0.09632367040880752,5,DeviceProtection|OnlineSecurity|StreamingTV|TechSupport,success
+logistic_regression,S1,genetic,0,195,returned,4.26,5,,0,0,5,5,5,4,0.10296847763103487,4,Contract|DeviceProtection|OnlineSecurity|StreamingTV|TechSupport,success
+logistic_regression,S1,genetic,1,195,returned,4.26,5,,0,0,5,5,5,4,0.11883455147233572,4,Contract|DeviceProtection|OnlineSecurity|StreamingTV|TechSupport,success
+logistic_regression,S1,genetic,2,195,returned,3.87,5,,0,0,5,5,5,4,0.11883455147233572,4,Contract|DeviceProtection|OnlineSecurity|StreamingTV|TechSupport,success
+logistic_regression,S1,random,0,195,returned,1.79,5,,0,0,5,5,5,1,0.14530677797730362,4,Contract|DeviceProtection|OnlineSecurity|StreamingTV|TechSupport,success
+catboost,C1,genetic,0,1073,returned,4.5,5,,0,0,5,5,5,2,0.08579943408235628,3,Contract|OnlineBackup|OnlineSecurity|TechSupport,success
+catboost,C1,genetic,1,1073,returned,4.56,5,,0,0,5,5,5,2,0.08579943408235628,3,Contract|OnlineBackup|OnlineSecurity|TechSupport,success
+catboost,C1,genetic,2,1073,returned,4.24,5,,0,0,5,5,5,2,0.08579943408235628,3,Contract|OnlineBackup|OnlineSecurity|TechSupport,success
+catboost,C1,random,0,1073,returned,1.7,5,,0,0,5,5,5,1,0.10633208267225605,4,Contract|OnlineBackup|OnlineSecurity|TechSupport,success
+catboost,C2,genetic,0,1073,timeout,300.13,0,exceeded 300 s,0,0,0,0,0,0,,0,,timeout
+catboost,C2,genetic,1,1073,timeout,300.96,0,exceeded 300 s,0,0,0,0,0,0,,0,,timeout
+catboost,C2,genetic,2,1073,timeout,300.61,0,exceeded 300 s,0,0,0,0,0,0,,0,,timeout
+catboost,C2,random,0,1073,none_returned,2.57,0,UserConfigValidationException: No counterfactuals found for any of the query points! Kindly check your configuration.,0,0,0,0,0,0,,0,OnlineBackup|OnlineSecurity|TechSupport,failed
+catboost,S1,genetic,0,1073,returned,10.15,5,,0,0,5,5,5,2,0.08965650181350751,3,Contract|OnlineBackup|OnlineSecurity|TechSupport,success
+catboost,S1,genetic,1,1073,returned,7.64,5,,0,0,5,5,5,2,0.08965650181350751,3,Contract|OnlineBackup|OnlineSecurity|TechSupport,success
+catboost,S1,genetic,2,1073,returned,7.23,5,,0,0,5,5,5,2,0.08965650181350751,3,Contract|OnlineBackup|OnlineSecurity|TechSupport,success
+catboost,S1,random,0,1073,returned,2.74,5,,0,0,5,5,5,1,0.10892689361921606,4,Contract|OnlineBackup|OnlineSecurity|TechSupport,success
+ebm,C1,genetic,0,1073,returned,7.54,5,,0,0,5,5,5,2,0.09580464012289513,4,Contract|OnlineBackup|OnlineSecurity|TechSupport,success
+ebm,C1,genetic,1,1073,returned,8.13,5,,0,0,5,5,5,2,0.09580464012289512,4,Contract|OnlineBackup|OnlineSecurity|TechSupport,success
+ebm,C1,genetic,2,1073,returned,6.5,5,,0,0,5,5,5,2,0.09580464012289513,4,Contract|OnlineBackup|OnlineSecurity|TechSupport,success
+ebm,C1,random,0,1073,returned,3.84,5,,0,0,5,5,5,2,0.09580464012289512,4,Contract|OnlineBackup|OnlineSecurity|TechSupport,success
+ebm,C2,genetic,0,1073,timeout,300.67,0,exceeded 300 s,0,0,0,0,0,0,,0,,timeout
+ebm,C2,genetic,1,1073,timeout,300.88,0,exceeded 300 s,0,0,0,0,0,0,,0,,timeout
+ebm,C2,genetic,2,1073,timeout,300.07,0,exceeded 300 s,0,0,0,0,0,0,,0,,timeout
+ebm,C2,random,0,1073,none_returned,5.18,0,UserConfigValidationException: No counterfactuals found for any of the query points! Kindly check your configuration.,0,0,0,0,0,0,,0,OnlineBackup|OnlineSecurity|TechSupport,failed
+ebm,S1,genetic,0,1073,returned,9.0,5,,0,0,5,5,5,2,0.09840057782974239,4,Contract|OnlineBackup|OnlineSecurity|TechSupport,success
+ebm,S1,genetic,1,1073,returned,9.27,5,,0,0,5,5,5,2,0.09840057782974239,4,Contract|OnlineBackup|OnlineSecurity|TechSupport,success
+ebm,S1,genetic,2,1073,returned,10.69,5,,0,0,5,5,5,3,0.10892689361921608,4,Contract|OnlineBackup|OnlineSecurity|TechSupport,success
+ebm,S1,random,0,1073,returned,5.91,5,,0,0,5,5,5,3,0.10892303165386674,4,Contract|OnlineBackup|OnlineSecurity|TechSupport,success
+logistic_regression,C1,genetic,0,1073,returned,10.11,5,,0,0,5,5,5,5,0.12737618807794934,4,Contract|OnlineBackup|OnlineSecurity|TechSupport,success
+logistic_regression,C1,genetic,1,1073,returned,6.27,5,,0,0,5,5,5,5,0.12737618807794934,4,Contract|OnlineBackup|OnlineSecurity|TechSupport,success
+logistic_regression,C1,genetic,2,1073,returned,4.81,5,,0,0,5,5,5,5,0.12737618807794931,4,Contract|OnlineBackup|OnlineSecurity|TechSupport,success
+logistic_regression,C1,random,0,1073,returned,3.97,5,,0,0,5,5,5,3,0.10684015920838782,4,Contract|OnlineBackup|OnlineSecurity|TechSupport,success
+logistic_regression,C2,genetic,0,1073,timeout,300.9,0,exceeded 300 s,0,0,0,0,0,0,,0,,timeout
+logistic_regression,C2,genetic,1,1073,timeout,301.0,0,exceeded 300 s,0,0,0,0,0,0,,0,,timeout
+logistic_regression,C2,genetic,2,1073,timeout,300.28,0,exceeded 300 s,0,0,0,0,0,0,,0,,timeout
+logistic_regression,C2,random,0,1073,none_returned,3.58,0,UserConfigValidationException: No counterfactuals found for any of the query points! Kindly check your configuration.,0,0,0,0,0,0,,0,OnlineBackup|OnlineSecurity|TechSupport,failed
+logistic_regression,S1,genetic,0,1073,returned,6.3,5,,0,0,5,5,5,5,0.11585950643489422,3,Contract|OnlineBackup|OnlineSecurity|TechSupport,success
+logistic_regression,S1,genetic,1,1073,returned,7.16,5,,0,0,5,5,5,5,0.11585950643489425,3,Contract|OnlineBackup|OnlineSecurity|TechSupport,success
+logistic_regression,S1,genetic,2,1073,returned,6.92,5,,0,0,5,5,5,5,0.11585950643489425,3,Contract|OnlineBackup|OnlineSecurity|TechSupport,success
+logistic_regression,S1,random,0,1073,returned,2.66,5,,0,0,5,5,5,5,0.11585950643489422,3,Contract|OnlineBackup|OnlineSecurity|TechSupport,success
+catboost,C1,genetic,0,1109,returned,85.19,2,,0,0,2,2,2,2,0.05263157894736842,1,Contract|DeviceProtection|OnlineBackup|OnlineSecurity|PaymentMethod|StreamingTV|TechSupport,partial
+catboost,C1,genetic,1,1109,returned,114.58,2,,0,0,2,2,2,2,0.05263157894736842,1,Contract|DeviceProtection|OnlineBackup|OnlineSecurity|PaymentMethod|StreamingTV|TechSupport,partial
+catboost,C1,genetic,2,1109,returned,97.44,2,,0,0,2,2,2,2,0.05263157894736842,1,Contract|DeviceProtection|OnlineBackup|OnlineSecurity|PaymentMethod|StreamingTV|TechSupport,partial
+catboost,C1,random,0,1109,returned,10.81,1,,0,0,1,1,1,1,,1,Contract|DeviceProtection|OnlineBackup|OnlineSecurity|PaymentMethod|StreamingTV|TechSupport,partial
+catboost,C2,genetic,0,1109,timeout,300.29,0,exceeded 300 s,0,0,0,0,0,0,,0,,timeout
+catboost,C2,genetic,1,1109,timeout,300.37,0,exceeded 300 s,0,0,0,0,0,0,,0,,timeout
+catboost,C2,genetic,2,1109,timeout,300.22,0,exceeded 300 s,0,0,0,0,0,0,,0,,timeout
+catboost,C2,random,0,1109,none_returned,9.85,0,UserConfigValidationException: No counterfactuals found for any of the query points! Kindly check your configuration.,0,0,0,0,0,0,,0,DeviceProtection|OnlineBackup|OnlineSecurity|PaymentMethod|StreamingTV|TechSupport,failed
+catboost,S1,genetic,0,1109,returned,83.9,2,,0,0,2,2,2,2,0.05263157894736842,1,Contract|DeviceProtection|OnlineBackup|OnlineSecurity|PaymentMethod|StreamingTV|TechSupport,partial
+catboost,S1,genetic,1,1109,returned,116.18,2,,0,0,2,2,2,2,0.05263157894736842,1,Contract|DeviceProtection|OnlineBackup|OnlineSecurity|PaymentMethod|StreamingTV|TechSupport,partial
+catboost,S1,genetic,2,1109,returned,101.45,2,,0,0,2,2,2,2,0.05263157894736842,1,Contract|DeviceProtection|OnlineBackup|OnlineSecurity|PaymentMethod|StreamingTV|TechSupport,partial
+catboost,S1,random,0,1109,returned,5.54,1,,0,0,1,1,1,1,,1,Contract|DeviceProtection|OnlineBackup|OnlineSecurity|PaymentMethod|StreamingTV|TechSupport,partial
+ebm,C1,genetic,0,1109,timeout,300.89,0,exceeded 300 s,0,0,0,0,0,0,,0,,timeout
+ebm,C1,genetic,1,1109,timeout,300.62,0,exceeded 300 s,0,0,0,0,0,0,,0,,timeout
+ebm,C1,genetic,2,1109,timeout,300.46,0,exceeded 300 s,0,0,0,0,0,0,,0,,timeout
+ebm,C1,random,0,1109,none_returned,7.48,0,UserConfigValidationException: No counterfactuals found for any of the query points! Kindly check your configuration.,0,0,0,0,0,0,,0,Contract|DeviceProtection|OnlineBackup|OnlineSecurity|PaymentMethod|StreamingTV|TechSupport,failed
+ebm,C2,genetic,0,1109,timeout,300.08,0,exceeded 300 s,0,0,0,0,0,0,,0,,timeout
+ebm,C2,genetic,1,1109,timeout,300.52,0,exceeded 300 s,0,0,0,0,0,0,,0,,timeout
+ebm,C2,genetic,2,1109,timeout,300.05,0,exceeded 300 s,0,0,0,0,0,0,,0,,timeout
+ebm,C2,random,0,1109,none_returned,5.82,0,UserConfigValidationException: No counterfactuals found for any of the query points! Kindly check your configuration.,0,0,0,0,0,0,,0,DeviceProtection|OnlineBackup|OnlineSecurity|PaymentMethod|StreamingTV|TechSupport,failed
+ebm,S1,genetic,0,1109,timeout,300.93,0,exceeded 300 s,0,0,0,0,0,0,,0,,timeout
+ebm,S1,genetic,1,1109,timeout,300.78,0,exceeded 300 s,0,0,0,0,0,0,,0,,timeout
+ebm,S1,genetic,2,1109,timeout,300.76,0,exceeded 300 s,0,0,0,0,0,0,,0,,timeout
+ebm,S1,random,0,1109,none_returned,8.9,0,UserConfigValidationException: No counterfactuals found for any of the query points! Kindly check your configuration.,0,0,0,0,0,0,,0,Contract|DeviceProtection|OnlineBackup|OnlineSecurity|PaymentMethod|StreamingTV|TechSupport,failed
+logistic_regression,C1,genetic,0,1109,returned,99.8,4,,0,0,4,4,4,2,0.07193396012704618,2,Contract|DeviceProtection|OnlineBackup|OnlineSecurity|PaymentMethod|StreamingTV|TechSupport,partial
+logistic_regression,C1,genetic,1,1109,returned,68.01,4,,0,0,4,4,4,2,0.07193396012704616,2,Contract|DeviceProtection|OnlineBackup|OnlineSecurity|PaymentMethod|StreamingTV|TechSupport,partial
+logistic_regression,C1,genetic,2,1109,returned,58.64,4,,0,0,4,4,4,2,0.07193396012704618,2,Contract|DeviceProtection|OnlineBackup|OnlineSecurity|PaymentMethod|StreamingTV|TechSupport,partial
+logistic_regression,C1,random,0,1109,returned,9.35,2,,0,0,2,2,2,1,0.05526936124320084,2,Contract|DeviceProtection|OnlineBackup|OnlineSecurity|PaymentMethod|StreamingTV|TechSupport,partial
+logistic_regression,C2,genetic,0,1109,timeout,300.43,0,exceeded 300 s,0,0,0,0,0,0,,0,,timeout
+logistic_regression,C2,genetic,1,1109,timeout,300.43,0,exceeded 300 s,0,0,0,0,0,0,,0,,timeout
+logistic_regression,C2,genetic,2,1109,timeout,300.23,0,exceeded 300 s,0,0,0,0,0,0,,0,,timeout
+logistic_regression,C2,random,0,1109,none_returned,8.79,0,UserConfigValidationException: No counterfactuals found for any of the query points! Kindly check your configuration.,0,0,0,0,0,0,,0,DeviceProtection|OnlineBackup|OnlineSecurity|PaymentMethod|StreamingTV|TechSupport,failed
+logistic_regression,S1,genetic,0,1109,returned,72.32,4,,0,0,4,4,4,2,0.07217111593351196,2,Contract|DeviceProtection|OnlineBackup|OnlineSecurity|PaymentMethod|StreamingTV|TechSupport,partial
+logistic_regression,S1,genetic,1,1109,returned,57.0,4,,0,0,4,4,4,2,0.07217111593351196,2,Contract|DeviceProtection|OnlineBackup|OnlineSecurity|PaymentMethod|StreamingTV|TechSupport,partial
+logistic_regression,S1,genetic,2,1109,returned,59.78,4,,0,0,4,4,4,2,0.07217111593351196,2,Contract|DeviceProtection|OnlineBackup|OnlineSecurity|PaymentMethod|StreamingTV|TechSupport,partial
+logistic_regression,S1,random,0,1109,returned,4.02,2,,0,0,2,2,2,1,0.05562509495289951,2,Contract|DeviceProtection|OnlineBackup|OnlineSecurity|PaymentMethod|StreamingTV|TechSupport,partial

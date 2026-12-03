@@ -1,0 +1,146 @@
+              model strategy calibration  roc_auc   pr_auc  pr_auc_lo  pr_auc_hi       f1  recall_top10    brier      ece  mean_pred  prevalence    ev_ev_top  ev_ev_random_expected  indistinguishable_from_best
+logistic_regression     none        none 0.847697 0.666281   0.609451   0.723121 0.640835      0.284281 0.133623 0.023525   0.259267    0.265306 10076.868870            1739.013963                         True
+      decision_tree     none        none 0.830441 0.636412   0.581344   0.693408 0.624448      0.280936 0.140832 0.031696   0.265800    0.265306 10653.065992            1884.065510                         True
+            xgboost     none        none 0.852118 0.672074   0.614961   0.728627 0.644979      0.280936 0.132367 0.032056   0.258728    0.265306 10008.193015            1734.366165                         True
+           lightgbm     none        none 0.850046 0.665794   0.611165   0.725178 0.630435      0.284281 0.133696 0.039195   0.259593    0.265306  9293.443191            1694.130656                         True
+           catboost     none     sigmoid 0.850652 0.674618   0.618071   0.730403 0.641509      0.287625 0.132182 0.032592   0.260573    0.265306 10166.486154            1783.721186                         True
+                ebm     none        none 0.849866 0.670949   0.611893   0.728270 0.641667      0.290970 0.132875 0.031845   0.257850    0.265306 10227.855347            1722.133737                         True
+{
+  "variant": "B_ChargesDeviation",
+  "per_model": {
+    "logistic_regression": {
+      "strategy": "none",
+      "calibration": "none",
+      "val_pr_auc_by_strategy": {
+        "balanced": 0.6655,
+        "none": 0.6663,
+        "smotenc": 0.6614
+      },
+      "val_brier_by_calibration": {
+        "none": 0.13362,
+        "sigmoid": 0.13323,
+        "isotonic": 0.13456
+      },
+      "params": {
+        "C": 0.025339892678805754
+      }
+    },
+    "decision_tree": {
+      "strategy": "none",
+      "calibration": "none",
+      "val_pr_auc_by_strategy": {
+        "balanced": 0.6407,
+        "none": 0.6364,
+        "smotenc": 0.6055
+      },
+      "val_brier_by_calibration": {
+        "none": 0.14083,
+        "sigmoid": 0.14041,
+        "isotonic": 0.13994
+      },
+      "params": {
+        "max_depth": 11,
+        "min_samples_leaf": 49,
+        "criterion": "gini",
+        "ccp_alpha": 0.00013097545456403493
+      }
+    },
+    "xgboost": {
+      "strategy": "none",
+      "calibration": "none",
+      "val_pr_auc_by_strategy": {
+        "balanced": 0.6692,
+        "none": 0.6721,
+        "smotenc": 0.6651
+      },
+      "val_brier_by_calibration": {
+        "none": 0.13237,
+        "sigmoid": 0.13215,
+        "isotonic": 0.13253
+      },
+      "params": {
+        "n_estimators": 517,
+        "max_depth": 3,
+        "learning_rate": 0.010054385076406614,
+        "subsample": 0.6953843880647236,
+        "colsample_bytree": 0.5994243267494364,
+        "min_child_weight": 2.042797870334145,
+        "reg_lambda": 1.6423284679733088
+      }
+    },
+    "lightgbm": {
+      "strategy": "none",
+      "calibration": "none",
+      "val_pr_auc_by_strategy": {
+        "balanced": 0.6684,
+        "none": 0.6658,
+        "smotenc": 0.6578
+      },
+      "val_brier_by_calibration": {
+        "none": 0.1337,
+        "sigmoid": 0.13274,
+        "isotonic": 0.13308
+      },
+      "params": {
+        "n_estimators": 130,
+        "num_leaves": 6,
+        "learning_rate": 0.026597790237135512,
+        "min_child_samples": 17,
+        "subsample": 0.7832725893763993,
+        "colsample_bytree": 0.7870494043256505,
+        "reg_lambda": 3.8126432849687677
+      }
+    },
+    "catboost": {
+      "strategy": "none",
+      "calibration": "sigmoid",
+      "val_pr_auc_by_strategy": {
+        "balanced": 0.6733,
+        "none": 0.6746,
+        "smotenc": 0.6603
+      },
+      "val_brier_by_calibration": {
+        "none": 0.1323,
+        "sigmoid": 0.13218,
+        "isotonic": 0.13122
+      },
+      "params": {
+        "iterations": 781,
+        "depth": 4,
+        "learning_rate": 0.010979021658389909,
+        "l2_leaf_reg": 5.010430125498669
+      }
+    },
+    "ebm": {
+      "strategy": "none",
+      "calibration": "none",
+      "val_pr_auc_by_strategy": {
+        "balanced": 0.6688,
+        "none": 0.6709,
+        "smotenc": 0.639
+      },
+      "val_brier_by_calibration": {
+        "none": 0.13287,
+        "sigmoid": 0.13291,
+        "isotonic": 0.1342
+      },
+      "params": {
+        "learning_rate": 0.08325527261662924,
+        "interactions": 0,
+        "max_leaves": 2,
+        "min_samples_leaf": 7,
+        "max_bins": 256
+      }
+    }
+  },
+  "best_validation_model": "catboost",
+  "best_validation_key": "catboost__B_ChargesDeviation__none",
+  "best_validation_calibration": "sigmoid",
+  "seed": 42,
+  "profit_defaults": {
+    "offer_cost": 20.0,
+    "offer_success_rate": 0.15,
+    "horizon_months": 12,
+    "target_pct": 0.1
+  }
+}

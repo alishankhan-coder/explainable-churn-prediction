@@ -1,0 +1,31 @@
+model,source,kendall,top5_overlap
+catboost,"SHAP global, stratified bootstrap of the global sample (200)",0.9736734693877551,0.9810000000000001
+catboost,"SHAP global, background resamples (10, common set)",0.9195011337868481,1.0
+catboost,"SHAP global, explainer seeds (10, common set)",0.9813303099017381,1.0
+catboost,"LIME global, seeds (10, common set)",0.885034013605442,1.0
+catboost,"Permutation importance, single repeats (10)",0.8861237022015221,1.0
+ebm,"SHAP global, stratified bootstrap of the global sample (200)",0.9607738095238095,1.0
+ebm,"SHAP global, background resamples (10, common set)",0.8989040060468628,0.8533333333333332
+ebm,"SHAP global, explainer seeds (10, common set)",0.9919501133786849,0.9599999999999999
+ebm,"LIME global, seeds (10, common set)",0.9415343915343912,1.0
+ebm,"Permutation importance, single repeats (10)",0.843015357004856,0.9288888888888889
+logistic_regression,"SHAP global, stratified bootstrap of the global sample (200)",0.9754251700680271,0.9470000000000002
+logistic_regression,"SHAP global, background resamples (10, common set)",0.9425170068027211,0.7733333333333334
+logistic_regression,"SHAP global, explainer seeds (10, common set)",0.9913076341647771,1.0
+logistic_regression,"LIME global, seeds (10, common set)",0.9456916099773242,1.0
+logistic_regression,"Permutation importance, single repeats (10)",0.9303875701802866,0.9599999999999997
+xgboost,"SHAP global, stratified bootstrap of the global sample (200)",0.9752891156462584,1.0
+xgboost,"SHAP global, background resamples (10, common set)",0.9261366890501068,0.9288888888888887
+xgboost,"SHAP global, explainer seeds (10, common set)",0.9909297052154197,1.0
+xgboost,"LIME global, seeds (10, common set)",0.9136054421768707,0.9244444444444442
+xgboost,"Permutation importance, single repeats (10)",0.8503030096519785,1.0
+lightgbm,"SHAP global, stratified bootstrap of the global sample (200)",0.9717857142857141,1.0
+lightgbm,"SHAP global, background resamples (10, common set)",0.9199005558911167,1.0
+lightgbm,"SHAP global, explainer seeds (10, common set)",0.9923658352229783,1.0
+lightgbm,"LIME global, seeds (10, common set)",0.9320483749055176,0.8933333333333331
+lightgbm,"Permutation importance, single repeats (10)",0.8300606004022679,1.0
+decision_tree,"SHAP global, stratified bootstrap of the global sample (200)",0.9822104332449161,0.9510000000000001
+decision_tree,"SHAP global, background resamples (10, common set)",0.9295351641965963,0.8711111111111108
+decision_tree,"SHAP global, explainer seeds (10, common set)",0.9878966499656155,1.0
+decision_tree,"LIME global, seeds (10, common set)",0.8399848828420257,1.0
+decision_tree,"Permutation importance, single repeats (10)",0.9433834890628978,1.0

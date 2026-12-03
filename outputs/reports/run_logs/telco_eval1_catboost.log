@@ -1,0 +1,2 @@
+evaluated catboost__A_TotalCharges__none: val PR-AUC (uncal) 0.6776, fit 64.1 s
+evaluated catboost__B_ChargesDeviation__none: val PR-AUC (uncal) 0.6746, fit 51.3 s
